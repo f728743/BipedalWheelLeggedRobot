@@ -54,3 +54,9 @@ odrv0.can.set_baud_rate(500000)
 odrv0.axis1.config.can_node_id = 63
   
 
+
+
+
+##
+odrivetool backup-config before-restore.json
+odrivetool restore-config odrive-backup.json
