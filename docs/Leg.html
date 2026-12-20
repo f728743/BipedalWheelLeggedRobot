@@ -1,0 +1,38 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Кинематика ноги · Robot.STEP</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:980px;background:#f3f5f2;color:#152f34;font:16px/1.5 system-ui;padding:24px}main{display:grid;grid-template-columns:1fr 1fr;background:white;border-radius:20px;overflow:hidden}section{padding:24px}svg{width:100%;height:100%;background:#102b32;max-height:620px}h1{font-size:clamp(23px,4vw,36px);margin:4px 0 18px}h2{font-size:19px;margin:6px 0}small{color:#496768}input{width:100%;accent-color:#008776}button{background:#e2f1ed;border:none;padding:9px 12px;color:#164949;cursor:pointer;border-radius:8px;margin:4px 0;font:inherit;font-size:14px}output{float:right;color:#087264;font-weight:bold}p{margin:12px 0}#note{padding:12px;border-radius:8px;background:#f2f4ed}td,th{text-align:left;padding:5px 10px 5px 0;border-bottom:1px solid #e1e9e9}table{width:100%;font-size:14px}article{padding:12px} @media(max-width:700px){main{grid-template-columns:1fr}svg{height:405px}body{padding:12px}}
+</style>
+<small>ROBOT.STEP　 /　 ВИД СБОКУ　 /　 РАЗМЕРЫ В ММ</small><h1>Как складывается нога</h1>
+<main><svg viewBox="-163 -120 420 550" id="drawing" aria-label="Четырёхзвенник ноги и траектория колеса"></svg>
+<section><h2>Угол рычага AB <output id="angle"></output></h2>
+<input type="range" min="-55" max="-15" step=".001" value="-44.402" id="lever" aria-label="Угол AB">
+<div style="display:flex;justify-content:space-between"><small>Разогнуть</small><small>Сложить</small></div>
+<p><button data-a="-44.402">Поза 1</button> <button data-a="-37.111">Поза 2</button> <button data-a="-20">Малый зазор</button></p>
+<p>Ось колеса ниже A на <output id="dy"></output></p>
+<p>Смещение вправо от A <output id="dx"></output></p>
+<div id="note"></div>
+<h2>Шина и наружная пластина</h2>
+<table><tr><th>Угол AB</th><th>Зазор по 3D-модели</th></tr>
+<tr><td>−30°</td><td>38,88 мм</td></tr><tr><td>−25°</td><td>23,28 мм</td></tr><tr><td>−21°</td><td>7,35 мм</td></tr><tr><td>−20°</td><td>3,01 мм</td></tr><tr><td>−19,5°</td><td>0,83 мм</td></tr><tr><td>−19°</td><td>Пересечение</td></tr></table>
+</section></main>
+<article><h2>Как читать схему</h2>
+<p>A — ось привода на корпусе. D — неподвижный шарнир на 54 мм правее и выше A. AB и DC — рычаги по 165 мм. B и C — шарниры на голени с расстоянием 38 мм между ними. Центр колеса W лежит на продолжении CB, в 165,45 мм от B. Пунктир показывает путь W при неподвижном корпусе.</p>
+<p>Угол отсчитывается от +X к +Y в плоскости STEP. Кнопки «Поза 1» и «Поза 2» воспроизводят положения двух ног из файла. Предельные положения ползунка выбраны для иллюстрации и не являются командами для двигателя.</p>
+<p>Расчёт выполнен для ветви сборки из STEP. B определяется поворотом AB, C — пересечением окружностей вокруг B и D. Показан боковой вид, детали на разной глубине могут перекрываться. Зазоры в таблице измерены отдельно по объёмным телам для стороны с меньшей координатой Z. Деформация шины, люфты, кабели и прочие пары деталей в этот расчёт не входят.</p></article>
+<script>
+const el=id=>document.getElementById(id),A=[0,0],D=[54,-54],fmt=x=>x.toFixed(2).replace('.',',')
+function pose(t){
+ let q=t*Math.PI/180,B=[165*Math.cos(q),-165*Math.sin(q)],x=D[0]-B[0],y=D[1]-B[1],d=Math.hypot(x,y),a=(38**2+d*d-165**2)/(2*d),h=Math.sqrt(38**2-a*a),C=[B[0]+(a*x-h*y)/d,B[1]+(a*y+h*x)/d],W=B.map((v,i)=>v+(v-C[i])*165.45/38)
+ return {B,C,W}
+}
+const path=Array.from({length:161},(_,i)=>pose(-55+i/4).W.join(',')).join(' ')
+function render(){
+ let t=+el('lever').value,{B,C,W}=pose(t),haz=t>=-19.35
+ const circle=(p,r,c,s='none',w=1)=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'" stroke="'+s+'" stroke-width="'+w+'"/>',line=(p,q,c,w)=>'<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round"/>',label=(p,s,x,y)=>'<text fill="white" font-size="16" stroke="#102b32" stroke-width="3" paint-order="stroke" x="'+(p[0]+x)+'" y="'+(p[1]+y)+'">'+s+'</text>'
+ el('drawing').innerHTML='<defs><pattern id="grid" patternUnits="userSpaceOnUse" width="25" height="25"><path d="M25 0H0V25" fill="none" stroke="#24434b"/></pattern></defs><rect x="-163" y="-120" width="420" height="550" fill="url(#grid)"/>'+line(A,D,'#526e76',32)+circle(W,86.33,'#19373f','#66818a',24.67)+circle(W,74,'none','#a6babb',2)+line(C,W,'#e4ad55',18)+line(D,C,'#96c4d2',11)+line(A,B,'#34c5a6',19)+'<polyline points="'+path+'" stroke="#fcf5c2" stroke-width="2.5" stroke-dasharray="4 5" fill="none"/>'+[A,B,C,D,W].map(p=>circle(p,7,'#102b32','white',2)).join('')+label(A,'A',-24,-10)+label(D,'D',12,-10)+label(B,'B',14,17)+label(C,'C',12,-10)+label(W,'W',14,8)+(t>=-21?circle([31,30],15,'none','#ff8061',3):'')
+ el('angle').textContent=fmt(t)+'°';el('dx').textContent=fmt(W[0])+' мм';el('dy').textContent=fmt(W[1])+' мм'
+ el('note').style.background=haz?'#ffded4':t>=-22?'#fff1c8':'#e6f4f0'
+ el('note').textContent=haz?'Зона контакта. По STEP касание начинается между −19,35° и −19,30°.':t>=-22?'Зазор быстро уменьшается. Кольцо отмечает место сближения при складывании.':'На участке −50° … −30° колесо смещается на 85,2 мм по вертикали и 7,6 мм по горизонтали.'
+}
+el('lever').onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();el('lever').value=+el('lever').value+(e.key=='ArrowLeft'?-0.5:0.5);render()}};el('lever').oninput=render;document.querySelectorAll('button').forEach(b=>b.onclick=()=>{el('lever').value=b.dataset.a;render()});render()
+</script></html>
