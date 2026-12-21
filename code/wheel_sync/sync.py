@@ -15,6 +15,18 @@ sys.path.insert(0, str(ROOT.parents[1] / 'docs/wheel-startup'))
 from record import SERIAL, capture
 
 
+def uptime_ns():
+    # Та же точка отсчёта, что у CLOCK_UPTIME_RAW в cue.swift.
+    return time.clock_gettime_ns(time.CLOCK_UPTIME_RAW)
+
+
+def cue_offset(cue, start):
+    offset = (cue-start)*1e-9
+    if not 0 < offset <= 1:
+        raise ValueError('Первый сигнал вне окна запуска')
+    return offset
+
+
 def make_wave(path):
     rate = 48000
     with wave.open(str(path), 'wb') as f:
@@ -52,12 +64,12 @@ def main():
             with subprocess.Popen([str(binary), str(audio)], stdout=subprocess.PIPE,
                                   text=True) as proc:
                 cue = int(proc.stdout.readline())
-                start = time.monotonic_ns()
-                offset = (cue-start)*1e-9
+                start = uptime_ns()
+                offset = cue_offset(cue, start)
                 write(dict(event='start', serial=SERIAL, date=now.isoformat(),
                            scheduled_s=[offset, offset+6]))
                 def clock():
-                    return (time.monotonic_ns()-start)*1e-9
+                    return (uptime_ns()-start)*1e-9
                 origin = []
                 def relative_clock():
                     t = clock()
