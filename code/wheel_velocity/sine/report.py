@@ -11,23 +11,27 @@ def summarize(data):
             f=a[a['hz']==hz]
             for policy in range(5):
                 b=f[f['policy']==policy]
-                # Robust centre on a circle. Ignore negligible fundamentals.
-                lags=b['lag'][b['gain']>=.1]
-                phase=delay=np.nan
-                if len(lags)>=len(b)/2:
-                    anchor=np.angle(np.mean(np.exp(1j*np.radians(lags))),deg=True)
-                    phase=anchor+np.median((lags-anchor+180)%360-180)
-                    phase=(phase+180)%360-180
-                    delay=1000*phase/360/b['actual'][0]
-                row=dict(rpm=rpm,hz=hz,actual=b['actual'][0],policy=policy,n=len(b),
-                         lag=phase,delay_ms=delay,phase_n=len(lags),
-                         over_pct=100*np.mean(b['overspeed']>0),miss_pct=10*np.mean(b['miss']))
-                for k in ('gain','rotor','rmse','residual','jerk','impact','energy','saturation'):
-                    row[k]=np.median(b[k])
-                for k in ('gain','jerk','impact','energy','saturation'):
-                    row[k+'_95']=np.percentile(b[k],95)
-                row['gain_05']=np.percentile(b['gain'],5)
-                yield row
+                yield metrics(b)
+
+def metrics(b):
+    rpm,hz,policy=(b[k][0] for k in ('rpm','hz','policy'))
+    # Robust centre on a circle. Ignore negligible fundamentals.
+    lags=b['lag'][b['gain']>=.1]
+    phase=delay=np.nan
+    if len(lags)>=len(b)/2:
+        anchor=np.angle(np.mean(np.exp(1j*np.radians(lags))),deg=True)
+        phase=anchor+np.median((lags-anchor+180)%360-180)
+        phase=(phase+180)%360-180
+        delay=1000*phase/360/b['actual'][0]
+    row=dict(rpm=rpm,hz=hz,actual=b['actual'][0],policy=policy,n=len(b),
+             lag=phase,delay_ms=delay,phase_n=len(lags),
+             over_pct=100*np.mean(b['overspeed']>0),miss_pct=10*np.mean(b['miss']))
+    for k in ('gain','rotor','rmse','residual','jerk','impact','energy','saturation'):
+        row[k]=np.median(b[k])
+    for k in ('gain','jerk','impact','energy','saturation'):
+        row[k+'_95']=np.percentile(b[k],95)
+    row['gain_05']=np.percentile(b['gain'],5)
+    return row
 
 if __name__=='__main__':
     rows=list(summarize(load()))

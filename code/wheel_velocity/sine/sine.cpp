@@ -1,6 +1,7 @@
 #include "../sweep/axis.hpp"
 #include <array>
 #include <cstdlib>
+#include <string>
 
 struct Wave {
     int half, n, warm;
@@ -24,13 +25,13 @@ struct Metrics {
 };
 constexpr int cycles=5;
 void run(const Wave &a,Plant p,Mode m,const vector<double>&noise,int rpm,int policy,
-         int plant,int seed,double nominal){
-    const double amplitude=rpm/7.5, decay=exp(-dt/.010);
+         int plant,int seed,double nominal,double tau_ms=10){
+    const double amplitude=rpm/7.5, decay=exp(-dt/(tau_ms*.001));
     int count=cycles*a.n;
     State s;
     Metrics b;
     array<double,81> past{};
-    double front=0,rear=gap,start=0;
+    double front=0,rear=m.play,start=0;
     for(int k=0;k<a.warm+cycles;k++) for(int i=0;i<a.n;i++){
         int t=k*a.n+i;
         double ref=clamp(amplitude*a.sn[i],-.8,.8);
@@ -56,14 +57,14 @@ void run(const Wave &a,Plant p,Mode m,const vector<double>&noise,int rpm,int pol
         }
         if(hit.speed){
             double &distance=hit.flank==0?front:rear;
-            if(measure && distance>=.01*gap){
+            if(measure && distance>=.01*m.play){
                 b.impact=max(b.impact,hit.speed*mm);
                 b.energy+=.5*p.J*m.share*(1-m.share)*pow(2*pi*hit.speed,2)*1e6;
             }
             distance=0;
         }
         front=max(front,s.y-s.x);
-        rear=max(rear,gap+s.x-s.y);
+        rear=max(rear,m.play+s.x-s.y);
     }
     double gain=2*hypot(b.in,b.quad)/count/amplitude;
     double phase=gain>1e-8?atan2(-b.quad,b.in)*180/pi:NAN;
@@ -74,7 +75,8 @@ void run(const Wave &a,Plant p,Mode m,const vector<double>&noise,int rpm,int pol
            sqrt(max(0.,b.v2/count-.5*pow(gain*amplitude,2)))*7.5,b.miss);
 }
 int main(int argc,char **argv){
-    assert(argc==2);
+    bool sweep=argc==3 && string(argv[2])=="--tau";
+    assert(argc==2 || sweep);
     int seed=atoi(argv[1]);
     vector<double> samples;
     double value,mean=0;
@@ -88,6 +90,20 @@ int main(int argc,char **argv){
     mt19937 gen(731+seed);
     vector<double> noise(8*hz*2);
     for(double &n:noise) n=samples[gen()%samples.size()]-mean;
+    if(sweep){
+        for(double f:{.5,1.,1.5,2.,2.5,3.,5.}){
+            Wave wave(f);
+            assert((wave.warm+cycles)*wave.n<=int(noise.size()));
+            for(int rpm:{1,2,3}) for(int j=0;j<int(plants.size());j++)
+                for(int minutes:{5,15,30}) for(double tau:{0.,.125,.25,.5,1.,2.,5.,10.,20.,50.,100.}){
+                    // Zero labels the ordinary PI control group.
+                    printf("%d,%g,",minutes,tau);
+                    run(wave,plants[j],{1,gap*minutes/15,.3},noise,rpm,
+                        tau?3:0,j,seed,f,tau?tau:10);
+                }
+        }
+        return 0;
+    }
     for(int f=1;f<=20;f++){
         Wave wave(.5*f);
         assert((wave.warm+cycles)*wave.n<=int(noise.size()));
