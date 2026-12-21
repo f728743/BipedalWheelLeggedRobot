@@ -45,3 +45,10 @@ with (folder/'samples.jsonl').open('x') as out:
         r = sample()
         print(json.dumps(r),file=out,flush=True)
 print(r)
+
+# Separate snapshot after the main series. The fields are not simultaneous.
+from iq.diagnostics import capture
+state_before = a.current_state
+diag = dict(state_before=state_before, date=datetime.datetime.now().astimezone().isoformat(),
+            **capture(a))
+(folder/'current_fields.json').write_text(json.dumps(diag,indent=2))
