@@ -1,0 +1,83 @@
+import sys,time,json,math,subprocess,tempfile
+from pathlib import Path
+root=Path.cwd()/'code/wheel_sync'
+sys.path.insert(0,str(root))
+from sync import uptime_ns,cue_offset,make_wave,SERIAL
+def now():return uptime_ns()/1e9
+def sample(a,b):
+ c=a.controller
+ return dict(pos=a.encoder.pos_estimate,vel=a.encoder.vel_estimate,goal=c.input_pos,iq=a.motor.current_control.Iq_measured,ref=a.motor.current_control.Iq_setpoint,vbus=b.vbus_voltage,state=a.current_state,errors=[a.error,a.motor.error,a.encoder.error,c.error],input_vel=c.input_vel,input_torque=c.input_torque,integral=c.vel_integrator_torque)
+def ok(r,state):
+ return r['state']==state and not any(r['errors']) and r['input_vel']==r['input_torque']==0 and abs(r['iq'])<.6 and abs(r['ref'])<.5 and abs(r['vel'])<.65 and 23<r['vbus']<25.3
+def delta(t):return .00125*(1-math.cos(math.pi*max(0,min(1,t/.4))))
+def allowed(r,base,goal):
+ return ok(r,8) and abs(r['goal']-goal)<1e-6 and -.0015<r['pos']-base<.003 and abs(r['pos']-goal)<.003
+def run():
+ import odrive
+ from odrive.utils import backup_config
+ ref=json.loads(Path(sys.argv[2]).read_text())
+ b=odrive.find_any(serial_number=SERIAL,timeout=5)
+ if b.serial_number!=int(SERIAL,16) or b.axis0.config.can_node_id!=1: raise RuntimeError('identity')
+ a=b.axis0;c=a.controller
+ cfg=backup_config(b)
+ if cfg!=ref['config'] or not a.encoder.is_ready or not a.motor.is_calibrated: raise RuntimeError('config')
+ base=c.input_pos
+ if abs(base-ref['samples'][-1][6])>1e-7 or abs(c.pos_setpoint-base)>.0001: raise RuntimeError('target')
+ for i in range(35):
+  r=sample(a,b)
+  if not allowed(r,base,base) or abs(r['pos']-base)>.0007 or abs(r['integral'])>.003:raise RuntimeError('preflight',r)
+  time.sleep(.01)
+ with open('/tmp/markstep-log.jsonl','x',buffering=1) as f:
+  def log(**row):print(json.dumps(row),file=f)
+  log(event='config',cfg=cfg,base=base,serial=SERIAL,date=time.time())
+  saved=[]
+  def limit(o,k,v):
+   saved.append((o,k,getattr(o,k)))
+   setattr(o,k,v)
+   if not math.isclose(getattr(o,k),v,rel_tol=1e-5):raise RuntimeError(k)
+  with subprocess.Popen(['/tmp/markstep-cue','/tmp/markstep.wav'],stdout=subprocess.PIPE,text=True) as proc:
+   stamp=int(proc.stdout.readline()); start=uptime_ns()
+   offset=cue_offset(stamp,start)
+   def elapsed():return (uptime_ns()-start)*1e-9
+   log(event='start',scheduled_s=[offset,offset+6])
+   goal=base
+   try:
+    limit(a.motor.config,'current_lim',.6)
+    limit(a.motor.config,'torque_lim',.009)
+    limit(c.config,'vel_limit',.8)
+    limit(a.config,'watchdog_timeout',.2)
+    a.watchdog_feed()
+    limit(a.config,'enable_watchdog',True)
+    prev=elapsed()
+    while True:
+     t=elapsed()
+     row=sample(a,b)
+     end=elapsed()
+     log(t=t,end=end,**row)
+     if not allowed(row,base,goal) or end-prev>.055:raise RuntimeError('stop',row)
+     prev=end
+     if t<3 and (abs(row['pos']-base)>.0007 or abs(row['integral'])>.003):raise RuntimeError('unstable')
+     if t>=3.8:break
+     a.watchdog_feed()
+     if t>=3 and goal<base+.0025:
+      goal=base+delta(t-3)
+      c.input_pos=goal
+     time.sleep(.004)
+   finally:
+    a.requested_state=1
+    time.sleep(.06)
+    r=sample(a,b)
+    log(event='stop',t=elapsed(),**r)
+    print('stop',r,flush=True)
+    if r['state']!=1:raise RuntimeError('IDLE not confirmed')
+    for o,k,v in reversed(saved):setattr(o,k,v)
+    restored=backup_config(b)==cfg
+    log(event='restored',match=restored)
+    print('config matches',restored,flush=True)
+   while elapsed()<9:
+    t=elapsed();r=sample(a,b)
+    log(t=t,end=elapsed(),**r)
+    if r['state']!=1 or any(r['errors']):break
+    time.sleep(.01)
+   log(event='end',audio=proc.wait())
+if __name__=='__main__' and sys.argv[1:2]==['--one-position-step']:run()
