@@ -1,0 +1,178 @@
+"""One guarded left-wheel position trial. No automatic retries."""
+from pathlib import Path
+import json
+import math
+import subprocess
+import sys
+import time
+
+ROOT = Path.cwd()
+OUT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / 'code/wheel_sync'))
+from sync import SERIAL, cue_offset, uptime_ns
+
+
+def check(condition, message):
+    if not condition:
+        raise RuntimeError(message)
+
+
+def delta(t):
+    return .00125 * (1 - math.cos(math.pi * max(0, min(1, t / .4))))
+
+
+def sample(b, clock):
+    a = b.axis0
+    c = a.controller
+    return dict(t=clock(), pos=a.encoder.pos_estimate, pos_end=clock(),
+                state=a.current_state, vel=a.encoder.vel_estimate,
+                goal=c.input_pos, iq=a.motor.current_control.Iq_measured,
+                ref=a.motor.current_control.Iq_setpoint, vbus=b.vbus_voltage,
+                errors=[a.error, a.motor.error, a.encoder.error, c.error],
+                input_vel=c.input_vel, input_torque=c.input_torque,
+                integral=c.vel_integrator_torque, end=clock())
+
+
+def valid(r, state):
+    return (r['state'] == state and not any(r['errors']) and
+            r['input_vel'] == r['input_torque'] == 0 and
+            abs(r['iq']) < .6 and abs(r['ref']) < .5 and
+            abs(r['vel']) < .65 and 23 < r['vbus'] < 25.3)
+
+
+def coast(a, clock, log):
+    before = clock()
+    a.requested_state = 1
+    sent = clock()
+    log(event='idle_request', t=before, end=sent)
+    confirmed = False
+    while clock() - sent < .85:
+        t = clock()
+        pos = a.encoder.pos_estimate
+        end = clock()
+        state = a.current_state
+        log(phase='coast', t=t, pos=pos, pos_end=end, state=state, end=clock())
+        if state == 1:
+            if not confirmed:
+                confirmed = True
+                a.config.enable_watchdog = False
+        elif confirmed or clock() - sent > .05:
+            a.requested_state = 1
+            raise RuntimeError('IDLE not maintained')
+    check(confirmed, 'IDLE not confirmed')
+
+
+def trial(b, clock, log, base):
+    a = b.axis0
+    c = a.controller
+    saved = []
+
+    def limit(obj, key, value):
+        check(a.current_state == 1, 'not idle')
+        saved.append((obj, key, getattr(obj, key)))
+        setattr(obj, key, value)
+        check(math.isclose(getattr(obj, key), value, rel_tol=1e-5), key)
+
+    armed = False
+    try:
+        limit(a.motor.config, 'current_lim', .6)
+        limit(a.motor.config, 'torque_lim', .009)
+        limit(c.config, 'vel_limit', .8)
+        check(abs(a.encoder.pos_estimate - base) < .0005, 'initial drift')
+        c.vel_integrator_torque = 0.
+        c.input_pos = base
+        limit(a.config, 'watchdog_timeout', .2)
+        a.watchdog_feed()
+        limit(a.config, 'enable_watchdog', True)
+        r = sample(b, clock)
+        log(phase='ready', **r)
+        check(valid(r, 1) and abs(r['pos']-base)<.0005 and abs(r['goal']-base)<1e-6
+              and r['integral']==0 and clock()<.5, 'arm check')
+        a.watchdog_feed()
+        prev = clock()
+        armed = True
+        a.requested_state = 8
+        time.sleep(.018)
+        goal = None
+        while True:
+            r = sample(b, clock)
+            log(phase='active', **r)
+            if goal is None:
+                goal = origin = r['goal']
+                check(abs(origin-base)<.0005, 'hold target')
+            t = r['t']
+            check(valid(r, 8) and abs(r['goal']-goal)<1e-6 and clock()-prev<.055,
+                  'state/inputs/speed/current/delay')
+            check(-.0015<r['pos']-base<.003 and abs(r['pos']-goal)<.003, 'travel')
+            prev = r['end']
+            if t < 3:
+                check(abs(r['pos']-base)<.0007 and abs(r['integral'])<.003, 'unstable')
+            if t >= 3.8:
+                break
+            a.watchdog_feed()
+            if t >= 3 and goal < origin+.0025:
+                goal = origin + delta(t-3)
+                c.input_pos = goal
+            if t < 3.70:
+                time.sleep(.004)
+    finally:
+        try:
+            if armed:
+                coast(a, clock, log)
+        finally:
+            last = sample(b, clock)
+            log(phase='stop', **last)
+            print('stop', last, flush=True)
+            check(last['state']==1, 'IDLE not confirmed')
+            for obj, key, value in reversed(saved):
+                check(a.current_state==1, 'unexpected restart')
+                setattr(obj, key, value)
+            check(not any(last['errors']), 'drive errors')
+
+
+def main():
+    import odrive
+    from odrive.utils import backup_config
+    ref = json.loads((ROOT/'code/wheel_stop/travel/preflight.json').read_text())
+    b = odrive.find_any(serial_number=SERIAL, timeout=5)
+    a = b.axis0
+    check(b.serial_number==int(SERIAL,16) and a.config.can_node_id==1, 'identity')
+    cfg = backup_config(b)
+    with (OUT/'before.json').open('x') as f:
+        json.dump(cfg,f)
+    check(cfg==ref['config'] and a.encoder.is_ready and a.motor.is_calibrated, 'configuration')
+    with (OUT/'trial.jsonl').open('x', buffering=1) as f:
+        def log(**row):
+            print(json.dumps(row), file=f)
+        idle = []
+        for i in range(50):
+            r = sample(b, time.monotonic)
+            log(phase='preflight', **r)
+            check(valid(r, 1), 'IDLE required')
+            idle.append(r['pos'])
+            time.sleep(.012)
+        base = sum(idle)/len(idle)
+        check(max(idle)-min(idle)<.0007 and abs(base-ref['samples'][-1][5])<.001,'position changed')
+        with subprocess.Popen([str(OUT/'cue'),str(OUT/'cue.wav')],stdout=subprocess.PIPE,text=True) as proc:
+            stamp = int(proc.stdout.readline())
+            start = uptime_ns()
+            offset = cue_offset(stamp,start)
+            def clock():
+                return (uptime_ns()-start)*1e-9
+            log(event='start',serial=SERIAL,base=base,date=time.time(),scheduled_s=[offset,offset+6])
+            try:
+                trial(b, clock, log, base)
+            finally:
+                restored = backup_config(b)==cfg
+                log(event='config_check',match=restored)
+                print('config matches',restored,flush=True)
+            while clock()<9:
+                r = sample(b, clock)
+                log(phase='rest', **r)
+                check(r['state']==1 and not any(r['errors']), 'rest')
+                time.sleep(.01)
+            log(event='end',audio=proc.wait())
+
+
+if __name__=='__main__' and sys.argv[1:]==['--one-coast']:
+    main()
