@@ -1,4 +1,4 @@
-"""Attended left Mini only. The only device write is a request for IDLE."""
+"""Attended wheel Mini only. The only device write is a request for IDLE."""
 import datetime
 import json
 from pathlib import Path
@@ -6,9 +6,12 @@ import sys
 import time
 
 
-def run(b, backup_config, folder):
-    serial = '385935803235'
-    if b is None or b.serial_number != int(serial,16) or b.axis0.config.can_node_id != 1:
+BOARDS = {'385935803235': (1, 1), '346437783235': (2, -1)}
+
+
+def run(b, backup_config, folder, serial='385935803235', expected=None):
+    node, direction = BOARDS[serial]
+    if b is None or b.serial_number != int(serial,16) or b.axis0.config.can_node_id != node:
         raise RuntimeError('Unexpected device')
     a = b.axis0
     m, c = a.motor, a.controller
@@ -32,8 +35,10 @@ def run(b, backup_config, folder):
     print(folder,initial,flush=True)
     cfg = backup_config(b)
     save('before.json',cfg)
-    if len(cfg)!=307 or cfg['axis0.config.can_node_id']!=1:
+    if len(cfg)!=307 or cfg['axis0.config.can_node_id']!=node or cfg['axis0.motor.config.direction']!=direction:
         raise RuntimeError('Unexpected configuration')
+    if expected is not None and cfg != expected:
+        raise RuntimeError('Configuration changed since preflight')
     if initial['state'] not in (1,8) or a.current_state!=initial['state']:
         raise RuntimeError('Unexpected state')
     if initial['state']==8:

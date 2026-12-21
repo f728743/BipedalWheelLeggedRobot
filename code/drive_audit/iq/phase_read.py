@@ -5,15 +5,20 @@ from pathlib import Path
 import time
 import odrive
 
-serial = '385935803235'
+import sys
+
+right = sys.argv[1:]==['--right-idle']
+if sys.argv[1:] and not right:
+    raise SystemExit('Unknown board')
+serial = '346437783235' if right else '385935803235'
 b = odrive.find_any(serial_number=serial, timeout=5)
-if b is None or b.serial_number != int(serial,16) or b.axis0.config.can_node_id != 1:
+if b is None or b.serial_number != int(serial,16) or b.axis0.config.can_node_id != (2 if right else 1):
     raise RuntimeError('Unexpected device')
 a = b.axis0
 m = a.motor
 ic = m.current_control
 now = datetime.datetime.now().astimezone()
-dest = Path(now.strftime('phases-%Y%m%d-%H%M%S.jsonl'))
+dest = Path(('right-' if right else '') + now.strftime('phases-%Y%m%d-%H%M%S.jsonl'))
 with dest.open('x', buffering=1) as out:
     print(json.dumps(dict(date=now.isoformat(),serial=serial,axis=0)),file=out)
     start = time.monotonic()
@@ -27,6 +32,6 @@ with dest.open('x', buffering=1) as out:
                  pos=a.encoder.pos_estimate,vbus=b.vbus_voltage,end=time.monotonic()-start)
         print(json.dumps(r),file=out)
         count += 1
-        if any(r['errors']) or r['state'] not in (1,8):
+        if any(r['errors']) or r['state'] not in ((1,) if right else (1,8)):
             break
 print(dest,count,r)
