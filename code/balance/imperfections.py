@@ -17,9 +17,9 @@ class Case:
     hz: float = 10
 
 
-def simulate(m, k, case, seed, cap=.096, mode="subtract"):
+def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3):
     d = mj.MjData(m)
-    d.qpos[1] = math.radians(3)
+    d.qpos[1] = math.radians(angle)
     x, p, v, w = 0., d.qpos[1], 0., 0.
     noise, timing, phase = np.random.SeedSequence(seed).spawn(3)
     errors = np.random.default_rng(noise).normal(size=(6000,2))*math.radians(case.imu_deg)
