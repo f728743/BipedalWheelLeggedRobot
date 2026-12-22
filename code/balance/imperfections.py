@@ -17,7 +17,7 @@ class Case:
     hz: float = 10
 
 
-def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3):
+def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, ticks=0, outage=0):
     d = mj.MjData(m)
     d.qpos[1] = math.radians(angle)
     x, p, v, w = 0., d.qpos[1], 0., 0.
@@ -35,7 +35,7 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3):
         pending[arrivals[n]] = (n, max(-cap,min(cap,cmd)))
         if n in pending:
             seq, val = pending.pop(n)
-            if seq > last:
+            if seq > last and not (200 <= n < 200+outage):
                 last, held = seq, val
         u = math.copysign(max(0.,abs(held)-case.dead),held)
         if mode == "limit":
@@ -52,6 +52,9 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3):
             delta = target-gap
             gap += max(-travel,min(travel,delta))
             u *= max(0.,1-abs(delta)/travel)
+        if force and n in (200, 200+ticks):
+            # Горизонтальная сила в центре масс корпуса в мировой системе.
+            d.xfrc_applied[2,0] = force if n==200 else 0.
         x,p,v,w = step(m,d,u)
         tr.append(((n+1)*DT,x,math.degrees(p),v,u,int(abs(u)>=cap)))
         if abs(tr[-1][2]) >= 30:
@@ -59,8 +62,8 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3):
     return np.array(tr)
 
 
-def metrics(tr):
-    tail = abs(tr[599:])
+def metrics(tr, start=600):
+    tail = abs(tr[start-1:])
     peaks = tail[:,[2,1,3]].max(axis=0) if len(tail) else [np.nan]*3
     reason = 'cutoff' if abs(tr[-1,2])>=30 else '+'.join(
         name for name,z,lim in zip(['tilt','position','speed'],peaks,[1,.1,.05]) if z>lim)

@@ -11,7 +11,8 @@ R = .098665
 DT = .005
 
 
-def model(total, h):
+def model(total, h, offset=0, incline=0):
+    slope = math.radians(incline)
     m = total - .9
     i = m * .13**2
     return mj.MjModel.from_xml_string(f"""
@@ -19,11 +20,11 @@ def model(total, h):
       <option timestep="{DT}" integrator="RK4"/>
       <worldbody>
         <body pos="0 0 {R}">
-          <joint type="slide" axis="1 0 0" armature=".25"/>
+          <joint type="slide" axis="{math.cos(slope)} 0 {math.sin(slope)}" armature=".25"/>
           <inertial pos="0 0 0" mass=".9" diaginertia=".01 .01 .01"/>
           <body>
             <joint type="hinge" axis="0 1 0"/>
-            <inertial pos="0 0 {h}" mass="{m}" diaginertia="{i} {i} {i}"/>
+            <inertial pos="{offset} 0 {h}" mass="{m}" diaginertia="{i} {i} {i}"/>
           </body>
         </body>
       </worldbody>
