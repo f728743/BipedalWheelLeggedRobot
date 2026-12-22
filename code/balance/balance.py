@@ -37,7 +37,7 @@ def step(m, d, u):
     return (*d.qpos, *d.qvel)
 
 
-def gain(m):
+def gain(m, weights=(10, 100, 4, 1)):
     def column(z):
         d = mj.MjData(m)
         d.qpos[:] = z[:2]
@@ -46,7 +46,7 @@ def gain(m):
 
     ab = np.column_stack([column(z) for z in np.eye(5)*1e-6])
     a, b = ab[:, :4], ab[:, 4:]
-    q = np.diag([10, 100, 4, 1])
+    q = np.diag(weights)
     p = q
     for _ in range(5000):
         k = (b.T @ p @ a) / (1 + b.T @ p @ b)

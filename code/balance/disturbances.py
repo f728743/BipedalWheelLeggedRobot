@@ -18,7 +18,7 @@ def plant(pack, offset, incline):
     return model(packs[pack], .18, offset/1000, incline)
 
 
-def experiment(pack,cap,name,v,seed):
+def experiment(pack,cap,name,v,seed,controller=None):
     m,k = system(pack)
     if name in ('offset_mm','slope_deg'):
         m = plant(pack,v if name=='offset_mm' else 0,v if name=='slope_deg' else 0)
@@ -26,7 +26,7 @@ def experiment(pack,cap,name,v,seed):
     ticks = 400 if name=='pressure_N' else 20 if force else 0
     loss = int(v/5) if name in ('outage_ms','push_loss_ms') else 0
     end = 0 if name in ('offset_mm','slope_deg','rest') else 200+max(ticks,loss)
-    tr = simulate(m,k,mix,seed,cap,angle=0,force=force,ticks=ticks,outage=loss)
+    tr = simulate(m,k,mix,seed,cap,angle=0,force=force,ticks=ticks,outage=loss,controller=controller)
     return tr, end+600
 
 

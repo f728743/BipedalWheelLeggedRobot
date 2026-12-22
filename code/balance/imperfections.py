@@ -17,7 +17,7 @@ class Case:
     hz: float = 10
 
 
-def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, ticks=0, outage=0):
+def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, ticks=0, outage=0, controller=None):
     d = mj.MjData(m)
     d.qpos[1] = math.radians(angle)
     x, p, v, w = 0., d.qpos[1], 0., 0.
@@ -32,6 +32,8 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, tick
     tr = []
     for n, (ep,ew) in enumerate(errors):
         cmd = -(k[0]*x + k[1]*(p+ep) + k[2]*v + k[3]*(w+5*ew))
+        if controller is not None:
+            cmd = controller(x, p+ep, v, w+5*ew, cap)
         pending[arrivals[n]] = (n, max(-cap,min(cap,cmd)))
         if n in pending:
             seq, val = pending.pop(n)
