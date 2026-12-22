@@ -1,0 +1,1180 @@
+reference,group,trials,old_pass,new_pass,gained,lost,old_cut,new_cut,avoided,added
+original,all,10440,5273,5971,790,92,2874,2312,649,87
+original,Tattu,5220,2617,2952,383,48,1414,1133,323,42
+original,0.096,1740,562,709,162,15,996,840,173,17
+original,rest,360,360,360,0,0,0,0,0,0
+original,rest 0.0,360,360,360,0,0,0,0,0,0
+original,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0
+original,Molicel,5220,2656,3019,407,44,1460,1179,326,45
+original,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0
+original,0.15,1740,733,841,134,26,767,658,134,25
+original,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0
+original,0.2,1740,879,990,127,16,503,384,137,18
+original,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0
+original,0.3,1740,1010,1109,113,14,293,174,130,11
+original,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0
+original,0.4,1740,1043,1149,119,13,196,160,44,8
+original,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0
+original,0.5,1740,1046,1173,135,8,119,96,31,8
+original,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0
+original,push_N,1800,1176,1400,227,3,586,361,225,0
+original,push_N 2.0,360,360,360,0,0,0,0,0,0
+original,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0
+original,push_N 5.0,360,319,360,41,0,41,0,41,0
+original,Tattu 0.096 push_N 5.0,30,5,30,25,0,25,0,25,0
+original,Molicel 0.096 push_N 5.0,30,14,30,16,0,16,0,16,0
+original,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0
+original,push_N 10.0,360,236,300,64,0,124,60,64,0
+original,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 push_N 10.0,30,0,30,30,0,30,0,30,0
+original,Molicel 0.15 push_N 10.0,30,0,30,30,0,30,0,30,0
+original,Tattu 0.2 push_N 10.0,30,27,30,3,0,3,0,3,0
+original,Molicel 0.2 push_N 10.0,30,29,30,1,0,1,0,1,0
+original,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0
+original,push_N 15.0,360,179,234,55,0,180,121,59,0
+original,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.2 push_N 15.0,30,0,25,25,0,30,0,30,0
+original,Molicel 0.2 push_N 15.0,30,0,29,29,0,30,1,29,0
+original,Tattu 0.3 push_N 15.0,30,29,30,1,0,0,0,0,0
+original,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0
+original,push_N 20.0,360,82,146,67,3,241,180,61,0
+original,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.3 push_N 20.0,30,0,3,3,0,30,0,30,0
+original,Molicel 0.3 push_N 20.0,30,0,30,30,0,30,0,30,0
+original,Tattu 0.4 push_N 20.0,30,18,24,9,3,1,0,1,0
+original,Molicel 0.4 push_N 20.0,30,28,30,2,0,0,0,0,0
+original,Tattu 0.5 push_N 20.0,30,7,29,22,0,0,0,0,0
+original,Molicel 0.5 push_N 20.0,30,29,30,1,0,0,0,0,0
+original,pressure_N,1800,634,784,160,10,971,964,17,10
+original,pressure_N 1.0,360,360,360,0,0,0,0,0,0
+original,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+original,pressure_N 2.0,360,250,240,0,10,110,120,0,10
+original,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 pressure_N 2.0,30,10,0,0,10,20,30,0,10
+original,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+original,pressure_N 4.0,360,24,170,146,0,201,184,17,0
+original,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.3 pressure_N 4.0,30,9,20,11,0,19,4,15,0
+original,Molicel 0.3 pressure_N 4.0,30,15,30,15,0,2,0,2,0
+original,Tattu 0.4 pressure_N 4.0,30,0,30,30,0,0,0,0,0
+original,Molicel 0.4 pressure_N 4.0,30,0,30,30,0,0,0,0,0
+original,Tattu 0.5 pressure_N 4.0,30,0,30,30,0,0,0,0,0
+original,Molicel 0.5 pressure_N 4.0,30,0,30,30,0,0,0,0,0
+original,pressure_N 6.0,360,0,14,14,0,300,300,0,0
+original,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.5 pressure_N 6.0,30,0,14,14,0,0,0,0,0
+original,pressure_N 8.0,360,0,0,0,0,360,360,0,0
+original,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+original,offset_mm,1800,360,360,0,0,150,151,3,4
+original,offset_mm 1.0,360,360,360,0,0,0,0,0,0
+original,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+original,offset_mm 3.0,360,0,0,0,0,0,0,0,0
+original,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+original,offset_mm 5.0,360,0,0,0,0,0,0,0,0
+original,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+original,offset_mm 10.0,360,0,0,0,0,28,29,1,2
+original,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,1,0,1,0
+original,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,27,29,0,2
+original,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+original,offset_mm 20.0,360,0,0,0,0,122,122,2,2
+original,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,2,2,2,2
+original,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+original,slope_deg,1800,720,720,0,0,330,320,10,0
+original,slope_deg 0.5,360,360,360,0,0,0,0,0,0
+original,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+original,slope_deg 1.0,360,360,360,0,0,0,0,0,0
+original,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+original,slope_deg 2.0,360,0,0,0,0,30,20,10,0
+original,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,30,20,10,0
+original,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+original,slope_deg 4.0,360,0,0,0,0,120,120,0,0
+original,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+original,slope_deg 6.0,360,0,0,0,0,180,180,0,0
+original,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+original,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+original,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+original,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+original,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+original,outage_ms,1800,1260,1438,247,69,529,353,243,67
+original,outage_ms 50.0,360,360,360,0,0,0,0,0,0
+original,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+original,outage_ms 100.0,360,354,360,6,0,6,0,6,0
+original,Tattu 0.096 outage_ms 100.0,30,28,30,2,0,2,0,2,0
+original,Molicel 0.096 outage_ms 100.0,30,27,30,3,0,3,0,3,0
+original,Tattu 0.15 outage_ms 100.0,30,29,30,1,0,1,0,1,0
+original,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+original,outage_ms 200.0,360,287,339,59,7,72,21,58,7
+original,Tattu 0.096 outage_ms 200.0,30,17,25,10,2,13,5,10,2
+original,Molicel 0.096 outage_ms 200.0,30,16,22,9,3,14,8,9,3
+original,Tattu 0.15 outage_ms 200.0,30,21,28,8,1,9,2,8,1
+original,Molicel 0.15 outage_ms 200.0,30,19,27,9,1,11,3,9,1
+original,Tattu 0.2 outage_ms 200.0,30,23,29,6,0,7,1,6,0
+original,Molicel 0.2 outage_ms 200.0,30,23,28,5,0,7,2,5,0
+original,Tattu 0.3 outage_ms 200.0,30,28,30,2,0,2,0,2,0
+original,Molicel 0.3 outage_ms 200.0,30,27,30,3,0,3,0,3,0
+original,Tattu 0.4 outage_ms 200.0,30,28,30,2,0,2,0,2,0
+original,Molicel 0.4 outage_ms 200.0,30,28,30,2,0,2,0,2,0
+original,Tattu 0.5 outage_ms 200.0,30,28,30,2,0,1,0,1,0
+original,Molicel 0.5 outage_ms 200.0,30,29,30,1,0,1,0,1,0
+original,outage_ms 300.0,360,200,269,102,33,157,87,100,30
+original,Tattu 0.096 outage_ms 300.0,30,12,13,6,5,18,17,6,5
+original,Molicel 0.096 outage_ms 300.0,30,9,15,9,3,21,15,9,3
+original,Tattu 0.15 outage_ms 300.0,30,16,19,8,5,14,11,8,5
+original,Molicel 0.15 outage_ms 300.0,30,12,18,10,4,18,12,10,4
+original,Tattu 0.2 outage_ms 300.0,30,17,22,9,4,13,8,9,4
+original,Molicel 0.2 outage_ms 300.0,30,14,21,11,4,16,9,11,4
+original,Tattu 0.3 outage_ms 300.0,30,20,27,8,1,10,2,9,1
+original,Molicel 0.3 outage_ms 300.0,30,17,24,10,3,13,5,10,2
+original,Tattu 0.4 outage_ms 300.0,30,20,28,9,1,9,2,8,1
+original,Molicel 0.4 outage_ms 300.0,30,19,27,9,1,10,3,8,1
+original,Tattu 0.5 outage_ms 300.0,30,22,28,7,1,7,1,6,0
+original,Molicel 0.5 outage_ms 300.0,30,22,27,6,1,8,2,6,0
+original,outage_ms 500.0,360,59,110,80,29,294,245,79,30
+original,Tattu 0.096 outage_ms 500.0,30,3,3,2,2,27,27,2,2
+original,Molicel 0.096 outage_ms 500.0,30,1,6,5,0,29,24,5,0
+original,Tattu 0.15 outage_ms 500.0,30,5,6,5,4,25,23,5,3
+original,Molicel 0.15 outage_ms 500.0,30,0,8,8,0,30,22,8,0
+original,Tattu 0.2 outage_ms 500.0,30,6,9,6,3,24,21,6,3
+original,Molicel 0.2 outage_ms 500.0,30,3,9,8,2,27,21,8,2
+original,Tattu 0.3 outage_ms 500.0,30,9,10,5,4,21,20,5,4
+original,Molicel 0.3 outage_ms 500.0,30,3,11,10,2,27,19,10,2
+original,Tattu 0.4 outage_ms 500.0,30,9,11,6,4,20,18,6,4
+original,Molicel 0.4 outage_ms 500.0,30,4,12,10,2,24,17,9,2
+original,Tattu 0.5 outage_ms 500.0,30,10,12,6,4,18,17,6,5
+original,Molicel 0.5 outage_ms 500.0,30,6,13,9,2,22,16,9,3
+original,push_loss_ms,1080,763,909,156,10,308,163,151,6
+original,push_loss_ms 50.0,360,306,357,51,0,54,3,51,0
+original,Tattu 0.096 push_loss_ms 50.0,30,2,28,26,0,28,2,26,0
+original,Molicel 0.096 push_loss_ms 50.0,30,4,29,25,0,26,1,25,0
+original,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+original,push_loss_ms 100.0,360,287,324,37,0,73,36,37,0
+original,Tattu 0.096 push_loss_ms 100.0,30,1,14,13,0,29,16,13,0
+original,Molicel 0.096 push_loss_ms 100.0,30,3,11,8,0,27,19,8,0
+original,Tattu 0.15 push_loss_ms 100.0,30,21,30,9,0,9,0,9,0
+original,Molicel 0.15 push_loss_ms 100.0,30,24,29,5,0,6,1,5,0
+original,Tattu 0.2 push_loss_ms 100.0,30,29,30,1,0,1,0,1,0
+original,Molicel 0.2 push_loss_ms 100.0,30,29,30,1,0,1,0,1,0
+original,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+original,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+original,push_loss_ms 200.0,360,170,228,68,10,181,124,63,6
+original,Tattu 0.096 push_loss_ms 200.0,30,0,1,1,0,30,29,1,0
+original,Molicel 0.096 push_loss_ms 200.0,30,0,2,2,0,30,28,2,0
+original,Tattu 0.15 push_loss_ms 200.0,30,2,7,5,0,28,23,5,0
+original,Molicel 0.15 push_loss_ms 200.0,30,4,9,6,1,26,21,6,1
+original,Tattu 0.2 push_loss_ms 200.0,30,7,15,9,1,23,12,12,1
+original,Molicel 0.2 push_loss_ms 200.0,30,12,23,13,2,18,7,13,2
+original,Tattu 0.3 push_loss_ms 200.0,30,21,27,8,2,8,2,7,1
+original,Molicel 0.3 push_loss_ms 200.0,30,22,27,7,2,8,2,7,1
+original,Tattu 0.4 push_loss_ms 200.0,30,23,29,7,1,5,0,5,0
+original,Molicel 0.4 push_loss_ms 200.0,30,26,28,3,1,3,0,3,0
+original,Tattu 0.5 push_loss_ms 200.0,30,25,30,5,0,1,0,1,0
+original,Molicel 0.5 push_loss_ms 200.0,30,28,30,2,0,1,0,1,0
+tuned,all,10440,5641,5971,337,7,2672,2312,360,0
+tuned,Tattu,5220,2789,2952,170,7,1334,1133,201,0
+tuned,0.096,1740,593,709,116,0,956,840,116,0
+tuned,rest,360,360,360,0,0,0,0,0,0
+tuned,rest 0.0,360,360,360,0,0,0,0,0,0
+tuned,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel,5220,2852,3019,167,0,1338,1179,159,0
+tuned,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,0.15,1740,767,841,74,0,733,658,75,0
+tuned,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,0.2,1740,912,990,78,0,470,384,86,0
+tuned,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,0.3,1740,1073,1109,40,4,245,174,71,0
+tuned,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,0.4,1740,1147,1149,5,3,170,160,10,0
+tuned,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,0.5,1740,1149,1173,24,0,98,96,2,0
+tuned,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0
+tuned,push_N,1800,1186,1400,217,3,601,361,240,0
+tuned,push_N 2.0,360,360,360,0,0,0,0,0,0
+tuned,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,push_N 5.0,360,321,360,39,0,39,0,39,0
+tuned,Tattu 0.096 push_N 5.0,30,6,30,24,0,24,0,24,0
+tuned,Molicel 0.096 push_N 5.0,30,15,30,15,0,15,0,15,0
+tuned,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0
+tuned,push_N 10.0,360,231,300,69,0,129,60,69,0
+tuned,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 push_N 10.0,30,0,30,30,0,30,0,30,0
+tuned,Molicel 0.15 push_N 10.0,30,0,30,30,0,30,0,30,0
+tuned,Tattu 0.2 push_N 10.0,30,21,30,9,0,9,0,9,0
+tuned,Molicel 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0
+tuned,push_N 15.0,360,173,234,61,0,187,121,66,0
+tuned,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 push_N 15.0,30,0,25,25,0,30,0,30,0
+tuned,Molicel 0.2 push_N 15.0,30,0,29,29,0,30,1,29,0
+tuned,Tattu 0.3 push_N 15.0,30,23,30,7,0,7,0,7,0
+tuned,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0
+tuned,push_N 20.0,360,101,146,48,3,246,180,66,0
+tuned,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.3 push_N 20.0,30,0,3,3,0,30,0,30,0
+tuned,Molicel 0.3 push_N 20.0,30,0,30,30,0,30,0,30,0
+tuned,Tattu 0.4 push_N 20.0,30,22,24,5,3,6,0,6,0
+tuned,Molicel 0.4 push_N 20.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 push_N 20.0,30,19,29,10,0,0,0,0,0
+tuned,Molicel 0.5 push_N 20.0,30,30,30,0,0,0,0,0,0
+tuned,pressure_N,1800,775,784,13,4,965,964,1,0
+tuned,pressure_N 1.0,360,360,360,0,0,0,0,0,0
+tuned,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+tuned,pressure_N 2.0,360,240,240,0,0,120,120,0,0
+tuned,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+tuned,pressure_N 4.0,360,174,170,0,4,185,184,1,0
+tuned,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.3 pressure_N 4.0,30,24,20,0,4,5,4,1,0
+tuned,Molicel 0.3 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+tuned,pressure_N 6.0,360,1,14,13,0,300,300,0,0
+tuned,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.5 pressure_N 6.0,30,1,14,13,0,0,0,0,0
+tuned,pressure_N 8.0,360,0,0,0,0,360,360,0,0
+tuned,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+tuned,offset_mm,1800,360,360,0,0,151,151,0,0
+tuned,offset_mm 1.0,360,360,360,0,0,0,0,0,0
+tuned,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+tuned,offset_mm 3.0,360,0,0,0,0,0,0,0,0
+tuned,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+tuned,offset_mm 5.0,360,0,0,0,0,0,0,0,0
+tuned,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+tuned,offset_mm 10.0,360,0,0,0,0,29,29,0,0
+tuned,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,29,29,0,0
+tuned,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+tuned,offset_mm 20.0,360,0,0,0,0,122,122,0,0
+tuned,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,2,2,0,0
+tuned,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+tuned,slope_deg,1800,720,720,0,0,320,320,0,0
+tuned,slope_deg 0.5,360,360,360,0,0,0,0,0,0
+tuned,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+tuned,slope_deg 1.0,360,360,360,0,0,0,0,0,0
+tuned,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+tuned,slope_deg 2.0,360,0,0,0,0,20,20,0,0
+tuned,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,20,20,0,0
+tuned,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+tuned,slope_deg 4.0,360,0,0,0,0,120,120,0,0
+tuned,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+tuned,slope_deg 6.0,360,0,0,0,0,180,180,0,0
+tuned,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+tuned,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+tuned,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+tuned,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+tuned,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+tuned,outage_ms,1800,1434,1438,4,0,362,353,9,0
+tuned,outage_ms 50.0,360,360,360,0,0,0,0,0,0
+tuned,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,outage_ms 100.0,360,360,360,0,0,0,0,0,0
+tuned,Tattu 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,outage_ms 200.0,360,338,339,1,0,22,21,1,0
+tuned,Tattu 0.096 outage_ms 200.0,30,25,25,0,0,5,5,0,0
+tuned,Molicel 0.096 outage_ms 200.0,30,22,22,0,0,8,8,0,0
+tuned,Tattu 0.15 outage_ms 200.0,30,28,28,0,0,2,2,0,0
+tuned,Molicel 0.15 outage_ms 200.0,30,27,27,0,0,3,3,0,0
+tuned,Tattu 0.2 outage_ms 200.0,30,28,29,1,0,2,1,1,0
+tuned,Molicel 0.2 outage_ms 200.0,30,28,28,0,0,2,2,0,0
+tuned,Tattu 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+tuned,outage_ms 300.0,360,267,269,2,0,92,87,5,0
+tuned,Tattu 0.096 outage_ms 300.0,30,13,13,0,0,17,17,0,0
+tuned,Molicel 0.096 outage_ms 300.0,30,15,15,0,0,15,15,0,0
+tuned,Tattu 0.15 outage_ms 300.0,30,19,19,0,0,11,11,0,0
+tuned,Molicel 0.15 outage_ms 300.0,30,17,18,1,0,13,12,1,0
+tuned,Tattu 0.2 outage_ms 300.0,30,22,22,0,0,8,8,0,0
+tuned,Molicel 0.2 outage_ms 300.0,30,20,21,1,0,10,9,1,0
+tuned,Tattu 0.3 outage_ms 300.0,30,27,27,0,0,2,2,0,0
+tuned,Molicel 0.3 outage_ms 300.0,30,24,24,0,0,6,5,1,0
+tuned,Tattu 0.4 outage_ms 300.0,30,28,28,0,0,2,2,0,0
+tuned,Molicel 0.4 outage_ms 300.0,30,27,27,0,0,3,3,0,0
+tuned,Tattu 0.5 outage_ms 300.0,30,28,28,0,0,2,1,1,0
+tuned,Molicel 0.5 outage_ms 300.0,30,27,27,0,0,3,2,1,0
+tuned,outage_ms 500.0,360,109,110,1,0,248,245,3,0
+tuned,Tattu 0.096 outage_ms 500.0,30,3,3,0,0,27,27,0,0
+tuned,Molicel 0.096 outage_ms 500.0,30,6,6,0,0,24,24,0,0
+tuned,Tattu 0.15 outage_ms 500.0,30,6,6,0,0,24,23,1,0
+tuned,Molicel 0.15 outage_ms 500.0,30,8,8,0,0,22,22,0,0
+tuned,Tattu 0.2 outage_ms 500.0,30,9,9,0,0,21,21,0,0
+tuned,Molicel 0.2 outage_ms 500.0,30,9,9,0,0,21,21,0,0
+tuned,Tattu 0.3 outage_ms 500.0,30,10,10,0,0,20,20,0,0
+tuned,Molicel 0.3 outage_ms 500.0,30,11,11,0,0,19,19,0,0
+tuned,Tattu 0.4 outage_ms 500.0,30,11,11,0,0,19,18,1,0
+tuned,Molicel 0.4 outage_ms 500.0,30,12,12,0,0,18,17,1,0
+tuned,Tattu 0.5 outage_ms 500.0,30,11,12,1,0,17,17,0,0
+tuned,Molicel 0.5 outage_ms 500.0,30,13,13,0,0,16,16,0,0
+tuned,push_loss_ms,1080,806,909,103,0,273,163,110,0
+tuned,push_loss_ms 50.0,360,307,357,50,0,53,3,50,0
+tuned,Tattu 0.096 push_loss_ms 50.0,30,0,28,28,0,30,2,28,0
+tuned,Molicel 0.096 push_loss_ms 50.0,30,7,29,22,0,23,1,22,0
+tuned,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+tuned,push_loss_ms 100.0,360,296,324,28,0,64,36,28,0
+tuned,Tattu 0.096 push_loss_ms 100.0,30,1,14,13,0,29,16,13,0
+tuned,Molicel 0.096 push_loss_ms 100.0,30,0,11,11,0,30,19,11,0
+tuned,Tattu 0.15 push_loss_ms 100.0,30,27,30,3,0,3,0,3,0
+tuned,Molicel 0.15 push_loss_ms 100.0,30,28,29,1,0,2,1,1,0
+tuned,Tattu 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+tuned,push_loss_ms 200.0,360,203,228,25,0,156,124,32,0
+tuned,Tattu 0.096 push_loss_ms 200.0,30,0,1,1,0,30,29,1,0
+tuned,Molicel 0.096 push_loss_ms 200.0,30,0,2,2,0,30,28,2,0
+tuned,Tattu 0.15 push_loss_ms 200.0,30,1,7,6,0,29,23,6,0
+tuned,Molicel 0.15 push_loss_ms 200.0,30,6,9,3,0,24,21,3,0
+tuned,Tattu 0.2 push_loss_ms 200.0,30,11,15,4,0,19,12,7,0
+tuned,Molicel 0.2 push_loss_ms 200.0,30,14,23,9,0,16,7,9,0
+tuned,Tattu 0.3 push_loss_ms 200.0,30,27,27,0,0,3,2,1,0
+tuned,Molicel 0.3 push_loss_ms 200.0,30,27,27,0,0,3,2,1,0
+tuned,Tattu 0.4 push_loss_ms 200.0,30,29,29,0,0,1,0,1,0
+tuned,Molicel 0.4 push_loss_ms 200.0,30,28,28,0,0,1,0,1,0
+tuned,Tattu 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0
+tuned,Molicel 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0
+sharp,all,10440,5898,5971,74,1,2324,2312,13,1
+sharp,Tattu,5220,2904,2952,49,1,1136,1133,4,1
+sharp,0.096,1740,698,709,12,1,851,840,12,1
+sharp,rest,360,360,360,0,0,0,0,0,0
+sharp,rest 0.0,360,360,360,0,0,0,0,0,0
+sharp,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel,5220,2994,3019,25,0,1188,1179,9,0
+sharp,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,0.15,1740,840,841,1,0,659,658,1,0
+sharp,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,0.2,1740,980,990,10,0,384,384,0,0
+sharp,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,0.3,1740,1102,1109,7,0,174,174,0,0
+sharp,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,0.4,1740,1131,1149,18,0,160,160,0,0
+sharp,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,0.5,1740,1147,1173,26,0,96,96,0,0
+sharp,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0
+sharp,push_N,1800,1351,1400,49,0,364,361,3,0
+sharp,push_N 2.0,360,360,360,0,0,0,0,0,0
+sharp,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,push_N 5.0,360,357,360,3,0,3,0,3,0
+sharp,Tattu 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.096 push_N 5.0,30,27,30,3,0,3,0,3,0
+sharp,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0
+sharp,push_N 10.0,360,300,300,0,0,60,60,0,0
+sharp,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0
+sharp,push_N 15.0,360,224,234,10,0,121,121,0,0
+sharp,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 push_N 15.0,30,15,25,10,0,0,0,0,0
+sharp,Molicel 0.2 push_N 15.0,30,29,29,0,0,1,1,0,0
+sharp,Tattu 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0
+sharp,push_N 20.0,360,110,146,36,0,180,180,0,0
+sharp,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.3 push_N 20.0,30,0,3,3,0,0,0,0,0
+sharp,Molicel 0.3 push_N 20.0,30,27,30,3,0,0,0,0,0
+sharp,Tattu 0.4 push_N 20.0,30,6,24,18,0,0,0,0,0
+sharp,Molicel 0.4 push_N 20.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 push_N 20.0,30,17,29,12,0,0,0,0,0
+sharp,Molicel 0.5 push_N 20.0,30,30,30,0,0,0,0,0,0
+sharp,pressure_N,1800,771,784,13,0,964,964,0,0
+sharp,pressure_N 1.0,360,360,360,0,0,0,0,0,0
+sharp,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0
+sharp,pressure_N 2.0,360,240,240,0,0,120,120,0,0
+sharp,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0
+sharp,pressure_N 4.0,360,170,170,0,0,184,184,0,0
+sharp,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.3 pressure_N 4.0,30,20,20,0,0,4,4,0,0
+sharp,Molicel 0.3 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0
+sharp,pressure_N 6.0,360,1,14,13,0,300,300,0,0
+sharp,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.5 pressure_N 6.0,30,1,14,13,0,0,0,0,0
+sharp,pressure_N 8.0,360,0,0,0,0,360,360,0,0
+sharp,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0
+sharp,offset_mm,1800,360,360,0,0,151,151,0,0
+sharp,offset_mm 1.0,360,360,360,0,0,0,0,0,0
+sharp,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0
+sharp,offset_mm 3.0,360,0,0,0,0,0,0,0,0
+sharp,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0
+sharp,offset_mm 5.0,360,0,0,0,0,0,0,0,0
+sharp,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0
+sharp,offset_mm 10.0,360,0,0,0,0,29,29,0,0
+sharp,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,29,29,0,0
+sharp,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0
+sharp,offset_mm 20.0,360,0,0,0,0,122,122,0,0
+sharp,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,2,2,0,0
+sharp,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0
+sharp,slope_deg,1800,720,720,0,0,320,320,0,0
+sharp,slope_deg 0.5,360,360,360,0,0,0,0,0,0
+sharp,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0
+sharp,slope_deg 1.0,360,360,360,0,0,0,0,0,0
+sharp,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0
+sharp,slope_deg 2.0,360,0,0,0,0,20,20,0,0
+sharp,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,20,20,0,0
+sharp,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0
+sharp,slope_deg 4.0,360,0,0,0,0,120,120,0,0
+sharp,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0
+sharp,slope_deg 6.0,360,0,0,0,0,180,180,0,0
+sharp,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+sharp,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0
+sharp,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+sharp,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+sharp,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0
+sharp,outage_ms,1800,1437,1438,1,0,353,353,0,0
+sharp,outage_ms 50.0,360,360,360,0,0,0,0,0,0
+sharp,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,outage_ms 100.0,360,360,360,0,0,0,0,0,0
+sharp,Tattu 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,outage_ms 200.0,360,339,339,0,0,21,21,0,0
+sharp,Tattu 0.096 outage_ms 200.0,30,25,25,0,0,5,5,0,0
+sharp,Molicel 0.096 outage_ms 200.0,30,22,22,0,0,8,8,0,0
+sharp,Tattu 0.15 outage_ms 200.0,30,28,28,0,0,2,2,0,0
+sharp,Molicel 0.15 outage_ms 200.0,30,27,27,0,0,3,3,0,0
+sharp,Tattu 0.2 outage_ms 200.0,30,29,29,0,0,1,1,0,0
+sharp,Molicel 0.2 outage_ms 200.0,30,28,28,0,0,2,2,0,0
+sharp,Tattu 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0
+sharp,outage_ms 300.0,360,269,269,0,0,87,87,0,0
+sharp,Tattu 0.096 outage_ms 300.0,30,13,13,0,0,17,17,0,0
+sharp,Molicel 0.096 outage_ms 300.0,30,15,15,0,0,15,15,0,0
+sharp,Tattu 0.15 outage_ms 300.0,30,19,19,0,0,11,11,0,0
+sharp,Molicel 0.15 outage_ms 300.0,30,18,18,0,0,12,12,0,0
+sharp,Tattu 0.2 outage_ms 300.0,30,22,22,0,0,8,8,0,0
+sharp,Molicel 0.2 outage_ms 300.0,30,21,21,0,0,9,9,0,0
+sharp,Tattu 0.3 outage_ms 300.0,30,27,27,0,0,2,2,0,0
+sharp,Molicel 0.3 outage_ms 300.0,30,24,24,0,0,5,5,0,0
+sharp,Tattu 0.4 outage_ms 300.0,30,28,28,0,0,2,2,0,0
+sharp,Molicel 0.4 outage_ms 300.0,30,27,27,0,0,3,3,0,0
+sharp,Tattu 0.5 outage_ms 300.0,30,28,28,0,0,1,1,0,0
+sharp,Molicel 0.5 outage_ms 300.0,30,27,27,0,0,2,2,0,0
+sharp,outage_ms 500.0,360,109,110,1,0,245,245,0,0
+sharp,Tattu 0.096 outage_ms 500.0,30,3,3,0,0,27,27,0,0
+sharp,Molicel 0.096 outage_ms 500.0,30,6,6,0,0,24,24,0,0
+sharp,Tattu 0.15 outage_ms 500.0,30,6,6,0,0,23,23,0,0
+sharp,Molicel 0.15 outage_ms 500.0,30,8,8,0,0,22,22,0,0
+sharp,Tattu 0.2 outage_ms 500.0,30,9,9,0,0,21,21,0,0
+sharp,Molicel 0.2 outage_ms 500.0,30,9,9,0,0,21,21,0,0
+sharp,Tattu 0.3 outage_ms 500.0,30,10,10,0,0,20,20,0,0
+sharp,Molicel 0.3 outage_ms 500.0,30,11,11,0,0,19,19,0,0
+sharp,Tattu 0.4 outage_ms 500.0,30,11,11,0,0,18,18,0,0
+sharp,Molicel 0.4 outage_ms 500.0,30,12,12,0,0,17,17,0,0
+sharp,Tattu 0.5 outage_ms 500.0,30,11,12,1,0,17,17,0,0
+sharp,Molicel 0.5 outage_ms 500.0,30,13,13,0,0,16,16,0,0
+sharp,push_loss_ms,1080,899,909,11,1,172,163,10,1
+sharp,push_loss_ms 50.0,360,355,357,2,0,5,3,2,0
+sharp,Tattu 0.096 push_loss_ms 50.0,30,28,28,0,0,2,2,0,0
+sharp,Molicel 0.096 push_loss_ms 50.0,30,27,29,2,0,3,1,2,0
+sharp,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0
+sharp,push_loss_ms 100.0,360,318,324,7,1,42,36,7,1
+sharp,Tattu 0.096 push_loss_ms 100.0,30,12,14,3,1,18,16,3,1
+sharp,Molicel 0.096 push_loss_ms 100.0,30,8,11,3,0,22,19,3,0
+sharp,Tattu 0.15 push_loss_ms 100.0,30,29,30,1,0,1,0,1,0
+sharp,Molicel 0.15 push_loss_ms 100.0,30,29,29,0,0,1,1,0,0
+sharp,Tattu 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0
+sharp,push_loss_ms 200.0,360,226,228,2,0,125,124,1,0
+sharp,Tattu 0.096 push_loss_ms 200.0,30,1,1,0,0,29,29,0,0
+sharp,Molicel 0.096 push_loss_ms 200.0,30,1,2,1,0,29,28,1,0
+sharp,Tattu 0.15 push_loss_ms 200.0,30,7,7,0,0,23,23,0,0
+sharp,Molicel 0.15 push_loss_ms 200.0,30,9,9,0,0,21,21,0,0
+sharp,Tattu 0.2 push_loss_ms 200.0,30,15,15,0,0,12,12,0,0
+sharp,Molicel 0.2 push_loss_ms 200.0,30,23,23,0,0,7,7,0,0
+sharp,Tattu 0.3 push_loss_ms 200.0,30,26,27,1,0,2,2,0,0
+sharp,Molicel 0.3 push_loss_ms 200.0,30,27,27,0,0,2,2,0,0
+sharp,Tattu 0.4 push_loss_ms 200.0,30,29,29,0,0,0,0,0,0
+sharp,Molicel 0.4 push_loss_ms 200.0,30,28,28,0,0,0,0,0,0
+sharp,Tattu 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0
+sharp,Molicel 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0
