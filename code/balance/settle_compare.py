@@ -16,8 +16,8 @@ def summary(pairs):
             *start_stats(pairs)]
 
 
-def compare():
-    old,new = read('reserve.csv'),read('settle.csv')
+def compare(old_name='reserve', new_name='settle', old_ctrl=Reserve, new_ctrl=Settle):
+    old,new = read(old_name+'.csv'),read(new_name+'.csv')
     expected = {(p,c,e,z,s) for p in packs for c in limits for e,z in events for s in range(30)}
     assert len(expected)==10440 and old.keys()==new.keys()==expected
     groups = defaultdict(list)
@@ -28,10 +28,10 @@ def compare():
         assert row['eq_deg']==old[k]['eq_deg']
         if e=='offset_mm' and z==20 and c>=.3:
             groups['large_offset'].append(k)
-        elif row!=old[k]:
+        elif new_name=='settle' and row!=old[k]:
             raise AssertionError(k)
         if c==.3 and s==0:
-            for log,ctrl in ((old,Reserve),(new,Settle)):
+            for log,ctrl in ((old,old_ctrl),(new,new_ctrl)):
                 values = run(k,ctrl)
                 assert log[k]['result']==values[5]
                 np.testing.assert_allclose(list(map(float,list(log[k].values())[6:])),
@@ -43,7 +43,7 @@ def compare():
     assert len(set(groups['push29']))==29
     assert all(new[k]['result']!='cutoff' for k in groups['push29'])
     assert all(passed(new[k]) for k in groups['lost12'])
-    with open('settle_compare.csv','w',newline='') as f:
+    with open(new_name+'_compare.csv','w',newline='') as f:
         out = csv.writer(f,lineterminator='\n')
         out.writerow(['group',*'trials old_pass new_pass gained lost old_cut new_cut avoided added old_relative new_relative relative_gained relative_lost'.split(),
                       *'old_tail_mps new_tail_mps old_gap_mps new_gap_mps tail_lower tail_higher'.split(),
@@ -55,6 +55,7 @@ def compare():
             if tag in ('all','large_offset'):
                 print(*row)
     previous = {k for k in old if passed(old[k])}
+    print("Изменились поля журнала в парах",sum(old[k]!=new[k] for k in old))
     assert len(previous)==7778 and all(passed(new[k]) for k in previous)
 
 
