@@ -8,6 +8,7 @@ from recovery import Recovery
 
 class Adaptive(Recovery):
     half = 20  # 100 мс при 200 Гц
+    slew = .2  # рад/с
 
     def __init__(self, pack):
         super().__init__(pack)
@@ -55,7 +56,7 @@ class Adaptive(Recovery):
     def __call__(self, x, p, v, w, cap):
         self.observe(p, v, w, cap)
         old = self.angle
-        self.angle += max(-.2*DT,min(.2*DT,self.target-old))
+        self.angle += max(-self.slew*DT,min(self.slew*DT,self.target-old))
         # Переносим состояние фильтра в новую систему отсчёта.
         self.pitch += old-self.angle
         self.trim_margin = max(abs(self.angle), self.support)
