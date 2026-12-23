@@ -18,6 +18,7 @@ class Controller:
         self.integral = integral
         self.adaptive = adaptive
         self.filtered = filtered
+        self.trim_margin = 0.
         self.bias = 0.
         self.pitch = self.rate = 0.
 
@@ -35,7 +36,7 @@ class Controller:
             u += blend*max(0.,min(1.,(.38-abs(x))/.15))*(slow-u)
         limit = cap
         if self.adaptive:
-            limit = min(cap,.075+5*abs(self.pitch)+.9*abs(v)+.5*abs(w))
+            limit = min(cap,.075+5*(abs(self.pitch)+self.trim_margin)+.9*abs(v)+.5*abs(w))
         if self.integral and abs(u)<limit and abs(v)<.04 and abs(w)<.08:
             self.bias = max(-.65,min(.65,self.bias-.55*a*x*DT))
         return max(-limit,min(limit,u))
