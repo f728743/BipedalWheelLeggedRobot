@@ -1,0 +1,14 @@
+kind,level,trials,old_pass,new_pass,old_cut,new_cut
+exact,0,120,120,120,0,0
+noise_mps,0.002,120,120,120,0,0
+noise_mps,0.005,120,120,120,0,0
+noise_mps,0.01,120,120,120,0,0
+noise_mps,0.02,120,120,120,0,0
+bias_mps,-0.01,120,120,120,0,0
+bias_mps,-0.005,120,120,120,0,0
+bias_mps,0.005,120,120,120,0,0
+bias_mps,0.01,120,120,120,0,0
+scale_pct,-5,120,120,120,0,0
+scale_pct,5,120,120,120,0,0
+delay_ms,5,120,120,120,0,0
+delay_ms,10,120,120,120,0,0
