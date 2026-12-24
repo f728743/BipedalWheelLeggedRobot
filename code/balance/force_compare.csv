@@ -1,0 +1,2353 @@
+reference,version,group,trials,old_pass,new_pass,gained,lost,old_cut,new_cut,avoided,added,old_relative,new_relative,relative_gained,relative_lost
+observer,force_exact,all,10440,5971,6504,533,0,2312,1796,516,0,7778,8311,533,0
+observer,force_exact,Tattu,5220,2952,3221,269,0,1133,874,259,0,3882,4151,269,0
+observer,force_exact,rest,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,rest 0.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,original_pass,7778,5971,5971,0,0,0,0,0,0,7778,7778,0,0
+observer,force_exact,Molicel,5220,3019,3283,264,0,1179,922,257,0,3896,4160,264,0
+observer,force_exact,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,push_N,1800,1400,1400,0,0,361,361,0,0,1400,1400,0,0
+observer,force_exact,push_N 2.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,push_N 5.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,push_N 10.0,360,300,300,0,0,60,60,0,0,300,300,0,0
+observer,force_exact,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,push_N 15.0,360,234,234,0,0,121,121,0,0,234,234,0,0
+observer,force_exact,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 push_N 15.0,30,25,25,0,0,0,0,0,0,25,25,0,0
+observer,force_exact,Molicel 0.2 push_N 15.0,30,29,29,0,0,1,1,0,0,29,29,0,0
+observer,force_exact,Tattu 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,push_N 20.0,360,146,146,0,0,180,180,0,0,146,146,0,0
+observer,force_exact,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.3 push_N 20.0,30,3,3,0,0,0,0,0,0,3,3,0,0
+observer,force_exact,Molicel 0.3 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 push_N 20.0,30,24,24,0,0,0,0,0,0,24,24,0,0
+observer,force_exact,Molicel 0.4 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 push_N 20.0,30,29,29,0,0,0,0,0,0,29,29,0,0
+observer,force_exact,Molicel 0.5 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,pressure_N,1800,784,784,0,0,964,964,0,0,784,784,0,0
+observer,force_exact,pressure_N 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,pressure_N 2.0,360,240,240,0,0,120,120,0,0,240,240,0,0
+observer,force_exact,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,pressure_N 4.0,360,170,170,0,0,184,184,0,0,170,170,0,0
+observer,force_exact,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.3 pressure_N 4.0,30,20,20,0,0,4,4,0,0,20,20,0,0
+observer,force_exact,Molicel 0.3 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,pressure_N 6.0,360,14,14,0,0,300,300,0,0,14,14,0,0
+observer,force_exact,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_exact,Molicel 0.5 pressure_N 6.0,30,14,14,0,0,0,0,0,0,14,14,0,0
+observer,force_exact,pressure_N 8.0,360,0,0,0,0,360,360,0,0,0,0,0,0
+observer,force_exact,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,offset_mm,1800,360,360,0,0,151,151,0,0,1560,1560,0,0
+observer,force_exact,offset_mm 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,offset_mm 3.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,offset_mm 5.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,offset_mm 10.0,360,0,0,0,0,29,29,0,0,300,300,0,0
+observer,force_exact,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,29,29,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,offset_mm 20.0,360,0,0,0,0,122,122,0,0,180,180,0,0
+observer,force_exact,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_exact,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,2,2,0,0,0,0,0,0
+observer,force_exact,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,slope_deg,1800,720,720,0,0,320,320,0,0,1327,1327,0,0
+observer,force_exact,slope_deg 0.5,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,slope_deg 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,slope_deg 2.0,360,0,0,0,0,20,20,0,0,339,339,0,0
+observer,force_exact,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,20,20,0,0,9,9,0,0
+observer,force_exact,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,slope_deg 4.0,360,0,0,0,0,120,120,0,0,180,180,0,0
+observer,force_exact,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_exact,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_exact,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,slope_deg 6.0,360,0,0,0,0,180,180,0,0,88,88,0,0
+observer,force_exact,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_exact,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_exact,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_exact,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,1,1,0,0
+observer,force_exact,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,27,27,0,0
+observer,force_exact,outage_ms,1800,1438,1800,362,0,353,0,353,0,1438,1800,362,0
+observer,force_exact,outage_ms 50.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,link,2880,2347,2880,533,0,516,0,516,0,2347,2880,533,0
+observer,force_exact,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,outage_ms 100.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_exact,Tattu 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,outage_ms 200.0,360,339,360,21,0,21,0,21,0,339,360,21,0
+observer,force_exact,Tattu 0.096 outage_ms 200.0,30,25,30,5,0,5,0,5,0,25,30,5,0
+observer,force_exact,Molicel 0.096 outage_ms 200.0,30,22,30,8,0,8,0,8,0,22,30,8,0
+observer,force_exact,Tattu 0.15 outage_ms 200.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+observer,force_exact,Molicel 0.15 outage_ms 200.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+observer,force_exact,Tattu 0.2 outage_ms 200.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+observer,force_exact,Molicel 0.2 outage_ms 200.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+observer,force_exact,Tattu 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,outage_ms 300.0,360,269,360,91,0,87,0,87,0,269,360,91,0
+observer,force_exact,Tattu 0.096 outage_ms 300.0,30,13,30,17,0,17,0,17,0,13,30,17,0
+observer,force_exact,Molicel 0.096 outage_ms 300.0,30,15,30,15,0,15,0,15,0,15,30,15,0
+observer,force_exact,Tattu 0.15 outage_ms 300.0,30,19,30,11,0,11,0,11,0,19,30,11,0
+observer,force_exact,Molicel 0.15 outage_ms 300.0,30,18,30,12,0,12,0,12,0,18,30,12,0
+observer,force_exact,Tattu 0.2 outage_ms 300.0,30,22,30,8,0,8,0,8,0,22,30,8,0
+observer,force_exact,Molicel 0.2 outage_ms 300.0,30,21,30,9,0,9,0,9,0,21,30,9,0
+observer,force_exact,Tattu 0.3 outage_ms 300.0,30,27,30,3,0,2,0,2,0,27,30,3,0
+observer,force_exact,Molicel 0.3 outage_ms 300.0,30,24,30,6,0,5,0,5,0,24,30,6,0
+observer,force_exact,Tattu 0.4 outage_ms 300.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+observer,force_exact,Molicel 0.4 outage_ms 300.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+observer,force_exact,Tattu 0.5 outage_ms 300.0,30,28,30,2,0,1,0,1,0,28,30,2,0
+observer,force_exact,Molicel 0.5 outage_ms 300.0,30,27,30,3,0,2,0,2,0,27,30,3,0
+observer,force_exact,outage_ms 500.0,360,110,360,250,0,245,0,245,0,110,360,250,0
+observer,force_exact,Tattu 0.096 outage_ms 500.0,30,3,30,27,0,27,0,27,0,3,30,27,0
+observer,force_exact,Molicel 0.096 outage_ms 500.0,30,6,30,24,0,24,0,24,0,6,30,24,0
+observer,force_exact,Tattu 0.15 outage_ms 500.0,30,6,30,24,0,23,0,23,0,6,30,24,0
+observer,force_exact,Molicel 0.15 outage_ms 500.0,30,8,30,22,0,22,0,22,0,8,30,22,0
+observer,force_exact,Tattu 0.2 outage_ms 500.0,30,9,30,21,0,21,0,21,0,9,30,21,0
+observer,force_exact,Molicel 0.2 outage_ms 500.0,30,9,30,21,0,21,0,21,0,9,30,21,0
+observer,force_exact,Tattu 0.3 outage_ms 500.0,30,10,30,20,0,20,0,20,0,10,30,20,0
+observer,force_exact,Molicel 0.3 outage_ms 500.0,30,11,30,19,0,19,0,19,0,11,30,19,0
+observer,force_exact,Tattu 0.4 outage_ms 500.0,30,11,30,19,0,18,0,18,0,11,30,19,0
+observer,force_exact,Molicel 0.4 outage_ms 500.0,30,12,30,18,0,17,0,17,0,12,30,18,0
+observer,force_exact,Tattu 0.5 outage_ms 500.0,30,12,30,18,0,17,0,17,0,12,30,18,0
+observer,force_exact,Molicel 0.5 outage_ms 500.0,30,13,30,17,0,16,0,16,0,13,30,17,0
+observer,force_exact,push_loss_ms,1080,909,1080,171,0,163,0,163,0,909,1080,171,0
+observer,force_exact,push_loss_ms 50.0,360,357,360,3,0,3,0,3,0,357,360,3,0
+observer,force_exact,Tattu 0.096 push_loss_ms 50.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+observer,force_exact,Molicel 0.096 push_loss_ms 50.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+observer,force_exact,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,push_loss_ms 100.0,360,324,360,36,0,36,0,36,0,324,360,36,0
+observer,force_exact,Tattu 0.096 push_loss_ms 100.0,30,14,30,16,0,16,0,16,0,14,30,16,0
+observer,force_exact,Molicel 0.096 push_loss_ms 100.0,30,11,30,19,0,19,0,19,0,11,30,19,0
+observer,force_exact,Tattu 0.15 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.15 push_loss_ms 100.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+observer,force_exact,Tattu 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,push_loss_ms 200.0,360,228,360,132,0,124,0,124,0,228,360,132,0
+observer,force_exact,Tattu 0.096 push_loss_ms 200.0,30,1,30,29,0,29,0,29,0,1,30,29,0
+observer,force_exact,Molicel 0.096 push_loss_ms 200.0,30,2,30,28,0,28,0,28,0,2,30,28,0
+observer,force_exact,Tattu 0.15 push_loss_ms 200.0,30,7,30,23,0,23,0,23,0,7,30,23,0
+observer,force_exact,Molicel 0.15 push_loss_ms 200.0,30,9,30,21,0,21,0,21,0,9,30,21,0
+observer,force_exact,Tattu 0.2 push_loss_ms 200.0,30,15,30,15,0,12,0,12,0,15,30,15,0
+observer,force_exact,Molicel 0.2 push_loss_ms 200.0,30,23,30,7,0,7,0,7,0,23,30,7,0
+observer,force_exact,Tattu 0.3 push_loss_ms 200.0,30,27,30,3,0,2,0,2,0,27,30,3,0
+observer,force_exact,Molicel 0.3 push_loss_ms 200.0,30,27,30,3,0,2,0,2,0,27,30,3,0
+observer,force_exact,Tattu 0.4 push_loss_ms 200.0,30,29,30,1,0,0,0,0,0,29,30,1,0
+observer,force_exact,Molicel 0.4 push_loss_ms 200.0,30,28,30,2,0,0,0,0,0,28,30,2,0
+observer,force_exact,Tattu 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,Molicel 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_exact,lost74,74,74,74,0,0,0,0,0,0,74,74,0,0
+observer,force_exact,lost12,12,0,0,0,0,0,0,0,0,12,12,0,0
+observer,force_exact,push29,29,28,28,0,0,0,0,0,0,28,28,0,0
+encoder_observer,force_encoder,all,10440,6022,6495,480,7,2256,1805,453,2,7845,8318,480,7
+encoder_observer,force_encoder,Tattu,5220,2982,3210,235,7,1103,881,224,2,3912,4140,235,7
+encoder_observer,force_encoder,rest,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,rest 0.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,original_pass,7778,5859,5949,94,4,90,11,81,2,7658,7748,94,4
+encoder_observer,force_encoder,Molicel,5220,3040,3285,245,0,1153,924,229,0,3933,4178,245,0
+encoder_observer,force_encoder,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,push_N,1800,1401,1399,5,7,361,360,1,0,1401,1399,5,7
+encoder_observer,force_encoder,push_N 2.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,push_N 5.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,push_N 10.0,360,300,300,0,0,60,60,0,0,300,300,0,0
+encoder_observer,force_encoder,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,push_N 15.0,360,235,234,2,3,121,120,1,0,235,234,2,3
+encoder_observer,force_encoder,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 push_N 15.0,30,26,24,1,3,0,0,0,0,26,24,1,3
+encoder_observer,force_encoder,Molicel 0.2 push_N 15.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+encoder_observer,force_encoder,Tattu 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,push_N 20.0,360,146,145,3,4,180,180,0,0,146,145,3,4
+encoder_observer,force_encoder,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.3 push_N 20.0,30,2,1,0,1,0,0,0,0,2,1,0,1
+encoder_observer,force_encoder,Molicel 0.3 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 push_N 20.0,30,24,26,3,1,0,0,0,0,24,26,3,1
+encoder_observer,force_encoder,Molicel 0.4 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 push_N 20.0,30,30,28,0,2,0,0,0,0,30,28,0,2
+encoder_observer,force_encoder,Molicel 0.5 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,pressure_N,1800,753,776,23,0,980,971,11,2,753,776,23,0
+encoder_observer,force_encoder,pressure_N 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,pressure_N 2.0,360,240,240,0,0,120,120,0,0,240,240,0,0
+encoder_observer,force_encoder,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,pressure_N 4.0,360,152,161,9,0,200,191,11,2,152,161,9,0
+encoder_observer,force_encoder,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.3 pressure_N 4.0,30,2,11,9,0,20,11,11,2,2,11,9,0
+encoder_observer,force_encoder,Molicel 0.3 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,pressure_N 6.0,360,1,15,14,0,300,300,0,0,1,15,14,0
+encoder_observer,force_encoder,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.5 pressure_N 6.0,30,1,15,14,0,0,0,0,0,1,15,14,0
+encoder_observer,force_encoder,pressure_N 8.0,360,0,0,0,0,360,360,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,offset_mm,1800,360,360,0,0,152,152,0,0,1560,1560,0,0
+encoder_observer,force_encoder,offset_mm 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,offset_mm 3.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,offset_mm 5.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,offset_mm 10.0,360,0,0,0,0,28,28,0,0,300,300,0,0
+encoder_observer,force_encoder,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,28,28,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,offset_mm 20.0,360,0,0,0,0,124,124,0,0,180,180,0,0
+encoder_observer,force_encoder,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,4,4,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,slope_deg,1800,720,720,0,0,322,322,0,0,1343,1343,0,0
+encoder_observer,force_encoder,slope_deg 0.5,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,slope_deg 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,slope_deg 2.0,360,0,0,0,0,22,22,0,0,338,338,0,0
+encoder_observer,force_encoder,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,22,22,0,0,8,8,0,0
+encoder_observer,force_encoder,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,slope_deg 4.0,360,0,0,0,0,120,120,0,0,180,180,0,0
+encoder_observer,force_encoder,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,slope_deg 6.0,360,0,0,0,0,180,180,0,0,105,105,0,0
+encoder_observer,force_encoder,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_encoder,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_encoder,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,18,18,0,0
+encoder_observer,force_encoder,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,27,27,0,0
+encoder_observer,force_encoder,outage_ms,1800,1515,1800,285,0,282,0,282,0,1515,1800,285,0
+encoder_observer,force_encoder,outage_ms 50.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,link,2880,2428,2880,452,0,441,0,441,0,2428,2880,452,0
+encoder_observer,force_encoder,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,outage_ms 100.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_encoder,Tattu 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,outage_ms 200.0,360,348,360,12,0,12,0,12,0,348,360,12,0
+encoder_observer,force_encoder,Tattu 0.096 outage_ms 200.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+encoder_observer,force_encoder,Molicel 0.096 outage_ms 200.0,30,24,30,6,0,6,0,6,0,24,30,6,0
+encoder_observer,force_encoder,Tattu 0.15 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 outage_ms 200.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+encoder_observer,force_encoder,Tattu 0.2 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 outage_ms 200.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+encoder_observer,force_encoder,Tattu 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,outage_ms 300.0,360,292,360,68,0,68,0,68,0,292,360,68,0
+encoder_observer,force_encoder,Tattu 0.096 outage_ms 300.0,30,16,30,14,0,14,0,14,0,16,30,14,0
+encoder_observer,force_encoder,Molicel 0.096 outage_ms 300.0,30,18,30,12,0,12,0,12,0,18,30,12,0
+encoder_observer,force_encoder,Tattu 0.15 outage_ms 300.0,30,23,30,7,0,7,0,7,0,23,30,7,0
+encoder_observer,force_encoder,Molicel 0.15 outage_ms 300.0,30,20,30,10,0,10,0,10,0,20,30,10,0
+encoder_observer,force_encoder,Tattu 0.2 outage_ms 300.0,30,25,30,5,0,5,0,5,0,25,30,5,0
+encoder_observer,force_encoder,Molicel 0.2 outage_ms 300.0,30,22,30,8,0,8,0,8,0,22,30,8,0
+encoder_observer,force_encoder,Tattu 0.3 outage_ms 300.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+encoder_observer,force_encoder,Molicel 0.3 outage_ms 300.0,30,26,30,4,0,4,0,4,0,26,30,4,0
+encoder_observer,force_encoder,Tattu 0.4 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 outage_ms 300.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+encoder_observer,force_encoder,Tattu 0.5 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 outage_ms 300.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+encoder_observer,force_encoder,outage_ms 500.0,360,155,360,205,0,202,0,202,0,155,360,205,0
+encoder_observer,force_encoder,Tattu 0.096 outage_ms 500.0,30,7,30,23,0,23,0,23,0,7,30,23,0
+encoder_observer,force_encoder,Molicel 0.096 outage_ms 500.0,30,5,30,25,0,25,0,25,0,5,30,25,0
+encoder_observer,force_encoder,Tattu 0.15 outage_ms 500.0,30,12,30,18,0,18,0,18,0,12,30,18,0
+encoder_observer,force_encoder,Molicel 0.15 outage_ms 500.0,30,10,30,20,0,20,0,20,0,10,30,20,0
+encoder_observer,force_encoder,Tattu 0.2 outage_ms 500.0,30,13,30,17,0,17,0,17,0,13,30,17,0
+encoder_observer,force_encoder,Molicel 0.2 outage_ms 500.0,30,13,30,17,0,16,0,16,0,13,30,17,0
+encoder_observer,force_encoder,Tattu 0.3 outage_ms 500.0,30,14,30,16,0,16,0,16,0,14,30,16,0
+encoder_observer,force_encoder,Molicel 0.3 outage_ms 500.0,30,17,30,13,0,13,0,13,0,17,30,13,0
+encoder_observer,force_encoder,Tattu 0.4 outage_ms 500.0,30,14,30,16,0,15,0,15,0,14,30,16,0
+encoder_observer,force_encoder,Molicel 0.4 outage_ms 500.0,30,17,30,13,0,13,0,13,0,17,30,13,0
+encoder_observer,force_encoder,Tattu 0.5 outage_ms 500.0,30,15,30,15,0,14,0,14,0,15,30,15,0
+encoder_observer,force_encoder,Molicel 0.5 outage_ms 500.0,30,18,30,12,0,12,0,12,0,18,30,12,0
+encoder_observer,force_encoder,push_loss_ms,1080,913,1080,167,0,159,0,159,0,913,1080,167,0
+encoder_observer,force_encoder,push_loss_ms 50.0,360,358,360,2,0,2,0,2,0,358,360,2,0
+encoder_observer,force_encoder,Tattu 0.096 push_loss_ms 50.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+encoder_observer,force_encoder,Molicel 0.096 push_loss_ms 50.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+encoder_observer,force_encoder,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,push_loss_ms 100.0,360,322,360,38,0,38,0,38,0,322,360,38,0
+encoder_observer,force_encoder,Tattu 0.096 push_loss_ms 100.0,30,12,30,18,0,18,0,18,0,12,30,18,0
+encoder_observer,force_encoder,Molicel 0.096 push_loss_ms 100.0,30,11,30,19,0,19,0,19,0,11,30,19,0
+encoder_observer,force_encoder,Tattu 0.15 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.15 push_loss_ms 100.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+encoder_observer,force_encoder,Tattu 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,push_loss_ms 200.0,360,233,360,127,0,119,0,119,0,233,360,127,0
+encoder_observer,force_encoder,Tattu 0.096 push_loss_ms 200.0,30,1,30,29,0,29,0,29,0,1,30,29,0
+encoder_observer,force_encoder,Molicel 0.096 push_loss_ms 200.0,30,1,30,29,0,29,0,29,0,1,30,29,0
+encoder_observer,force_encoder,Tattu 0.15 push_loss_ms 200.0,30,5,30,25,0,25,0,25,0,5,30,25,0
+encoder_observer,force_encoder,Molicel 0.15 push_loss_ms 200.0,30,8,30,22,0,22,0,22,0,8,30,22,0
+encoder_observer,force_encoder,Tattu 0.2 push_loss_ms 200.0,30,17,30,13,0,6,0,6,0,17,30,13,0
+encoder_observer,force_encoder,Molicel 0.2 push_loss_ms 200.0,30,25,30,5,0,5,0,5,0,25,30,5,0
+encoder_observer,force_encoder,Tattu 0.3 push_loss_ms 200.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+encoder_observer,force_encoder,Molicel 0.3 push_loss_ms 200.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+encoder_observer,force_encoder,Tattu 0.4 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.4 push_loss_ms 200.0,30,29,30,1,0,0,0,0,0,29,30,1,0
+encoder_observer,force_encoder,Tattu 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,Molicel 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_encoder,lost74,74,0,74,74,0,72,0,72,0,0,74,74,0
+encoder_observer,force_encoder,lost12,12,0,0,0,0,0,0,0,0,12,12,0,0
+encoder_observer,force_encoder,push29,29,29,29,0,0,0,0,0,0,29,29,0,0
+encoder_observer,force_hold,all,10440,6022,6043,28,7,2256,2246,12,2,7845,7866,28,7
+encoder_observer,force_hold,Tattu,5220,2982,2988,13,7,1103,1094,11,2,3912,3918,13,7
+encoder_observer,force_hold,rest,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,rest 0.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,original_pass,7778,5859,5875,20,4,90,83,9,2,7658,7674,20,4
+encoder_observer,force_hold,Molicel,5220,3040,3055,15,0,1153,1152,1,0,3933,3948,15,0
+encoder_observer,force_hold,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,push_N,1800,1401,1399,5,7,361,360,1,0,1401,1399,5,7
+encoder_observer,force_hold,push_N 2.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,push_N 5.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,push_N 10.0,360,300,300,0,0,60,60,0,0,300,300,0,0
+encoder_observer,force_hold,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,push_N 15.0,360,235,234,2,3,121,120,1,0,235,234,2,3
+encoder_observer,force_hold,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 push_N 15.0,30,26,24,1,3,0,0,0,0,26,24,1,3
+encoder_observer,force_hold,Molicel 0.2 push_N 15.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+encoder_observer,force_hold,Tattu 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,push_N 20.0,360,146,145,3,4,180,180,0,0,146,145,3,4
+encoder_observer,force_hold,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.3 push_N 20.0,30,2,1,0,1,0,0,0,0,2,1,0,1
+encoder_observer,force_hold,Molicel 0.3 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 push_N 20.0,30,24,26,3,1,0,0,0,0,24,26,3,1
+encoder_observer,force_hold,Molicel 0.4 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 push_N 20.0,30,30,28,0,2,0,0,0,0,30,28,0,2
+encoder_observer,force_hold,Molicel 0.5 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,pressure_N,1800,753,776,23,0,980,971,11,2,753,776,23,0
+encoder_observer,force_hold,pressure_N 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,pressure_N 2.0,360,240,240,0,0,120,120,0,0,240,240,0,0
+encoder_observer,force_hold,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,pressure_N 4.0,360,152,161,9,0,200,191,11,2,152,161,9,0
+encoder_observer,force_hold,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.3 pressure_N 4.0,30,2,11,9,0,20,11,11,2,2,11,9,0
+encoder_observer,force_hold,Molicel 0.3 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,pressure_N 6.0,360,1,15,14,0,300,300,0,0,1,15,14,0
+encoder_observer,force_hold,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.5 pressure_N 6.0,30,1,15,14,0,0,0,0,0,1,15,14,0
+encoder_observer,force_hold,pressure_N 8.0,360,0,0,0,0,360,360,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,offset_mm,1800,360,360,0,0,152,152,0,0,1560,1560,0,0
+encoder_observer,force_hold,offset_mm 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,offset_mm 3.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,offset_mm 5.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,offset_mm 10.0,360,0,0,0,0,28,28,0,0,300,300,0,0
+encoder_observer,force_hold,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,28,28,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,offset_mm 20.0,360,0,0,0,0,124,124,0,0,180,180,0,0
+encoder_observer,force_hold,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,4,4,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,slope_deg,1800,720,720,0,0,322,322,0,0,1343,1343,0,0
+encoder_observer,force_hold,slope_deg 0.5,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,slope_deg 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,slope_deg 2.0,360,0,0,0,0,22,22,0,0,338,338,0,0
+encoder_observer,force_hold,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,22,22,0,0,8,8,0,0
+encoder_observer,force_hold,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,slope_deg 4.0,360,0,0,0,0,120,120,0,0,180,180,0,0
+encoder_observer,force_hold,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,slope_deg 6.0,360,0,0,0,0,180,180,0,0,105,105,0,0
+encoder_observer,force_hold,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_hold,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+encoder_observer,force_hold,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,18,18,0,0
+encoder_observer,force_hold,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,27,27,0,0
+encoder_observer,force_hold,outage_ms,1800,1515,1515,0,0,282,282,0,0,1515,1515,0,0
+encoder_observer,force_hold,outage_ms 50.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,link,2880,2428,2428,0,0,441,441,0,0,2428,2428,0,0
+encoder_observer,force_hold,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,outage_ms 100.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+encoder_observer,force_hold,Tattu 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,outage_ms 200.0,360,348,348,0,0,12,12,0,0,348,348,0,0
+encoder_observer,force_hold,Tattu 0.096 outage_ms 200.0,30,28,28,0,0,2,2,0,0,28,28,0,0
+encoder_observer,force_hold,Molicel 0.096 outage_ms 200.0,30,24,24,0,0,6,6,0,0,24,24,0,0
+encoder_observer,force_hold,Tattu 0.15 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 outage_ms 200.0,30,27,27,0,0,3,3,0,0,27,27,0,0
+encoder_observer,force_hold,Tattu 0.2 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 outage_ms 200.0,30,29,29,0,0,1,1,0,0,29,29,0,0
+encoder_observer,force_hold,Tattu 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,outage_ms 300.0,360,292,292,0,0,68,68,0,0,292,292,0,0
+encoder_observer,force_hold,Tattu 0.096 outage_ms 300.0,30,16,16,0,0,14,14,0,0,16,16,0,0
+encoder_observer,force_hold,Molicel 0.096 outage_ms 300.0,30,18,18,0,0,12,12,0,0,18,18,0,0
+encoder_observer,force_hold,Tattu 0.15 outage_ms 300.0,30,23,23,0,0,7,7,0,0,23,23,0,0
+encoder_observer,force_hold,Molicel 0.15 outage_ms 300.0,30,20,20,0,0,10,10,0,0,20,20,0,0
+encoder_observer,force_hold,Tattu 0.2 outage_ms 300.0,30,25,25,0,0,5,5,0,0,25,25,0,0
+encoder_observer,force_hold,Molicel 0.2 outage_ms 300.0,30,22,22,0,0,8,8,0,0,22,22,0,0
+encoder_observer,force_hold,Tattu 0.3 outage_ms 300.0,30,28,28,0,0,2,2,0,0,28,28,0,0
+encoder_observer,force_hold,Molicel 0.3 outage_ms 300.0,30,26,26,0,0,4,4,0,0,26,26,0,0
+encoder_observer,force_hold,Tattu 0.4 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 outage_ms 300.0,30,27,27,0,0,3,3,0,0,27,27,0,0
+encoder_observer,force_hold,Tattu 0.5 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 outage_ms 300.0,30,27,27,0,0,3,3,0,0,27,27,0,0
+encoder_observer,force_hold,outage_ms 500.0,360,155,155,0,0,202,202,0,0,155,155,0,0
+encoder_observer,force_hold,Tattu 0.096 outage_ms 500.0,30,7,7,0,0,23,23,0,0,7,7,0,0
+encoder_observer,force_hold,Molicel 0.096 outage_ms 500.0,30,5,5,0,0,25,25,0,0,5,5,0,0
+encoder_observer,force_hold,Tattu 0.15 outage_ms 500.0,30,12,12,0,0,18,18,0,0,12,12,0,0
+encoder_observer,force_hold,Molicel 0.15 outage_ms 500.0,30,10,10,0,0,20,20,0,0,10,10,0,0
+encoder_observer,force_hold,Tattu 0.2 outage_ms 500.0,30,13,13,0,0,17,17,0,0,13,13,0,0
+encoder_observer,force_hold,Molicel 0.2 outage_ms 500.0,30,13,13,0,0,16,16,0,0,13,13,0,0
+encoder_observer,force_hold,Tattu 0.3 outage_ms 500.0,30,14,14,0,0,16,16,0,0,14,14,0,0
+encoder_observer,force_hold,Molicel 0.3 outage_ms 500.0,30,17,17,0,0,13,13,0,0,17,17,0,0
+encoder_observer,force_hold,Tattu 0.4 outage_ms 500.0,30,14,14,0,0,15,15,0,0,14,14,0,0
+encoder_observer,force_hold,Molicel 0.4 outage_ms 500.0,30,17,17,0,0,13,13,0,0,17,17,0,0
+encoder_observer,force_hold,Tattu 0.5 outage_ms 500.0,30,15,15,0,0,14,14,0,0,15,15,0,0
+encoder_observer,force_hold,Molicel 0.5 outage_ms 500.0,30,18,18,0,0,12,12,0,0,18,18,0,0
+encoder_observer,force_hold,push_loss_ms,1080,913,913,0,0,159,159,0,0,913,913,0,0
+encoder_observer,force_hold,push_loss_ms 50.0,360,358,358,0,0,2,2,0,0,358,358,0,0
+encoder_observer,force_hold,Tattu 0.096 push_loss_ms 50.0,30,29,29,0,0,1,1,0,0,29,29,0,0
+encoder_observer,force_hold,Molicel 0.096 push_loss_ms 50.0,30,29,29,0,0,1,1,0,0,29,29,0,0
+encoder_observer,force_hold,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,push_loss_ms 100.0,360,322,322,0,0,38,38,0,0,322,322,0,0
+encoder_observer,force_hold,Tattu 0.096 push_loss_ms 100.0,30,12,12,0,0,18,18,0,0,12,12,0,0
+encoder_observer,force_hold,Molicel 0.096 push_loss_ms 100.0,30,11,11,0,0,19,19,0,0,11,11,0,0
+encoder_observer,force_hold,Tattu 0.15 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.15 push_loss_ms 100.0,30,29,29,0,0,1,1,0,0,29,29,0,0
+encoder_observer,force_hold,Tattu 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,push_loss_ms 200.0,360,233,233,0,0,119,119,0,0,233,233,0,0
+encoder_observer,force_hold,Tattu 0.096 push_loss_ms 200.0,30,1,1,0,0,29,29,0,0,1,1,0,0
+encoder_observer,force_hold,Molicel 0.096 push_loss_ms 200.0,30,1,1,0,0,29,29,0,0,1,1,0,0
+encoder_observer,force_hold,Tattu 0.15 push_loss_ms 200.0,30,5,5,0,0,25,25,0,0,5,5,0,0
+encoder_observer,force_hold,Molicel 0.15 push_loss_ms 200.0,30,8,8,0,0,22,22,0,0,8,8,0,0
+encoder_observer,force_hold,Tattu 0.2 push_loss_ms 200.0,30,17,17,0,0,6,6,0,0,17,17,0,0
+encoder_observer,force_hold,Molicel 0.2 push_loss_ms 200.0,30,25,25,0,0,5,5,0,0,25,25,0,0
+encoder_observer,force_hold,Tattu 0.3 push_loss_ms 200.0,30,29,29,0,0,1,1,0,0,29,29,0,0
+encoder_observer,force_hold,Molicel 0.3 push_loss_ms 200.0,30,28,28,0,0,2,2,0,0,28,28,0,0
+encoder_observer,force_hold,Tattu 0.4 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.4 push_loss_ms 200.0,30,29,29,0,0,0,0,0,0,29,29,0,0
+encoder_observer,force_hold,Tattu 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,Molicel 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+encoder_observer,force_hold,lost74,74,0,0,0,0,72,72,0,0,0,0,0,0
+encoder_observer,force_hold,lost12,12,0,0,0,0,0,0,0,0,12,12,0,0
+encoder_observer,force_hold,push29,29,29,29,0,0,0,0,0,0,29,29,0,0
+force_hold,force_encoder,all,10440,6043,6495,452,0,2246,1805,441,0,7866,8318,452,0
+force_hold,force_encoder,Tattu,5220,2988,3210,222,0,1094,881,213,0,3918,4140,222,0
+force_hold,force_encoder,rest,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,rest 0.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,original_pass,7778,5875,5949,74,0,83,11,72,0,7674,7748,74,0
+force_hold,force_encoder,Molicel,5220,3055,3285,230,0,1152,924,228,0,3948,4178,230,0
+force_hold,force_encoder,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,push_N,1800,1399,1399,0,0,360,360,0,0,1399,1399,0,0
+force_hold,force_encoder,push_N 2.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,push_N 5.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,push_N 10.0,360,300,300,0,0,60,60,0,0,300,300,0,0
+force_hold,force_encoder,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,push_N 15.0,360,234,234,0,0,120,120,0,0,234,234,0,0
+force_hold,force_encoder,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 push_N 15.0,30,24,24,0,0,0,0,0,0,24,24,0,0
+force_hold,force_encoder,Molicel 0.2 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,push_N 20.0,360,145,145,0,0,180,180,0,0,145,145,0,0
+force_hold,force_encoder,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.3 push_N 20.0,30,1,1,0,0,0,0,0,0,1,1,0,0
+force_hold,force_encoder,Molicel 0.3 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 push_N 20.0,30,26,26,0,0,0,0,0,0,26,26,0,0
+force_hold,force_encoder,Molicel 0.4 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 push_N 20.0,30,28,28,0,0,0,0,0,0,28,28,0,0
+force_hold,force_encoder,Molicel 0.5 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,pressure_N,1800,776,776,0,0,971,971,0,0,776,776,0,0
+force_hold,force_encoder,pressure_N 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,pressure_N 2.0,360,240,240,0,0,120,120,0,0,240,240,0,0
+force_hold,force_encoder,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,pressure_N 4.0,360,161,161,0,0,191,191,0,0,161,161,0,0
+force_hold,force_encoder,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.3 pressure_N 4.0,30,11,11,0,0,11,11,0,0,11,11,0,0
+force_hold,force_encoder,Molicel 0.3 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,pressure_N 6.0,360,15,15,0,0,300,300,0,0,15,15,0,0
+force_hold,force_encoder,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.5 pressure_N 6.0,30,15,15,0,0,0,0,0,0,15,15,0,0
+force_hold,force_encoder,pressure_N 8.0,360,0,0,0,0,360,360,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,offset_mm,1800,360,360,0,0,152,152,0,0,1560,1560,0,0
+force_hold,force_encoder,offset_mm 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,offset_mm 3.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,offset_mm 5.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,offset_mm 10.0,360,0,0,0,0,28,28,0,0,300,300,0,0
+force_hold,force_encoder,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,28,28,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,offset_mm 20.0,360,0,0,0,0,124,124,0,0,180,180,0,0
+force_hold,force_encoder,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,4,4,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,slope_deg,1800,720,720,0,0,322,322,0,0,1343,1343,0,0
+force_hold,force_encoder,slope_deg 0.5,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,slope_deg 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,slope_deg 2.0,360,0,0,0,0,22,22,0,0,338,338,0,0
+force_hold,force_encoder,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,22,22,0,0,8,8,0,0
+force_hold,force_encoder,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,slope_deg 4.0,360,0,0,0,0,120,120,0,0,180,180,0,0
+force_hold,force_encoder,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,slope_deg 6.0,360,0,0,0,0,180,180,0,0,105,105,0,0
+force_hold,force_encoder,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_hold,force_encoder,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_hold,force_encoder,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,18,18,0,0
+force_hold,force_encoder,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,27,27,0,0
+force_hold,force_encoder,outage_ms,1800,1515,1800,285,0,282,0,282,0,1515,1800,285,0
+force_hold,force_encoder,outage_ms 50.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,link,2880,2428,2880,452,0,441,0,441,0,2428,2880,452,0
+force_hold,force_encoder,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,outage_ms 100.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_hold,force_encoder,Tattu 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,outage_ms 200.0,360,348,360,12,0,12,0,12,0,348,360,12,0
+force_hold,force_encoder,Tattu 0.096 outage_ms 200.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+force_hold,force_encoder,Molicel 0.096 outage_ms 200.0,30,24,30,6,0,6,0,6,0,24,30,6,0
+force_hold,force_encoder,Tattu 0.15 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 outage_ms 200.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+force_hold,force_encoder,Tattu 0.2 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 outage_ms 200.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+force_hold,force_encoder,Tattu 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,outage_ms 300.0,360,292,360,68,0,68,0,68,0,292,360,68,0
+force_hold,force_encoder,Tattu 0.096 outage_ms 300.0,30,16,30,14,0,14,0,14,0,16,30,14,0
+force_hold,force_encoder,Molicel 0.096 outage_ms 300.0,30,18,30,12,0,12,0,12,0,18,30,12,0
+force_hold,force_encoder,Tattu 0.15 outage_ms 300.0,30,23,30,7,0,7,0,7,0,23,30,7,0
+force_hold,force_encoder,Molicel 0.15 outage_ms 300.0,30,20,30,10,0,10,0,10,0,20,30,10,0
+force_hold,force_encoder,Tattu 0.2 outage_ms 300.0,30,25,30,5,0,5,0,5,0,25,30,5,0
+force_hold,force_encoder,Molicel 0.2 outage_ms 300.0,30,22,30,8,0,8,0,8,0,22,30,8,0
+force_hold,force_encoder,Tattu 0.3 outage_ms 300.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+force_hold,force_encoder,Molicel 0.3 outage_ms 300.0,30,26,30,4,0,4,0,4,0,26,30,4,0
+force_hold,force_encoder,Tattu 0.4 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 outage_ms 300.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+force_hold,force_encoder,Tattu 0.5 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 outage_ms 300.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+force_hold,force_encoder,outage_ms 500.0,360,155,360,205,0,202,0,202,0,155,360,205,0
+force_hold,force_encoder,Tattu 0.096 outage_ms 500.0,30,7,30,23,0,23,0,23,0,7,30,23,0
+force_hold,force_encoder,Molicel 0.096 outage_ms 500.0,30,5,30,25,0,25,0,25,0,5,30,25,0
+force_hold,force_encoder,Tattu 0.15 outage_ms 500.0,30,12,30,18,0,18,0,18,0,12,30,18,0
+force_hold,force_encoder,Molicel 0.15 outage_ms 500.0,30,10,30,20,0,20,0,20,0,10,30,20,0
+force_hold,force_encoder,Tattu 0.2 outage_ms 500.0,30,13,30,17,0,17,0,17,0,13,30,17,0
+force_hold,force_encoder,Molicel 0.2 outage_ms 500.0,30,13,30,17,0,16,0,16,0,13,30,17,0
+force_hold,force_encoder,Tattu 0.3 outage_ms 500.0,30,14,30,16,0,16,0,16,0,14,30,16,0
+force_hold,force_encoder,Molicel 0.3 outage_ms 500.0,30,17,30,13,0,13,0,13,0,17,30,13,0
+force_hold,force_encoder,Tattu 0.4 outage_ms 500.0,30,14,30,16,0,15,0,15,0,14,30,16,0
+force_hold,force_encoder,Molicel 0.4 outage_ms 500.0,30,17,30,13,0,13,0,13,0,17,30,13,0
+force_hold,force_encoder,Tattu 0.5 outage_ms 500.0,30,15,30,15,0,14,0,14,0,15,30,15,0
+force_hold,force_encoder,Molicel 0.5 outage_ms 500.0,30,18,30,12,0,12,0,12,0,18,30,12,0
+force_hold,force_encoder,push_loss_ms,1080,913,1080,167,0,159,0,159,0,913,1080,167,0
+force_hold,force_encoder,push_loss_ms 50.0,360,358,360,2,0,2,0,2,0,358,360,2,0
+force_hold,force_encoder,Tattu 0.096 push_loss_ms 50.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+force_hold,force_encoder,Molicel 0.096 push_loss_ms 50.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+force_hold,force_encoder,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,push_loss_ms 100.0,360,322,360,38,0,38,0,38,0,322,360,38,0
+force_hold,force_encoder,Tattu 0.096 push_loss_ms 100.0,30,12,30,18,0,18,0,18,0,12,30,18,0
+force_hold,force_encoder,Molicel 0.096 push_loss_ms 100.0,30,11,30,19,0,19,0,19,0,11,30,19,0
+force_hold,force_encoder,Tattu 0.15 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.15 push_loss_ms 100.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+force_hold,force_encoder,Tattu 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,push_loss_ms 200.0,360,233,360,127,0,119,0,119,0,233,360,127,0
+force_hold,force_encoder,Tattu 0.096 push_loss_ms 200.0,30,1,30,29,0,29,0,29,0,1,30,29,0
+force_hold,force_encoder,Molicel 0.096 push_loss_ms 200.0,30,1,30,29,0,29,0,29,0,1,30,29,0
+force_hold,force_encoder,Tattu 0.15 push_loss_ms 200.0,30,5,30,25,0,25,0,25,0,5,30,25,0
+force_hold,force_encoder,Molicel 0.15 push_loss_ms 200.0,30,8,30,22,0,22,0,22,0,8,30,22,0
+force_hold,force_encoder,Tattu 0.2 push_loss_ms 200.0,30,17,30,13,0,6,0,6,0,17,30,13,0
+force_hold,force_encoder,Molicel 0.2 push_loss_ms 200.0,30,25,30,5,0,5,0,5,0,25,30,5,0
+force_hold,force_encoder,Tattu 0.3 push_loss_ms 200.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+force_hold,force_encoder,Molicel 0.3 push_loss_ms 200.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+force_hold,force_encoder,Tattu 0.4 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.4 push_loss_ms 200.0,30,29,30,1,0,0,0,0,0,29,30,1,0
+force_hold,force_encoder,Tattu 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,Molicel 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_hold,force_encoder,lost74,74,0,74,74,0,72,0,72,0,0,74,74,0
+force_hold,force_encoder,lost12,12,0,0,0,0,0,0,0,0,12,12,0,0
+force_hold,force_encoder,push29,29,29,29,0,0,0,0,0,0,29,29,0,0
+observer,force_encoder,all,10440,5971,6495,546,22,2312,1805,525,18,7778,8318,570,30
+observer,force_encoder,Tattu,5220,2952,3210,277,19,1133,881,260,8,3882,4140,277,19
+observer,force_encoder,rest,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,rest 0.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,original_pass,7778,5971,5949,0,22,0,11,0,11,7778,7748,0,30
+observer,force_encoder,Molicel,5220,3019,3285,269,3,1179,924,265,10,3896,4178,293,11
+observer,force_encoder,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,push_N,1800,1400,1399,6,7,361,360,1,0,1400,1399,6,7
+observer,force_encoder,push_N 2.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,push_N 5.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,push_N 10.0,360,300,300,0,0,60,60,0,0,300,300,0,0
+observer,force_encoder,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,push_N 15.0,360,234,234,4,4,121,120,1,0,234,234,4,4
+observer,force_encoder,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 push_N 15.0,30,25,24,3,4,0,0,0,0,25,24,3,4
+observer,force_encoder,Molicel 0.2 push_N 15.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+observer,force_encoder,Tattu 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,push_N 20.0,360,146,145,2,3,180,180,0,0,146,145,2,3
+observer,force_encoder,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.3 push_N 20.0,30,3,1,0,2,0,0,0,0,3,1,0,2
+observer,force_encoder,Molicel 0.3 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 push_N 20.0,30,24,26,2,0,0,0,0,0,24,26,2,0
+observer,force_encoder,Molicel 0.4 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 push_N 20.0,30,29,28,0,1,0,0,0,0,29,28,0,1
+observer,force_encoder,Molicel 0.5 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,pressure_N,1800,784,776,7,15,964,971,1,8,784,776,7,15
+observer,force_encoder,pressure_N 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,pressure_N 2.0,360,240,240,0,0,120,120,0,0,240,240,0,0
+observer,force_encoder,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,pressure_N 4.0,360,170,161,3,12,184,191,1,8,170,161,3,12
+observer,force_encoder,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.3 pressure_N 4.0,30,20,11,3,12,4,11,1,8,20,11,3,12
+observer,force_encoder,Molicel 0.3 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,pressure_N 6.0,360,14,15,4,3,300,300,0,0,14,15,4,3
+observer,force_encoder,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.5 pressure_N 6.0,30,14,15,4,3,0,0,0,0,14,15,4,3
+observer,force_encoder,pressure_N 8.0,360,0,0,0,0,360,360,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,offset_mm,1800,360,360,0,0,151,152,1,2,1560,1560,0,0
+observer,force_encoder,offset_mm 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,offset_mm 3.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,offset_mm 5.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,offset_mm 10.0,360,0,0,0,0,29,28,1,0,300,300,0,0
+observer,force_encoder,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,29,28,1,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,offset_mm 20.0,360,0,0,0,0,122,124,0,2,180,180,0,0
+observer,force_encoder,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,2,4,0,2,0,0,0,0
+observer,force_encoder,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,slope_deg,1800,720,720,0,0,320,322,6,8,1327,1343,24,8
+observer,force_encoder,slope_deg 0.5,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,slope_deg 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,slope_deg 2.0,360,0,0,0,0,20,22,6,8,339,338,6,7
+observer,force_encoder,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,20,22,6,8,9,8,6,7
+observer,force_encoder,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,slope_deg 4.0,360,0,0,0,0,120,120,0,0,180,180,0,0
+observer,force_encoder,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,slope_deg 6.0,360,0,0,0,0,180,180,0,0,88,105,18,1
+observer,force_encoder,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_encoder,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+observer,force_encoder,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,1,18,17,0
+observer,force_encoder,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,27,27,1,1
+observer,force_encoder,outage_ms,1800,1438,1800,362,0,353,0,353,0,1438,1800,362,0
+observer,force_encoder,outage_ms 50.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,link,2880,2347,2880,533,0,516,0,516,0,2347,2880,533,0
+observer,force_encoder,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,outage_ms 100.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+observer,force_encoder,Tattu 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,outage_ms 200.0,360,339,360,21,0,21,0,21,0,339,360,21,0
+observer,force_encoder,Tattu 0.096 outage_ms 200.0,30,25,30,5,0,5,0,5,0,25,30,5,0
+observer,force_encoder,Molicel 0.096 outage_ms 200.0,30,22,30,8,0,8,0,8,0,22,30,8,0
+observer,force_encoder,Tattu 0.15 outage_ms 200.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+observer,force_encoder,Molicel 0.15 outage_ms 200.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+observer,force_encoder,Tattu 0.2 outage_ms 200.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+observer,force_encoder,Molicel 0.2 outage_ms 200.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+observer,force_encoder,Tattu 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,outage_ms 300.0,360,269,360,91,0,87,0,87,0,269,360,91,0
+observer,force_encoder,Tattu 0.096 outage_ms 300.0,30,13,30,17,0,17,0,17,0,13,30,17,0
+observer,force_encoder,Molicel 0.096 outage_ms 300.0,30,15,30,15,0,15,0,15,0,15,30,15,0
+observer,force_encoder,Tattu 0.15 outage_ms 300.0,30,19,30,11,0,11,0,11,0,19,30,11,0
+observer,force_encoder,Molicel 0.15 outage_ms 300.0,30,18,30,12,0,12,0,12,0,18,30,12,0
+observer,force_encoder,Tattu 0.2 outage_ms 300.0,30,22,30,8,0,8,0,8,0,22,30,8,0
+observer,force_encoder,Molicel 0.2 outage_ms 300.0,30,21,30,9,0,9,0,9,0,21,30,9,0
+observer,force_encoder,Tattu 0.3 outage_ms 300.0,30,27,30,3,0,2,0,2,0,27,30,3,0
+observer,force_encoder,Molicel 0.3 outage_ms 300.0,30,24,30,6,0,5,0,5,0,24,30,6,0
+observer,force_encoder,Tattu 0.4 outage_ms 300.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+observer,force_encoder,Molicel 0.4 outage_ms 300.0,30,27,30,3,0,3,0,3,0,27,30,3,0
+observer,force_encoder,Tattu 0.5 outage_ms 300.0,30,28,30,2,0,1,0,1,0,28,30,2,0
+observer,force_encoder,Molicel 0.5 outage_ms 300.0,30,27,30,3,0,2,0,2,0,27,30,3,0
+observer,force_encoder,outage_ms 500.0,360,110,360,250,0,245,0,245,0,110,360,250,0
+observer,force_encoder,Tattu 0.096 outage_ms 500.0,30,3,30,27,0,27,0,27,0,3,30,27,0
+observer,force_encoder,Molicel 0.096 outage_ms 500.0,30,6,30,24,0,24,0,24,0,6,30,24,0
+observer,force_encoder,Tattu 0.15 outage_ms 500.0,30,6,30,24,0,23,0,23,0,6,30,24,0
+observer,force_encoder,Molicel 0.15 outage_ms 500.0,30,8,30,22,0,22,0,22,0,8,30,22,0
+observer,force_encoder,Tattu 0.2 outage_ms 500.0,30,9,30,21,0,21,0,21,0,9,30,21,0
+observer,force_encoder,Molicel 0.2 outage_ms 500.0,30,9,30,21,0,21,0,21,0,9,30,21,0
+observer,force_encoder,Tattu 0.3 outage_ms 500.0,30,10,30,20,0,20,0,20,0,10,30,20,0
+observer,force_encoder,Molicel 0.3 outage_ms 500.0,30,11,30,19,0,19,0,19,0,11,30,19,0
+observer,force_encoder,Tattu 0.4 outage_ms 500.0,30,11,30,19,0,18,0,18,0,11,30,19,0
+observer,force_encoder,Molicel 0.4 outage_ms 500.0,30,12,30,18,0,17,0,17,0,12,30,18,0
+observer,force_encoder,Tattu 0.5 outage_ms 500.0,30,12,30,18,0,17,0,17,0,12,30,18,0
+observer,force_encoder,Molicel 0.5 outage_ms 500.0,30,13,30,17,0,16,0,16,0,13,30,17,0
+observer,force_encoder,push_loss_ms,1080,909,1080,171,0,163,0,163,0,909,1080,171,0
+observer,force_encoder,push_loss_ms 50.0,360,357,360,3,0,3,0,3,0,357,360,3,0
+observer,force_encoder,Tattu 0.096 push_loss_ms 50.0,30,28,30,2,0,2,0,2,0,28,30,2,0
+observer,force_encoder,Molicel 0.096 push_loss_ms 50.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+observer,force_encoder,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,push_loss_ms 100.0,360,324,360,36,0,36,0,36,0,324,360,36,0
+observer,force_encoder,Tattu 0.096 push_loss_ms 100.0,30,14,30,16,0,16,0,16,0,14,30,16,0
+observer,force_encoder,Molicel 0.096 push_loss_ms 100.0,30,11,30,19,0,19,0,19,0,11,30,19,0
+observer,force_encoder,Tattu 0.15 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.15 push_loss_ms 100.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+observer,force_encoder,Tattu 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,push_loss_ms 200.0,360,228,360,132,0,124,0,124,0,228,360,132,0
+observer,force_encoder,Tattu 0.096 push_loss_ms 200.0,30,1,30,29,0,29,0,29,0,1,30,29,0
+observer,force_encoder,Molicel 0.096 push_loss_ms 200.0,30,2,30,28,0,28,0,28,0,2,30,28,0
+observer,force_encoder,Tattu 0.15 push_loss_ms 200.0,30,7,30,23,0,23,0,23,0,7,30,23,0
+observer,force_encoder,Molicel 0.15 push_loss_ms 200.0,30,9,30,21,0,21,0,21,0,9,30,21,0
+observer,force_encoder,Tattu 0.2 push_loss_ms 200.0,30,15,30,15,0,12,0,12,0,15,30,15,0
+observer,force_encoder,Molicel 0.2 push_loss_ms 200.0,30,23,30,7,0,7,0,7,0,23,30,7,0
+observer,force_encoder,Tattu 0.3 push_loss_ms 200.0,30,27,30,3,0,2,0,2,0,27,30,3,0
+observer,force_encoder,Molicel 0.3 push_loss_ms 200.0,30,27,30,3,0,2,0,2,0,27,30,3,0
+observer,force_encoder,Tattu 0.4 push_loss_ms 200.0,30,29,30,1,0,0,0,0,0,29,30,1,0
+observer,force_encoder,Molicel 0.4 push_loss_ms 200.0,30,28,30,2,0,0,0,0,0,28,30,2,0
+observer,force_encoder,Tattu 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,Molicel 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+observer,force_encoder,lost74,74,74,74,0,0,0,0,0,0,74,74,0,0
+observer,force_encoder,lost12,12,0,0,0,0,0,0,0,0,12,12,0,0
+observer,force_encoder,push29,29,28,29,1,0,0,0,0,0,28,29,1,0
+force_exact,force_encoder,all,10440,6504,6495,13,22,1796,1805,9,18,8311,8318,37,30
+force_exact,force_encoder,Tattu,5220,3221,3210,8,19,874,881,1,8,4151,4140,8,19
+force_exact,force_encoder,rest,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,rest 0.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,original_pass,7778,5971,5949,0,22,0,11,0,11,7778,7748,0,30
+force_exact,force_encoder,Molicel,5220,3283,3285,5,3,922,924,8,10,4160,4178,29,11
+force_exact,force_encoder,Molicel 0.096 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 rest 0.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,push_N,1800,1400,1399,6,7,361,360,1,0,1400,1399,6,7
+force_exact,force_encoder,push_N 2.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 push_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,push_N 5.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 push_N 5.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,push_N 10.0,360,300,300,0,0,60,60,0,0,300,300,0,0
+force_exact,force_encoder,Tattu 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 push_N 10.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 push_N 10.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,push_N 15.0,360,234,234,4,4,121,120,1,0,234,234,4,4
+force_exact,force_encoder,Tattu 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 push_N 15.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 push_N 15.0,30,25,24,3,4,0,0,0,0,25,24,3,4
+force_exact,force_encoder,Molicel 0.2 push_N 15.0,30,29,30,1,0,1,0,1,0,29,30,1,0
+force_exact,force_encoder,Tattu 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 push_N 15.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,push_N 20.0,360,146,145,2,3,180,180,0,0,146,145,2,3
+force_exact,force_encoder,Tattu 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.2 push_N 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.3 push_N 20.0,30,3,1,0,2,0,0,0,0,3,1,0,2
+force_exact,force_encoder,Molicel 0.3 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 push_N 20.0,30,24,26,2,0,0,0,0,0,24,26,2,0
+force_exact,force_encoder,Molicel 0.4 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 push_N 20.0,30,29,28,0,1,0,0,0,0,29,28,0,1
+force_exact,force_encoder,Molicel 0.5 push_N 20.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,pressure_N,1800,784,776,7,15,964,971,1,8,784,776,7,15
+force_exact,force_encoder,pressure_N 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 pressure_N 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,pressure_N 2.0,360,240,240,0,0,120,120,0,0,240,240,0,0
+force_exact,force_encoder,Tattu 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 pressure_N 2.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 pressure_N 2.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,pressure_N 4.0,360,170,161,3,12,184,191,1,8,170,161,3,12
+force_exact,force_encoder,Tattu 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.2 pressure_N 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.3 pressure_N 4.0,30,20,11,3,12,4,11,1,8,20,11,3,12
+force_exact,force_encoder,Molicel 0.3 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 pressure_N 4.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,pressure_N 6.0,360,14,15,4,3,300,300,0,0,14,15,4,3
+force_exact,force_encoder,Tattu 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.2 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.3 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.4 pressure_N 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.5 pressure_N 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.5 pressure_N 6.0,30,14,15,4,3,0,0,0,0,14,15,4,3
+force_exact,force_encoder,pressure_N 8.0,360,0,0,0,0,360,360,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.2 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.3 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.4 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.5 pressure_N 8.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,offset_mm,1800,360,360,0,0,151,152,1,2,1560,1560,0,0
+force_exact,force_encoder,offset_mm 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 offset_mm 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,offset_mm 3.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 offset_mm 3.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,offset_mm 5.0,360,0,0,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 offset_mm 5.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,offset_mm 10.0,360,0,0,0,0,29,28,1,0,300,300,0,0
+force_exact,force_encoder,Tattu 0.096 offset_mm 10.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 offset_mm 10.0,30,0,0,0,0,29,28,1,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 offset_mm 10.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,offset_mm 20.0,360,0,0,0,0,122,124,0,2,180,180,0,0
+force_exact,force_encoder,Tattu 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 offset_mm 20.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 offset_mm 20.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.2 offset_mm 20.0,30,0,0,0,0,2,4,0,2,0,0,0,0
+force_exact,force_encoder,Tattu 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 offset_mm 20.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,slope_deg,1800,720,720,0,0,320,322,6,8,1327,1343,24,8
+force_exact,force_encoder,slope_deg 0.5,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 slope_deg 0.5,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,slope_deg 1.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 slope_deg 1.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,slope_deg 2.0,360,0,0,0,0,20,22,6,8,339,338,6,7
+force_exact,force_encoder,Tattu 0.096 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 slope_deg 2.0,30,0,0,0,0,20,22,6,8,9,8,6,7
+force_exact,force_encoder,Tattu 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 slope_deg 2.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,slope_deg 4.0,360,0,0,0,0,120,120,0,0,180,180,0,0
+force_exact,force_encoder,Tattu 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 slope_deg 4.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.2 slope_deg 4.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 slope_deg 4.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,slope_deg 6.0,360,0,0,0,0,180,180,0,0,88,105,18,1
+force_exact,force_encoder,Tattu 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.096 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.15 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.2 slope_deg 6.0,30,0,0,0,0,30,30,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_exact,force_encoder,Molicel 0.3 slope_deg 6.0,30,0,0,0,0,0,0,0,0,0,0,0,0
+force_exact,force_encoder,Tattu 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 slope_deg 6.0,30,0,0,0,0,0,0,0,0,1,18,17,0
+force_exact,force_encoder,Tattu 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 slope_deg 6.0,30,0,0,0,0,0,0,0,0,27,27,1,1
+force_exact,force_encoder,outage_ms,1800,1800,1800,0,0,0,0,0,0,1800,1800,0,0
+force_exact,force_encoder,outage_ms 50.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,link,2880,2880,2880,0,0,0,0,0,0,2880,2880,0,0
+force_exact,force_encoder,Molicel 0.096 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 outage_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,outage_ms 100.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 outage_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,outage_ms 200.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 outage_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,outage_ms 300.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 outage_ms 300.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,outage_ms 500.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 outage_ms 500.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,push_loss_ms,1080,1080,1080,0,0,0,0,0,0,1080,1080,0,0
+force_exact,force_encoder,push_loss_ms 50.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 push_loss_ms 50.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,push_loss_ms 100.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 push_loss_ms 100.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,push_loss_ms 200.0,360,360,360,0,0,0,0,0,0,360,360,0,0
+force_exact,force_encoder,Tattu 0.096 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.096 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.15 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.15 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.2 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.2 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.3 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.3 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.4 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.4 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Tattu 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,Molicel 0.5 push_loss_ms 200.0,30,30,30,0,0,0,0,0,0,30,30,0,0
+force_exact,force_encoder,lost74,74,74,74,0,0,0,0,0,0,74,74,0,0
+force_exact,force_encoder,lost12,12,0,0,0,0,0,0,0,0,12,12,0,0
+force_exact,force_encoder,push29,29,28,29,1,0,0,0,0,0,28,29,1,0

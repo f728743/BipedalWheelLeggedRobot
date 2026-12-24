@@ -28,6 +28,7 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, tick
     assert case.delay_ms >= case.jitter_ms
     phi = np.random.default_rng(phase).uniform(0,2*math.pi)
     pending = {}
+    receive = getattr(controller, "receive", None)
     last, held, gap = -1, 0., 0.
     tr = []
     for n, (ep,ew) in enumerate(errors):
@@ -35,13 +36,16 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, tick
         if controller is not None:
             cmd = controller(x, p+ep, v, w+5*ew, cap)
         pending[arrivals[n]] = (n, max(-cap,min(cap,cmd)))
+        fresh = False
         if n in pending:
             seq, val = pending.pop(n)
             if seq > last and not (200 <= n < 200+outage):
                 last, held = seq, val
-        u = math.copysign(max(0.,abs(held)-case.dead),held)
+                fresh = True
+        applied = receive(n,fresh,held,p+ep,w+5*ew,cap) if receive else held
+        u = math.copysign(max(0.,abs(applied)-case.dead),applied)
         if mode == "limit":
-            u = max(-cap+case.dead,min(cap-case.dead,held))
+            u = max(-cap+case.dead,min(cap-case.dead,applied))
         elif mode == "rescale":
             u *= cap/(cap-case.dead)
         if u:

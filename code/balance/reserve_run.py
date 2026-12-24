@@ -22,6 +22,7 @@ def simulate_trace(factory,pack,scenario):
         commands.append(cmd)
         return cmd
 
+    record.receive = getattr(ctrl,"receive",None)
     tr,start = scenario(record)
     return ctrl,tr,start,commands
 
