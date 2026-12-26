@@ -9,3 +9,7 @@ build/force.so: force.cpp force.hpp models.inc bridge.cpp
 build/force-s3.o: force.cpp force.hpp models.inc
 	mkdir -p build
 	$(XTENSA) $(CXXFLAGS) -c force.cpp -o $@
+
+build/response.so: force.cpp force.hpp models.inc response.cpp response.hpp tilt.hpp guard.hpp
+	mkdir -p build
+	$(CXX) $(CXXFLAGS) -fPIC -shared force.cpp response.cpp -o $@

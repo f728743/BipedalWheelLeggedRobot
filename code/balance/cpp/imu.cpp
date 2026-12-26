@@ -5,8 +5,10 @@
 #include <esp_timer.h>
 #include <cmath>
 
+#include "icm.hpp"
 namespace {
-constexpr int cs=10, zero=400, ticks=3000;
+using namespace icm;
+constexpr int zero=400, ticks=3000;
 constexpr double rad=3.141592653589793/180.;
 struct Row {
     int16_t raw[6];
@@ -15,40 +17,6 @@ struct Row {
     float angle,rate,command;
 };
 Row rows[ticks];
-
-uint8_t transfer(uint8_t addr,uint8_t value=0) {
-    SPI.beginTransaction(SPISettings(4000000,MSBFIRST,SPI_MODE3));
-    digitalWrite(cs,LOW);
-    SPI.transfer(addr);
-    uint8_t result=SPI.transfer(value);
-    digitalWrite(cs,HIGH);
-    SPI.endTransaction();
-    return result;
-}
-uint8_t readReg(uint8_t addr) { return transfer(addr|0x80); }
-
-bool initSensor() {
-    if (readReg(0x75)!=0x47) return false;
-    transfer(0x11,1);
-    delay(10);
-    transfer(0x4f,0x66); // ±250 °/с, 1 кГц
-    transfer(0x50,0x46); // ±4 g, 1 кГц
-    transfer(0x4e,0x0f);
-    delay(500);
-    return readReg(0x75)==0x47 && readReg(0x4f)==0x66 &&
-           readReg(0x50)==0x46 && readReg(0x4e)==0x0f;
-}
-
-void burst(int16_t* values) {
-    SPI.beginTransaction(SPISettings(4000000,MSBFIRST,SPI_MODE3));
-    digitalWrite(cs,LOW);
-    uint8_t tx[13]={0x9f},rx[13]={};
-    SPI.transferBytes(tx,rx,sizeof(tx));
-    digitalWrite(cs,HIGH);
-    SPI.endTransaction();
-    for (int i=0;i<6;++i)
-        values[i]=int16_t((uint16_t(rx[2*i+1])<<8)|rx[2*i+2]);
-}
 
 bool sample(Row& r) {
     if (!(readReg(0x2d)&8)) return false;
