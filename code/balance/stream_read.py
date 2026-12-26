@@ -12,7 +12,7 @@ magic = b'IUMS'
 count = 100000
 
 
-def decode(buffer, records):
+def decode(buffer, records, frame=frame):
     while len(buffer)>=frame.size:
         if not buffer.startswith(magic):
             del buffer[:1]
@@ -27,11 +27,13 @@ def decode(buffer, records):
         del buffer[:frame.size]
 
 
-def capture(uart, dest):
+def capture(uart, dest, mode="S"):
+    frame = struct.Struct('<II12hIHBB'+('H6B' if mode in 'FBC' else '')+'I')
     time.sleep(3)
     uart.reset_input_buffer()
-    uart.write(b'S')
-    if uart.readline().strip()!=b'READY 100000':
+    modes={'S':'','5':' 500000','1':' 1000000','2':' 2000000','8':' 8000000','F':' FIFO','B':' SINGLE','C':' BYTE'}
+    uart.write(mode.encode())
+    if uart.readline().strip()!=('READY 100000'+modes[mode]).encode():
         raise RuntimeError('Нет подтверждения старта')
     uart.timeout=.5
     start=time.monotonic()
@@ -43,11 +45,11 @@ def capture(uart, dest):
             data=uart.read(4400)
             f.write(data)
             buf.extend(data)
-            decode(buf,records)
+            decode(buf,records,frame)
             if len(records)>=last+2000:
                 last=len(records)
                 print(last,round(time.monotonic()-start,2),flush=True)
-            if b'DONE' in buf or len(records)==count:
+            if buf.endswith(b'DONE\r\n') or len(records)==count:
                 break
         print('Принято до дозапроса',len(records),flush=True)
         if len(records)<90000:
@@ -59,7 +61,7 @@ def capture(uart, dest):
                 uart.write(f'Q{n}\n'.encode())
                 reply=uart.read(frame.size)
                 f.write(reply)
-                decode(bytearray(reply),records)
+                decode(bytearray(reply),records,frame)
             if n not in records:
                 raise RuntimeError(n)
     with dest.open('xb') as f:
@@ -72,10 +74,11 @@ if __name__=='__main__':
     parser.add_argument('port')
     parser.add_argument('serial')
     parser.add_argument('dest',type=Path)
+    parser.add_argument('--mode',choices=list('S5128FBC'),default='S')
     args=parser.parse_args()
     if not any(p.device==args.port and p.serial_number==args.serial for p in comports()):
         raise SystemExit('Проверить порт')
     if args.dest.exists() or args.dest.with_suffix('.partial').exists():
         raise SystemExit('Файл уже существует')
     with serial.Serial(args.port,115200,timeout=4) as uart:
-        capture(uart,args.dest)
+        capture(uart,args.dest,args.mode)

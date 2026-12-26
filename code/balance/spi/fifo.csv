@@ -1,0 +1,2 @@
+ticks,rejected,mean_us,p99_us,max_us,min_period_us,max_period_us,misses,packets,bad_packets,bad_headers,guard_flags,timestamp_flags,resets,empty_ticks,older_ticks,newest_unavailable
+100000,58596,273.16028,277.0,359,4999,5001,0,496485,446874,276946,442717,214060,2,2,38831,97427

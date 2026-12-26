@@ -8,6 +8,8 @@
 #include <esp_timer.h>
 #include <esp_rom_crc.h>
 
+#include "fifo.hpp"
+
 namespace {
 using namespace icm;
 struct Row {
@@ -20,6 +22,8 @@ static_assert(sizeof(Row)==32,"wire layout");
 constexpr unsigned count=100000;
 Row* rows;
 unsigned saved=0;
+fifo::Meta* metadata;
+bool buffered=false;
 
 void sendRow(unsigned i) {
     uint32_t header[]={0x534d5549,i};
@@ -27,6 +31,11 @@ void sendRow(unsigned i) {
     crc=esp_rom_crc32_le(crc,(uint8_t*)&rows[i],sizeof(Row));
     Serial.write((uint8_t*)header,8);
     Serial.write((uint8_t*)&rows[i],sizeof(Row));
+    if (buffered) {
+        auto m=(uint8_t*)&metadata[i];
+        crc=esp_rom_crc32_le(crc,m,sizeof(fifo::Meta));
+        Serial.write(m,sizeof(fifo::Meta));
+    }
     Serial.write((uint8_t*)&crc,4);
 }
 
@@ -106,17 +115,61 @@ void compare() {
 }
 #endif
 
-void capture() {
+// Короткий контроль влияния числа пакетов в транзакции.
+void probe() {
+    saved=0;
+    for (unsigned hz : {4000000u,1000000u,8000000u,500000u}) {
+        for (int variant : {3,1,0}) {
+            fifo::bytewise=variant==0;
+            int batch=variant?variant:1;
+            clockHz=hz;
+            if (!initSensor() || !fifo::start()) { Serial.println("ERROR init"); return; }
+            fifo::State state;
+            state.batch=batch;
+            unsigned frames=0,bad=0,headers=0,timing=0,missing=0,stale=0,misses=0;
+            fifo::flush();
+            int64_t start=esp_timer_get_time()+5000;
+            for (int i=0;i<1000;++i) {
+                Row r;
+                fifo::Meta m;
+                state.measure(r,m,start+5000LL*i);
+                frames+=r.reads;
+                bad+=m.rejected;
+                headers+=m.headers;
+                timing+=m.timing;
+                missing+=m.age==255;
+                stale+=m.age>0 && m.age<255;
+                misses+=r.late+r.spi>5000;
+            }
+            Serial.printf("PROBE,%u,%d,%u,%u,%u,%u,%u,%u,%u\n",
+                          hz,variant,frames,bad,headers,timing,missing,stale,misses);
+        }
+    }
+    fifo::bytewise=false;
+    clockHz=4000000;
+    Serial.println("DONE");
+}
+
+void capture(bool useFifo=false,int batch=3) {
+    buffered=useFifo;
     if (!rows || !initSensor()) { Serial.println("ERROR init"); return; }
-    Serial.println("READY 100000");
+    fifo::State state;
+    state.batch=batch;
+    if (buffered && (!metadata || !fifo::start())) { Serial.println("ERROR fifo"); return; }
+    Serial.print("READY 100000");
+    if (buffered) Serial.print(fifo::bytewise?" BYTE":batch==1?" SINGLE":" FIFO");
+    if (clockHz!=4000000) Serial.printf(" %u",unsigned(clockHz));
+    Serial.println();
     Serial.flush();
     saved=0;
+    if (buffered) fifo::flush();
     const int16_t* lastGood=nullptr;
     unsigned skipped=0;
     int64_t start=esp_timer_get_time()+5000;
     for (unsigned i=0;i<count;++i) {
         const int64_t due=start+5000LL*i;
-        measure(rows[i],due,lastGood,skipped);
+        if (buffered) state.measure(rows[i],metadata[i],due);
+        else measure(rows[i],due,lastGood,skipped);
         ++saved;
         sendRow(i);
     }
@@ -129,6 +182,7 @@ void setup() {
     pinMode(cs,OUTPUT);
     digitalWrite(cs,HIGH);
     SPI.begin(12,13,11,cs);
+    metadata=(fifo::Meta*)ps_malloc(count*sizeof(fifo::Meta));
     rows=(Row*)ps_malloc(count*sizeof(Row));
 }
 void loop() {
@@ -137,7 +191,14 @@ void loop() {
 #ifdef MEASURE_TILT
     if (op=='T') compare();
 #endif
-    if (op=='S') capture();
+    if (op=='P') probe();
+    if (op=='C') { clockHz=4000000; fifo::bytewise=true; capture(true,1); fifo::bytewise=false; }
+    if (op=='B') { clockHz=4000000; capture(true,1); }
+    if (op=='F') { clockHz=4000000; capture(true); }
+    if (op=='S' || op=='5' || op=='1' || op=='2' || op=='8') {
+        clockHz=op=='S'?4000000u:op=='5'?500000u:unsigned(op-'0')*1000000u;
+        capture();
+    }
     if (op=='Q') {
         long i=Serial.parseInt();
         if (i>=0 && unsigned(i)<saved) sendRow(i);

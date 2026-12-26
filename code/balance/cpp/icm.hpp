@@ -3,8 +3,9 @@
 #include <SPI.h>
 namespace icm {
 constexpr int cs=10;
+static uint32_t clockHz=4000000;
 uint8_t transfer(uint8_t addr,uint8_t value=0) {
-    SPI.beginTransaction(SPISettings(4000000,MSBFIRST,SPI_MODE3));
+    SPI.beginTransaction(SPISettings(clockHz,MSBFIRST,SPI_MODE3));
     digitalWrite(cs,LOW);
     SPI.transfer(addr);
     uint8_t result=SPI.transfer(value);
@@ -27,10 +28,10 @@ bool initSensor() {
 }
 
 void burst(int16_t* values) {
-    SPI.beginTransaction(SPISettings(4000000,MSBFIRST,SPI_MODE3));
+    SPI.beginTransaction(SPISettings(clockHz,MSBFIRST,SPI_MODE3));
     digitalWrite(cs,LOW);
-    uint8_t tx[13]={0x9f},rx[13]={};
-    SPI.transferBytes(tx,rx,sizeof(tx));
+    alignas(4) uint8_t tx[16]={0x9f},rx[16]={};
+    SPI.transferBytes(tx,rx,13);
     digitalWrite(cs,HIGH);
     SPI.endTransaction();
     for (int i=0;i<6;++i)
