@@ -13,3 +13,11 @@ build/force-s3.o: force.cpp force.hpp models.inc
 build/response.so: force.cpp force.hpp models.inc response.cpp response.hpp tilt.hpp guard.hpp
 	mkdir -p build
 	$(CXX) $(CXXFLAGS) -fPIC -shared force.cpp response.cpp -o $@
+
+.PHONY: check-cycle
+check-cycle: build/check-cycle
+	./build/check-cycle
+
+build/check-cycle: force.cpp force.hpp models.inc check_cycle.cpp cycle.hpp cycle_test.hpp tilt.hpp guard.hpp
+	mkdir -p build
+	$(CXX) $(CXXFLAGS) force.cpp check_cycle.cpp -o $@
