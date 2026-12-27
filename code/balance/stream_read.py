@@ -55,7 +55,7 @@ def capture(uart, dest, mode="S"):
             if len(records)>=last+2000:
                 last=len(records)
                 print(last,round(time.monotonic()-start,2),flush=True)
-            if buf.endswith(b'DONE\r\n') or len(records)==count:
+            if buf.endswith((b'DONE\r\n', b'DONE\n')) or len(records)==count:
                 break
         print('Принято до дозапроса',len(records),flush=True)
         if len(records)<90000:

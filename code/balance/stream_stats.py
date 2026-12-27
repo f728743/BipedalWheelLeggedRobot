@@ -15,8 +15,10 @@ lib.faults_at.restype = ct.c_uint
 
 
 def decode(data):
+    if not data or len(data) % format_row.size:
+        raise ValueError('Неполный журнал IMU')
     rows = []
-    for pos in range(0,len(data)-43,44):
+    for pos in range(0,len(data),format_row.size):
         chunk=data[pos:pos+44]
         item=format_row.unpack(chunk)
         if item[0]!=0x534d5549 or item[1]!=len(rows) or item[-1]!=zlib.crc32(chunk[:-4]):

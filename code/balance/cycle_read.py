@@ -1,5 +1,6 @@
 """Приём журнала cycle с дозапросом из PSRAM по номеру такта."""
 import argparse
+import re
 import struct
 import time
 import zlib
@@ -16,7 +17,10 @@ def decode(buf, records):
         if TAG <= tag < TAG + COUNT:
             chunk = bytes(buf[:FRAME.size])
             if zlib.crc32(chunk[:-4]) == FRAME.unpack(chunk)[-1]:
-                records[tag - TAG] = chunk
+                index = tag - TAG
+                if index in records and records[index] != chunk:
+                    raise ValueError(f'Конфликт данных для кадра {index}')
+                records[index] = chunk
                 del buf[:FRAME.size]
                 continue
         del buf[:1]
@@ -29,11 +33,23 @@ def capture(uart, dest):
         time.sleep(3)
         uart.reset_input_buffer()
         uart.write(b'L')
-        for prefix in (b'TEST 8 OK', b'ADDR 68 ', b'ADDR 69 ', b'READY 100400 CYCLE'):
-            line = uart.readline().strip()
-            print(line.decode(errors='replace'), flush=True)
-            if not line.startswith(prefix):
+        def line():
+            value = uart.readline().strip()
+            print(value.decode(errors='replace'), flush=True)
+            return value
+
+        if line() != b'TEST 8 OK':
+            raise RuntimeError('Самопроверка не подтверждена')
+        # Как в wire_imu.hpp, допускаем один ICM на 0x68 или 0x69.
+        found = 0
+        for address in (b'68', b'69'):
+            reply = line()
+            if reply == b'ADDR ' + address + b' ok=1 id=47':
+                found += 1
+            elif reply != b'ADDR ' + address + b' ok=0 id=00':
                 raise RuntimeError('Старт не подтверждён')
+        if found != 1 or line() != f'READY {COUNT} CYCLE'.encode():
+            raise RuntimeError('Старт не подтверждён')
         uart.timeout = .5
         start = time.monotonic()
         records = {}
@@ -47,7 +63,7 @@ def capture(uart, dest):
             if len(records) >= last + 2000:
                 last = len(records)
                 print(last, round(time.monotonic()-start, 2), flush=True)
-            if b'DONE ' in buf and buf.endswith(b'\n'):
+            if re.fullmatch(rb'DONE [0-9]+ [0-9]+\r?\n', buf):
                 break
         print('До дозапроса', len(records), bytes(buf[-60:]), flush=True)
         recover(uart, records, raw)
@@ -89,6 +105,8 @@ def resume(uart, dest):
     partial = dest.with_suffix('.partial')
     records = {}
     decode(bytearray(partial.read_bytes()), records)
+    if not records:
+        raise RuntimeError('Нет данных серии')
     print('До восстановления', len(records), flush=True)
     # Откажемся от склейки при смене серии или сбросе платы.
     for i in (min(records), max(records)):
@@ -124,6 +142,10 @@ if __name__ == '__main__':
     parser.add_argument('--resume', action='store_true',
                         help='Дозапрос из PSRAM без повторного запуска')
     args = parser.parse_args()
+    if args.dest.suffix == '.partial' or args.dest.exists():
+        raise SystemExit('Укажите новое имя журнала, отличное от .partial')
+    if not args.resume and args.dest.with_suffix('.partial').exists():
+        raise SystemExit('Незавершённый журнал уже существует')
     if not any(p.device == args.port and p.serial_number == args.serial for p in comports()):
         raise SystemExit('Проверить порт')
     if args.resume:

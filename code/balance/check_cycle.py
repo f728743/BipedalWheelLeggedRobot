@@ -1,8 +1,11 @@
 """Проверка регистрации и анализа без подключения к USB."""
-from io import BytesIO
+from io import BytesIO, StringIO
+from contextlib import redirect_stdout
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 from pathlib import Path
 import zlib
-from cycle_read import decode, recover, FRAME, COUNT
+from cycle_read import capture, decode, recover, FRAME, COUNT
 from cycle_stats import load, check
 
 
@@ -37,6 +40,41 @@ def test_recovery(data):
     assert b''.join(records[i] for i in range(COUNT)) == data
 
 
+def test_capture(data):
+    class Serial:
+        def __init__(self, address):
+            self.lines = iter([b'TEST 8 OK', b'ADDR 68 ok=0 id=00', address,
+                               b'READY 100400 CYCLE'])
+            self.buffer = BytesIO(data + b'DONE 2420 0\n')
+
+        def reset_input_buffer(self):
+            pass
+
+        def write(self, request):
+            if request != b'L':
+                i = int(request[1:])
+                self.buffer = BytesIO(data[i*FRAME.size:(i+1)*FRAME.size])
+
+        def readline(self):
+            return next(self.lines) + b'\r\n'
+
+        def read(self, n):
+            chunk = self.buffer.read(n)
+            assert chunk, 'Пропущено завершение потока'
+            return chunk
+
+    with TemporaryDirectory() as tmp, patch('cycle_read.time.sleep'), redirect_stdout(StringIO()):
+        dest = Path(tmp)/'copy.bin'
+        capture(Serial(b'ADDR 69 ok=1 id=47'), dest)
+        assert dest.read_bytes() == data
+        try:
+            capture(Serial(b'ADDR 69 ok=1 id=00'), Path(tmp)/'bad.bin')
+        except RuntimeError as exc:
+            assert str(exc) == 'Старт не подтверждён'
+        else:
+            raise AssertionError('Принят неверный WHO_AM_I')
+
+
 def test(data):
     size = FRAME.size
     first, second, third = (data[i*size:(i+1)*size] for i in range(3))
@@ -52,6 +90,16 @@ def test(data):
     decode(bytearray(second), records)
     assert b''.join(records[i] for i in range(3)) == data[:3*size]
 
+    conflict = bytearray(second)
+    conflict[12] ^= 1
+    conflict[-4:] = zlib.crc32(conflict[:-4]).to_bytes(4, 'little')
+    try:
+        decode(conflict, records)
+    except ValueError:
+        assert records[1] == second
+    else:
+        raise AssertionError('Приняты два разных кадра с одним номером')
+
     reject(data[:-1])
     reject(data + first)
     reject(first + broken + data[2*size:])
@@ -65,7 +113,8 @@ def test(data):
     row[-1] = zlib.crc32(FRAME.pack(*row)[:-4])
     FRAME.pack_into(changed, offset, *row)
     try:
-        check(load(changed))
+        with redirect_stdout(StringIO()):
+            check(load(changed))
     except ValueError as exc:
         if str(exc) != 'Расхождение с Python':
             raise
@@ -75,6 +124,7 @@ def test(data):
 
 if __name__ == '__main__':
     data = Path('cycle/run.bin').read_bytes()
+    test_capture(data)
     test_recovery(data)
     test(data)
     print('Проверки журнала пройдены, подмена обнаружена')
