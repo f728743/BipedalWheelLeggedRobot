@@ -27,6 +27,26 @@ static_assert(offsetof(Row,crc)==48,"frame layout");
 Row* rows;
 unsigned saved=0;
 
+#ifdef REST_TEMPERATURE
+// Отдельный журнал, чтобы не менять размер кадра и порядок чтения шести осей.
+constexpr unsigned stride=200;
+static_assert(cycle::count%stride==0,"whole seconds");
+int16_t temperature[cycle::count/stride];
+
+void sampleTemperature(unsigned i) {
+    uint8_t bytes[2];
+    temperature[i/stride]=readBytes(0x1d,bytes,2)
+        ? int16_t((uint16_t(bytes[0])<<8)|bytes[1]) : INT16_MIN;
+}
+
+void sendTemperature() {
+    const auto* data=reinterpret_cast<const uint8_t*>(temperature);
+    const auto crc=esp_rom_crc32_le(0,data,sizeof(temperature));
+    Serial.write(data,sizeof(temperature));
+    Serial.write(reinterpret_cast<const uint8_t*>(&crc),sizeof(crc));
+}
+#endif
+
 void sendRow(unsigned i) {
     Serial.write(reinterpret_cast<const uint8_t*>(&rows[i]),52);
 }
@@ -53,7 +73,11 @@ void capture() {
     }
     cycle::Cycle ctrl;
     Sensor sensor;
+#ifdef REST_TEMPERATURE
+    Serial.printf("READY %u REST\n",cycle::count);
+#else
     Serial.printf("READY %u CYCLE\n",cycle::count);
+#endif
     Serial.flush();
     saved=0;
     int64_t worst=0;
@@ -76,6 +100,9 @@ void capture() {
         rows[i]=r;
         ++saved;
         sendRow(i);
+#ifdef REST_TEMPERATURE
+        if (i%stride==0) sampleTemperature(i);
+#endif
         auto end=elapsed();
         worst=std::max(worst,end);
         misses+=end>=cycle::period;
@@ -93,7 +120,12 @@ void setup() {
 void loop() {
     delay(1);
     int op=Serial.read();
+#ifdef REST_TEMPERATURE
+    if (op=='R') capture();
+    if (op=='J' && saved==cycle::count) sendTemperature();
+#else
     if (op=='L') capture();
+#endif
     if (op=='Q') {
         long i=Serial.parseInt();
         if (i>=0 && unsigned(i)<saved) sendRow(i);

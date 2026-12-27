@@ -1,2 +1,3 @@
 # Сохраняем исходные переводы строк регистраторов USB.
 docs/wheel-*/*.csv -text whitespace=cr-at-eol
+code/balance/rest/*.temp binary

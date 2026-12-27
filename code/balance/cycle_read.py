@@ -26,13 +26,30 @@ def decode(buf, records):
         del buf[:1]
 
 
-def capture(uart, dest):
+TEMP = struct.Struct(f'<{COUNT//200}hI')
+
+
+def read_temperature(uart, dest):
+    uart.timeout = 1
+    for _ in range(3):
+        uart.reset_input_buffer()
+        uart.write(b'J')
+        data = uart.read(TEMP.size)
+        if len(data) == TEMP.size and zlib.crc32(data[:-4]) == TEMP.unpack(data)[-1]:
+            with dest.with_suffix('.temp').open('xb') as f:
+                f.write(data)
+            print('TEMP CRC OK', TEMP.unpack(data)[:-1].count(-32768), 'invalid')
+            return
+    raise RuntimeError('Не получен журнал температуры')
+
+
+def capture(uart, dest, rest=False):
     if dest.exists():
         raise FileExistsError(dest)
     with dest.with_suffix('.partial').open('xb') as raw:
         time.sleep(3)
         uart.reset_input_buffer()
-        uart.write(b'L')
+        uart.write(b'R' if rest else b'L')
         def line():
             value = uart.readline().strip()
             print(value.decode(errors='replace'), flush=True)
@@ -48,7 +65,8 @@ def capture(uart, dest):
                 found += 1
             elif reply != b'ADDR ' + address + b' ok=0 id=00':
                 raise RuntimeError('Старт не подтверждён')
-        if found != 1 or line() != f'READY {COUNT} CYCLE'.encode():
+        mode = 'REST' if rest else 'CYCLE'
+        if found != 1 or line() != f'READY {COUNT} {mode}'.encode():
             raise RuntimeError('Старт не подтверждён')
         uart.timeout = .5
         start = time.monotonic()
@@ -141,7 +159,11 @@ if __name__ == '__main__':
     parser.add_argument('dest', type=Path)
     parser.add_argument('--resume', action='store_true',
                         help='Дозапрос из PSRAM без повторного запуска')
+    parser.add_argument('--rest', action='store_true',
+                        help='Профиль rest, отдельный файл .temp с температурой')
     args = parser.parse_args()
+    if args.rest and (args.dest.suffix == '.temp' or args.dest.with_suffix('.temp').exists()):
+        raise SystemExit('Файл температуры уже существует')
     if args.dest.suffix == '.partial' or args.dest.exists():
         raise SystemExit('Укажите новое имя журнала, отличное от .partial')
     if not args.resume and args.dest.with_suffix('.partial').exists():
@@ -154,6 +176,10 @@ if __name__ == '__main__':
         uart.port = args.port
         with uart:
             resume(uart, args.dest)
+            if args.rest:
+                read_temperature(uart, args.dest)
     else:
         with serial.Serial(args.port, 115200, timeout=5) as uart:
-            capture(uart, args.dest)
+            capture(uart, args.dest, args.rest)
+            if args.rest:
+                read_temperature(uart, args.dest)

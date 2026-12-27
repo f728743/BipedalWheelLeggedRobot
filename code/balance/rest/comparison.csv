@@ -1,0 +1,6 @@
+input,output,max_abs_error,tick_at_max,nonzero,above_1e-12
+imu,rad,2.168404344971009e-19,25561,53397,0
+imu,m_s,3.553823901825126e-13,77808,62322,0
+imu,Nm,1.420962306153406e-12,77811,79292,8
+board_pitch,m_s,0.0,,0,0
+board_pitch,Nm,0.0,,0,0
