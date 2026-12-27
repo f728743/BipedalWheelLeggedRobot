@@ -31,8 +31,14 @@ def capture(uart, dest, mode="S"):
     frame = struct.Struct('<II12hIHBB'+('H6B' if mode in 'FBC' else '')+'I')
     time.sleep(3)
     uart.reset_input_buffer()
-    modes={'S':'','5':' 500000','1':' 1000000','2':' 2000000','8':' 8000000','F':' FIFO','B':' SINGLE','C':' BYTE'}
+    modes={'W':' I2C','S':'','5':' 500000','1':' 1000000','2':' 2000000','8':' 8000000','F':' FIFO','B':' SINGLE','C':' BYTE'}
     uart.write(mode.encode())
+    if mode=='W':
+        for _ in range(2):
+            line=uart.readline().strip()
+            print(line,flush=True)
+            if not line.startswith(b'ADDR '):
+                raise RuntimeError('Ошибка проверки адресов I²C')
     if uart.readline().strip()!=('READY 100000'+modes[mode]).encode():
         raise RuntimeError('Нет подтверждения старта')
     uart.timeout=.5
@@ -74,7 +80,7 @@ if __name__=='__main__':
     parser.add_argument('port')
     parser.add_argument('serial')
     parser.add_argument('dest',type=Path)
-    parser.add_argument('--mode',choices=list('S5128FBC'),default='S')
+    parser.add_argument('--mode',choices=list('S5128FBCW'),default='S')
     args=parser.parse_args()
     if not any(p.device==args.port and p.serial_number==args.serial for p in comports()):
         raise SystemExit('Проверить порт')
