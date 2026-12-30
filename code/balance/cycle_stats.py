@@ -27,16 +27,14 @@ def load(data):
     return np.array(rows)
 
 
-def reference(samples, board_pitch):
+def filtered(samples):
     # Повторяем порядок сложений double при установке нуля.
     y, z, bias = (sum(int(v)/ZERO for v in column)
                   for column in samples[:ZERO, 1:4].T)
     if not 6144 < y < 10240:
         raise ValueError('Не подтверждена исходная ориентация')
-    ctrl = Force('Tattu', step=.0001, age=2)
-    same = Force('Tattu', step=.0001, age=2)
     pitch = previous = None
-    for (ax, ay, az, gx, _, _), board in zip(samples[ZERO:].tolist(), board_pitch.tolist()):
+    for ax, ay, az, gx, _, _ in samples[ZERO:].tolist():
         raw = math.atan2(z*ay-y*az, y*ay+z*az)
         rate = (gx-bias)*(250/32768)*(math.pi/180)
         if previous is None:
@@ -47,6 +45,13 @@ def reference(samples, board_pitch):
                 delta = raw-pitch
                 pitch += (.005/.255)*math.atan2(math.sin(delta), math.cos(delta))
         previous = rate
+        yield pitch, rate
+
+
+def reference(samples, board_pitch):
+    ctrl = Force('Tattu', step=.0001, age=2)
+    same = Force('Tattu', step=.0001, age=2)
+    for (pitch, rate), board in zip(filtered(samples), board_pitch.tolist()):
         torque = ctrl(0., pitch, 0., rate, CAP)
         # Вторая траектория отделяет расхождение фильтра от вычислений Force.
         direct = same(0., board, 0., rate, CAP)
