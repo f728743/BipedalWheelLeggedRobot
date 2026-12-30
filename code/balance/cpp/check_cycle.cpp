@@ -1,7 +1,9 @@
 // Проверки без ESP32 и периферии. На плате запускается только cycle::check.
 #include "cycle_test.hpp"
 #include <cassert>
+#include <cmath>
 #include <cstdio>
+#include <initializer_list>
 
 namespace {
 struct Scenario : cycle::Fake {
@@ -38,6 +40,18 @@ struct Trial {
 int main() {
     using namespace cycle;
     for (unsigned fault:cases) assert(check(fault));
+
+    // Монтаж IMU. В покое +Y вверх, при наклоне вперёд az убывает и gx растёт.
+    imu::Reference ref;
+    const int16_t upright[6]={0,8192,0,30,-10,40};
+    for (unsigned i=0;i<zero;++i) assert(ref.add(upright));
+    assert(ref.ready());
+    const double degree=std::acos(-1.)/180;
+    for (int sign : {-1,1}) {
+        int16_t moving[6]={0,8161,int16_t(-sign*714),int16_t(30+sign*131),-10,40};
+        assert(std::abs(ref.angle(moving)-sign*5*degree)<.0001);
+        assert(std::abs(ref.rate(moving)-sign*degree)<.0001);
+    }
 
     // Сбой внутри установки нуля. Последующие 400 пакетов не снимают блокировку.
     Trial startup;
