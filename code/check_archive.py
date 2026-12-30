@@ -29,6 +29,9 @@ def check_links(path, source, tracked):
 def check_binary(path, data):
     # Форматы регистров, FIFO, tilt и cycle. Последние 4 байта — CRC32.
     size, count = {'F.bin': (52, 100000), 'tilt.bin': (96, 3000),
+                   'bad_zero.frames': (52, 28289), 'jump.frames': (52, 3498),
+                   'interrupted.frames': (52, 24398), 'raw.frames': (52, 24199),
+                   'repeat.frames': (52, 21495),
                    'run.bin': (52, 100400)}.get(path.name, (44, 100000))
     if len(data) != count * size:
         raise ValueError(f'{path} — неверная длина')
@@ -36,7 +39,7 @@ def check_binary(path, data):
         row = data[i*size:(i+1)*size]
         if zlib.crc32(row[:-4]) != struct.unpack_from('<I', row, size-4)[0]:
             raise ValueError(f'{path} — CRC кадра {i}')
-        if path.name == 'run.bin':
+        if path.name == 'run.bin' or path.suffix == '.frames':
             ok = struct.unpack_from('<I', row)[0] == 0xc5000000 + i
         else:
             ok = path.name == 'tilt.bin' or struct.unpack_from('<II', row) == (0x534d5549, i)
@@ -82,7 +85,11 @@ def main():
                     stats['csv_rows'] += 1
         elif ext in ('.md', '.html'):
             check_links(path, file.read_text(), tracked)
-        elif ext == '.bin' and path.is_relative_to('code/balance'):
+        elif ext == '.temp' and path.is_relative_to('code/balance'):
+            data = file.read_bytes()
+            if len(data) != 502*2+4 or zlib.crc32(data[:-4]) != int.from_bytes(data[-4:], 'little'):
+                raise ValueError(f'{path} — длина или CRC журнала температуры')
+        elif ext in ('.bin', '.frames') and path.is_relative_to('code/balance'):
             stats['frames'] += check_binary(path, file.read_bytes())
         else:
             continue
