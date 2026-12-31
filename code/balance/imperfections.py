@@ -18,7 +18,7 @@ class Case:
 
 
 def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, ticks=0, outage=0,
-             controller=None, *, observe=None, release_dead=None, ramp_ticks=0):
+             controller=None, *, observe=None, release_dead=None, ramp_ticks=0, second=None):
     d = mj.MjData(m)
     d.qpos[1] = math.radians(angle)
     x, p, v, w = 0., d.qpos[1], 0., 0.
@@ -67,6 +67,12 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, tick
             i = n-200-ticks
             # Средняя сила за шаг при линейном снятии нагрузки.
             d.xfrc_applied[2,0] = force*(1-(i+.5)/ramp_ticks) if i < ramp_ticks else 0.
+        if second is not None:
+            start, duration, level = second
+            if n == start:
+                d.xfrc_applied[2,0] = level
+            elif n == start+duration:
+                d.xfrc_applied[2,0] = 0.
         if observe is not None:
             observe(n, x, p, v, w, cmd, applied, u)
         x,p,v,w = step(m,d,u)
