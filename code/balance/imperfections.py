@@ -17,7 +17,8 @@ class Case:
     hz: float = 10
 
 
-def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, ticks=0, outage=0, controller=None):
+def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, ticks=0, outage=0,
+             controller=None, *, observe=None, release_dead=None, ramp_ticks=0):
     d = mj.MjData(m)
     d.qpos[1] = math.radians(angle)
     x, p, v, w = 0., d.qpos[1], 0., 0.
@@ -43,11 +44,12 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, tick
                 last, held = seq, val
                 fresh = True
         applied = receive(n,fresh,held,p+ep,w+5*ew,cap) if receive else held
-        u = math.copysign(max(0.,abs(applied)-case.dead),applied)
+        dead = case.dead if release_dead is None or n < 200+ticks else release_dead
+        u = math.copysign(max(0.,abs(applied)-dead),applied)
         if mode == "limit":
-            u = max(-cap+case.dead,min(cap-case.dead,applied))
+            u = max(-cap+dead,min(cap-dead,applied))
         elif mode == "rescale":
-            u *= cap/(cap-case.dead)
+            u *= cap/(cap-dead)
         if u:
             u += case.ripple*math.sin(2*math.pi*case.hz*n*DT+phi)
         u = max(-cap,min(cap,u))
@@ -58,9 +60,15 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, tick
             delta = target-gap
             gap += max(-travel,min(travel,delta))
             u *= max(0.,1-abs(delta)/travel)
-        if force and n in (200, 200+ticks):
+        if force and n == 200:
             # Горизонтальная сила в центре масс корпуса в мировой системе.
-            d.xfrc_applied[2,0] = force if n==200 else 0.
+            d.xfrc_applied[2,0] = force
+        if force and 200+ticks <= n <= 200+ticks+ramp_ticks:
+            i = n-200-ticks
+            # Средняя сила за шаг при линейном снятии нагрузки.
+            d.xfrc_applied[2,0] = force*(1-(i+.5)/ramp_ticks) if i < ramp_ticks else 0.
+        if observe is not None:
+            observe(n, x, p, v, w, cmd, applied, u)
         x,p,v,w = step(m,d,u)
         tr.append(((n+1)*DT,x,math.degrees(p),v,u,int(abs(u)>=cap)))
         if abs(tr[-1][2]) >= 30:
