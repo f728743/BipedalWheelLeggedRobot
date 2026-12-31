@@ -11,10 +11,10 @@ R = .098665
 DT = .005
 
 
-def model(total, h, offset=0, incline=0):
+def model(total, h, offset=0, incline=0, *, inertia=None):
     slope = math.radians(incline)
     m = total - .9
-    i = m * .13**2
+    i = m * .13**2 if inertia is None else inertia
     return mj.MjModel.from_xml_string(f"""
     <mujoco>
       <option timestep="{DT}" integrator="RK4"/>

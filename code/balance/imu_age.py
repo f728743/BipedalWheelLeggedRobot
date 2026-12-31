@@ -15,6 +15,13 @@ class Projection:
         total = m + 1.15  # 0,9 кг колёс и 0,25 кг приведённой инерции.
         h = .18
         inertia = m*(.13**2 + h*h)
+        self.configure(m, total, h, inertia)
+        self.age = age
+        self.commands = deque([0.]*(age+lag), maxlen=age+lag)
+        self.gap = 0.
+
+    def configure(self, m, total, h, inertia):
+        """Масса корпуса, приведённая масса, плечо ЦМ и инерция вокруг оси колёс."""
         det = total*inertia - (m*h)**2
         self.av = -m*h*m*9.81*h/det
         self.aw = total*m*9.81*h/det
@@ -22,9 +29,6 @@ class Projection:
         self.bw = -2*(total + m*h/R)/det
         self.fv = (inertia - m*h*h)/det
         self.fw = (total-m)*h/det
-        self.age = age
-        self.commands = deque([0.]*(age+lag), maxlen=age+lag)
-        self.gap = 0.
 
     def sent(self, command):
         # Номинальная мёртвая зона и выбор люфта. Доставки и пульсации неизвестны.
