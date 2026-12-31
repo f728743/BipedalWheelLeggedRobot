@@ -16,6 +16,8 @@ lib = ct.CDLL(str(Path(__file__).resolve().parent/'cpp/build/force.so'))
 ptr,num,integer = ct.c_void_p,ct.c_double,ct.c_int
 lib.create_loop.argtypes = [integer,integer]
 lib.create_loop.restype = ptr
+lib.create_return_loop.argtypes = [integer]
+lib.create_return_loop.restype = ptr
 lib.destroy_loop.argtypes = [ptr]
 lib.destroy_loop.restype = None
 lib.command.argtypes = [ptr,num,num,num,num,ct.c_uint,num]
@@ -25,8 +27,11 @@ lib.receive_command.restype = num
 
 
 class Native:
-    def __init__(self,pack,encoder=True):
-        self.handle = lib.create_loop(('Tattu','Molicel').index(pack),encoder)
+    def __init__(self,pack,encoder=True,*,gated=False):
+        if gated and not encoder:
+            raise ValueError('Для выбора по силе нужен энкодер')
+        index = ('Tattu','Molicel').index(pack)
+        self.handle = lib.create_return_loop(index) if gated else lib.create_loop(index,encoder)
         self.age = 2 if encoder else 0
         self.queue = deque([(0.,0.)]*self.age)
         self.previous = 0.

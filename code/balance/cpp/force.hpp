@@ -4,6 +4,7 @@
 namespace balance {
 enum class Pack { Tattu, Molicel };
 enum class Input { Exact, Encoder };
+enum class ReturnPolicy { Standard, ForceGated };
 struct Measurement {
     double x, pitch, velocity, rate; // м, рад, м/с, рад/с
     unsigned age; // возраст пары x, velocity в тактах по 5 мс
@@ -16,7 +17,7 @@ struct Gain { double a,b,c,d; };
 
 class Force {
 public:
-    Force(Pack pack, Input mode);
+    Force(Pack pack, Input mode, ReturnPolicy policy=ReturnPolicy::Standard);
     // На ошибке входа выход обнулён, состояние не сдвигается.
     bool update(const Measurement& s, double cap, Output& out);
 private:
@@ -31,6 +32,8 @@ private:
     struct Sample { int64_t tick; double x, path; };
     const Model& model;
     Input mode;
+    ReturnPolicy policy;
+    bool strongReturn = false;
     Gain normal;
     int64_t tick = 0;
     double path[65] = {};

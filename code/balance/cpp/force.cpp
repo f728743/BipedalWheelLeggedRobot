@@ -8,7 +8,7 @@ using std::min;
 using std::max;
 constexpr double dt = .005;
 struct Model {
-    Gain normal, base, fast, settled;
+    Gain normal, base, fast, settled, strong;
     double linear, angular, cv, cw, massFactor;
 };
 #include "models.inc"
@@ -24,8 +24,8 @@ static double filter(double pitch, double rate, double p, double w) {
     return predicted + .06*(p-predicted);
 }
 
-Force::Force(Pack pack, Input input)
-    : model(models[static_cast<int>(pack)]), mode(input), normal(model.normal) {}
+Force::Force(Pack pack, Input input, ReturnPolicy selected)
+    : model(models[static_cast<int>(pack)]), mode(input), policy(selected), normal(model.normal) {}
 
 void Force::estimate(const Measurement& s, double& x, double& v) {
     x = s.x;
@@ -169,9 +169,14 @@ void Force::adapt(double p, double v, double w, double cap) {
 }
 
 double Force::control(double x, double p, double v, double w, double cap) {
-    if (abs(v)>.45) returning=true;
+    if (!returning && abs(v)>.45) {
+        returning=true;
+        // Выбор один раз на входе. Знак силы не влияет на вес положения.
+        strongReturn=policy==ReturnPolicy::ForceGated && mode==Input::Encoder && abs(force)>10;
+    }
     if (abs(x)<.03 && abs(v)<.05) returning=false;
-    const auto& k = returning && abs(v)<.35 && x*v<0 ? model.fast : normal;
+    const auto& fast = strongReturn ? model.strong : model.fast;
+    const auto& k = returning && abs(v)<.35 && x*v<0 ? fast : normal;
     double scale=max(1.,abs(v)/(min(1.8,1.4+2*cap)*cap));
     x/=scale;
     v/=scale;

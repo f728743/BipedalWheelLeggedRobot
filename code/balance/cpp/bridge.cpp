@@ -6,12 +6,17 @@ struct Loop {
     Backup backup;
     Measurement sensor{};
     Output out{};
-    Loop(Pack p, Input mode): ctrl(p,mode), backup(p,mode) {}
+    Loop(Pack p, Input mode, ReturnPolicy policy=ReturnPolicy::Standard)
+        : ctrl(p,mode,policy), backup(p,mode) {}
 };
 extern "C" {
 Loop* create_loop(int pack, int encoder) {
     return new Loop(pack ? Pack::Molicel : Pack::Tattu,
                     encoder ? Input::Encoder : Input::Exact);
+}
+Loop* create_return_loop(int pack) {
+    return new Loop(pack ? Pack::Molicel : Pack::Tattu,
+                    Input::Encoder, ReturnPolicy::ForceGated);
 }
 void destroy_loop(Loop* l) { delete l; }
 const Output* command(Loop* l, double x, double p, double v, double w, unsigned age, double cap) {
