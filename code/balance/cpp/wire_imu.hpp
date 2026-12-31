@@ -19,7 +19,7 @@ bool check(uint8_t reg,uint8_t expected) {
     uint8_t x;
     return readBytes(reg,&x,1) && x==expected;
 }
-bool discover() {
+inline bool discover() {
     unsigned matches=0;
     uint8_t device=0;
     for (uint8_t a : {0x68,0x69}) {
@@ -39,4 +39,16 @@ bool init() {
     delay(500);
     return check(0x4f,0x66) && check(0x50,0x46) && check(0x4e,15);
 }
+}
+
+namespace {
+struct Sensor {
+    bool status(uint8_t& value) { return readBytes(0x2d,&value,1); }
+    bool burst(int16_t* v) {
+        uint8_t b[12];
+        if (!readBytes(0x1f,b,12)) return false;
+        for (int j=0;j<6;++j) v[j]=int16_t((uint16_t(b[2*j])<<8)|b[2*j+1]);
+        return true;
+    }
+};
 }

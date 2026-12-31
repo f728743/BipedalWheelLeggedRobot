@@ -9,6 +9,29 @@ enum Flag : uint16_t {
     NoData=8, Changed=16, Locked=32, StatusError=64, SampleError=128,
     NoPair=256, BadZero=512, Expired=1024, Invalid=2048, Active=4096
 };
+template<class Sensor>
+unsigned acquire(const int16_t* previous,Sensor& sensor,int16_t* v,unsigned& reads) {
+    uint8_t status=0;
+    if (!sensor.status(status)) return StatusError;
+    if (!(status&8)) return NoData;
+    int16_t last[6];
+    unsigned flags=0;
+    while (reads<7) {
+        ++reads;
+        if (!sensor.burst(v)) return flags|SampleError;
+        if (reads>1) {
+            if (std::memcmp(last,v,sizeof(last))) flags|=Changed;
+            else {
+                unsigned bad=imu::faults(v,previous);
+                if (!bad) return flags;
+                flags|=bad;
+            }
+        }
+        std::memcpy(last,v,sizeof(last));
+    }
+    return flags|NoPair;
+}
+
 struct Result {
     double pitch, velocity, torque;
 };
@@ -19,29 +42,6 @@ class Cycle {
     balance::Force force{balance::Pack::Tattu,balance::Input::Encoder};
     int16_t prev[6]={};
     bool locked=false;
-
-    template<class Sensor>
-    unsigned acquire(Sensor& sensor,int16_t* v,unsigned& reads) {
-        uint8_t status=0;
-        if (!sensor.status(status)) return StatusError;
-        if (!(status&8)) return NoData;
-        int16_t last[6];
-        unsigned flags=0;
-        while (reads<7) {
-            ++reads;
-            if (!sensor.burst(v)) return flags|SampleError;
-            if (reads>1) {
-                if (std::memcmp(last,v,sizeof(last))) flags|=Changed;
-                else {
-                    unsigned bad=imu::faults(v,ref.n?prev:nullptr);
-                    if (!bad) return flags;
-                    flags|=bad;
-                }
-            }
-            std::memcpy(last,v,sizeof(last));
-        }
-        return flags|NoPair;
-    }
 
     unsigned compute(const int16_t* v,Result& out) {
         std::memcpy(prev,v,sizeof(prev));
@@ -67,7 +67,7 @@ public:
                   int64_t& sampled,int64_t& finished) {
         out={};
         unsigned reads=0;
-        unsigned flags=acquire(sensor,v,reads);
+        unsigned flags=acquire(ref.n?prev:nullptr,sensor,v,reads);
         sampled=elapsed();
         if (!locked && sampled<period && !(flags&(StatusError|NoData|SampleError|NoPair)))
             flags|=compute(v,out);

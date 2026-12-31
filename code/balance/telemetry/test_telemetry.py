@@ -1,0 +1,151 @@
+"""Офлайн-проверки. Порт не открывается, pyserial не нужен."""
+import csv
+import io
+from pathlib import Path
+import struct
+import subprocess
+import tempfile
+import unittest
+import zlib
+
+from analyze import analyze, FRAME, END, SLOTS
+from capture import capture
+
+GEN = Path(__file__).resolve().parents[1]/'cpp/build/synthetic'
+SCENARIOS = {
+    # Первая маска, годные срезы за 30 с после установки нуля.
+    'normal': (0, 6000), 'optional': (0, 6000), 'missing': (512, 0),
+    'imu': (1, 20), 'ready': (1, 20), 'jump': (1, 20), 'zero': (2, 0),
+    'deadline': (4, 20), 'write': (4, 21), 'skip': (8, 20),
+    'down': (16, 20), 'loss': (32, 20), 'nan': (64, 20), 'dlc': (576, 20),
+    'axis': (128, 20), 'heartbeat': (256, 60), 'encoder': (512, 21),
+    'overflow': (1024, 20)
+}
+
+
+def generate(mode):
+    return subprocess.check_output([GEN, mode])
+
+
+def patch(data, offset, **fields):
+    # Намеренное искажение с верной CRC для проверки независимого пересчёта.
+    blob = bytearray(data)
+    for position, value in fields.values():
+        struct.pack_into('<d', blob, offset+position, value)
+    struct.pack_into('<I', blob, offset+FRAME.size-4, zlib.crc32(blob[offset:offset+FRAME.size-4]))
+    return bytes(blob)
+
+
+class Uart:
+    def __init__(self, data):
+        self.data = data
+        self.commands = []
+
+    def reset_input_buffer(self):
+        pass
+
+    def write(self, op):
+        self.commands.append(op)
+        if op == b'?':
+            self.buffer = io.BytesIO(b'PASSIVE TL1\n')
+        elif op == b'T':
+            self.buffer = io.BytesIO(b'READY TL1\r\nTL1 6400\n'+self.data[:-7])
+        elif op == b'D':
+            self.buffer = io.BytesIO(b'TL1 6400\n'+self.data)
+        else:
+            raise AssertionError(op)
+
+    def readline(self):
+        return self.buffer.readline()
+
+    def read(self, n):
+        return self.buffer.read(min(137, n))
+
+
+class TestTelemetry(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.clean = generate('normal')
+
+    def test_scenarios(self):
+        for mode, expected in SCENARIOS.items():
+            with self.subTest(mode=mode):
+                info = analyze(generate(mode))
+                self.assertEqual((info['first'], info['inputs_ok']), expected)
+                self.assertTrue(info['synthetic'])
+                self.assertEqual(info['dropped'], 5980 if mode == 'overflow' else 0)
+                self.assertEqual(info['skipped'], 2 if mode == 'skip' else 0)
+                self.assertEqual(info['invalid_imu'], int(mode in ('imu', 'ready', 'jump')))
+                self.assertEqual(info['late'], int(mode in ('deadline', 'write')))
+                src = info['sources']
+                if mode == 'axis':
+                    self.assertEqual(info['first_axis_errors']['hb2'][0], 0x40000)
+                    self.assertEqual(src['hb2']['between_snapshots'], 1)
+                if mode == 'optional':
+                    self.assertEqual(src['iq1']['absent'], SLOTS)
+                if mode == 'normal':
+                    self.assertEqual(info['pitch_checked'], 6000)
+                    self.assertEqual(src['enc1']['received'], 6400)
+                    self.assertEqual(src['enc2']['repeated'], 3200)
+                    self.assertEqual(src['enc2']['age_us']['max'], 5321)
+                    self.assertEqual(info['timing']['dt_us']['min'], 4997)
+                    self.assertEqual(info['timing']['dt_us']['max'], 5001)
+
+    def test_units(self):
+        stream = io.StringIO()
+        analyze(generate('overflow'), stream, {'enc1': (.08, 2.), 'enc2': (-.08, -2.)})
+        rows = list(csv.DictReader(io.StringIO(stream.getvalue())))
+        self.assertEqual(rows[399]['pitch_rad'], '')
+        r = rows[400]
+        self.assertGreater(int(r['start_us']), 2**32)
+        self.assertAlmostEqual(float(r['pitch_rad']), .086938503, places=8)
+        self.assertAlmostEqual(float(r['ay_m_s2']), 9.80665)
+        self.assertAlmostEqual(float(r['gx_rad_s']), .021438, places=5)
+        self.assertEqual(float(r['iq1_measured_A']), -.5)
+        self.assertAlmostEqual(float(r['bus2_V']), 22.2, places=5)
+        self.assertEqual(float(r['enc1_m']), .32)
+        self.assertEqual(float(r['enc2_m_s']), .16)
+        self.assertEqual(r['motion_enabled'], '0')
+        self.assertEqual(rows[401]['enc2_seq'], r['enc2_seq'])
+
+    def test_integrity(self):
+        n = FRAME.size
+        d = self.clean
+        for bad in (d[:-1], d+b'!', d[n:], d[:n]+d[:n]+d[2*n:], d[n:2*n]+d[:n]+d[2*n:],
+                    d[:86]+b'!'+d[87:], d[:-1]+bytes([d[-1]^1])):
+            with self.assertRaises(ValueError):
+                analyze(bad)
+        with self.assertRaisesRegex(ValueError, 'Тангаж, такт 401'):
+            analyze(patch(d, n*401, pitch=(56, .1234)))
+
+    def test_capture(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)/'trial'
+            capture(directory, io.BytesIO(self.clean), {}, True)
+            self.assertEqual((directory/'run.bin').read_bytes(), self.clean)
+            with self.assertRaises(FileExistsError):
+                capture(directory, io.BytesIO(b''), {}, True)
+            with self.assertRaises(ValueError):
+                capture(Path(tmp)/'short', io.BytesIO(self.clean[:-10]), {}, True)
+            self.assertTrue((Path(tmp)/'short/raw0.partial').exists())
+
+    def test_serial_retry_without_hardware(self):
+        # Эмулятор второго источника меняет метку синтетики только в памяти.
+        data = bytearray(self.clean)
+        for offset in range(0, FRAME.size*SLOTS, FRAME.size):
+            data[offset+FRAME.size-24] &= ~8
+            struct.pack_into('<I', data, offset+FRAME.size-4,
+                             zlib.crc32(data[offset:offset+FRAME.size-4]))
+        data[-END.size+28] = 0
+        struct.pack_into('<I', data, len(data)-4, zlib.crc32(data[-END.size:-4]))
+        uart = Uart(data)
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)/'retry'
+            capture(directory, uart, {})
+            self.assertEqual(uart.commands, [b'?', b'T', b'D'])
+            self.assertEqual((directory/'run.bin').read_bytes(), data)
+            self.assertTrue((directory/'raw0.partial').exists())
+
+
+if __name__ == '__main__':
+    unittest.main()

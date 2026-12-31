@@ -6,16 +6,6 @@
 #include "cycle_test.hpp"
 
 namespace {
-struct Sensor {
-    bool status(uint8_t& value) { return readBytes(0x2d,&value,1); }
-    bool burst(int16_t* v) {
-        uint8_t b[12];
-        if (!readBytes(0x1f,b,12)) return false;
-        for (int j=0;j<6;++j) v[j]=int16_t((uint16_t(b[2*j])<<8)|b[2*j+1]);
-        return true;
-    }
-};
-
 struct Row {
     uint32_t tag;
     int16_t v[6];

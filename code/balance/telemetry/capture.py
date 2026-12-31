@@ -1,0 +1,98 @@
+"""Приём TL1 из stdin (синтетика) или с указанной ESP32-S3 (отдельный стенд)."""
+import argparse
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+import re
+import sys
+import time
+
+from analyze import analyze, require, FRAME, END, SLOTS
+
+
+def download(uart, raw, repeat=False):
+    if not repeat:
+        uart.timeout = 3
+        uart.reset_input_buffer()
+        uart.write(b'?')
+        require(uart.readline().strip() == b'PASSIVE TL1', 'Профиль TL1 не подтверждён')
+        uart.write(b'T')
+        reply = uart.readline().strip()
+        require(reply == b'READY TL1', f'Ошибка запуска {reply!r}')
+        uart.timeout = 45
+    else:
+        uart.timeout = 3
+        uart.reset_input_buffer()
+        uart.write(b'D')
+    header = uart.readline().strip()
+    match = re.fullmatch(rb'TL1 (\d{1,4})', header)
+    require(match and int(match[1]) <= SLOTS, f'Не получен размер серии {header!r}')
+    remaining = int(match[1])*FRAME.size+END.size
+    uart.timeout = 2
+    deadline = time.monotonic()+70
+    while remaining and time.monotonic() < deadline:
+        chunk = uart.read(min(remaining, 16384))
+        if not chunk:
+            break
+        raw.write(chunk)
+        remaining -= len(chunk)
+    require(not remaining, f'Не получено байт {remaining}')
+
+
+def capture(directory, source, metadata, synthetic=False):
+    directory.mkdir()
+    metadata = dict(metadata, utc=datetime.now(timezone.utc).isoformat(),
+                    profile='TL1', synthetic=synthetic, knee_deg=75, motion_enabled=False,
+                    period_us=5000, i2c_hz=400000, can_bps=500000)
+    (directory/'session.json').write_text(json.dumps(metadata, ensure_ascii=False, indent=2)+'\n')
+    for attempt in range(1 if synthetic else 2):
+        path = directory/f'raw{attempt}.partial'
+        try:
+            with path.open('xb') as raw:
+                if synthetic:
+                    raw.write(source.read(SLOTS*FRAME.size+END.size+1))
+                else:
+                    download(source, raw, repeat=bool(attempt))
+            result = analyze(path.read_bytes())
+            require(result['synthetic'] == synthetic, 'Не совпадает источник записи')
+        except ValueError as exc:
+            (directory/f'error{attempt}.txt').write_text(str(exc)+'\n')
+            if synthetic or attempt or not path.stat().st_size:
+                raise
+            # Вторая полная копия без повторного запуска и склейки журналов.
+            continue
+        path.rename(directory/'run.bin')
+        (directory/'report.json').write_text(json.dumps(result, indent=2, allow_nan=False)+'\n')
+        return result
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', type=Path, help='Новый каталог серии')
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--synthetic', action='store_true', help='Читать stdin без USB')
+    mode.add_argument('--port', help='Только для будущего стенда')
+    parser.add_argument('--serial', help='Ожидаемый серийный номер USB–UART')
+    parser.add_argument('--commit', required=True, help='Версия генератора или прошивки')
+    parser.add_argument('--notes', required=True, help='Условия, конфигурация и ссылки на снимки')
+    args = parser.parse_args()
+    meta = dict(commit=args.commit, notes=args.notes, port=args.port, serial=args.serial)
+    if args.directory.exists():
+        parser.error('Каталог уже существует')
+    if args.synthetic:
+        info = capture(args.directory, sys.stdin.buffer, meta, synthetic=True)
+    else:
+        if not args.serial:
+            parser.error('Укажите --serial')
+        import serial
+        from serial.tools.list_ports import comports
+        if not any(p.device == args.port and p.serial_number == args.serial for p in comports()):
+            parser.error('Порт и серийный номер не совпадают')
+        uart = serial.Serial(None, 921600, timeout=3, write_timeout=2)
+        uart.dtr = uart.rts = False
+        uart.port = args.port
+        with uart:
+            time.sleep(3)
+            info = capture(args.directory, uart, meta)
+    print(args.directory, info['saved'], info['reasons'])
+    raise SystemExit(1 if info['faults'] else 0)

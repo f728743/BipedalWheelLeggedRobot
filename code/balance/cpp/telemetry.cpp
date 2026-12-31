@@ -1,0 +1,119 @@
+// Пассивный регистратор. Один запуск до перезагрузки, повторная выгрузка из PSRAM.
+#include <Arduino.h>
+#include <driver/twai.h>
+#include <esp_timer.h>
+#include <esp_rom_crc.h>
+#include "wire_imu.hpp"
+#include "recorder.hpp"
+
+namespace {
+using namespace telemetry;
+portMUX_TYPE mux=portMUX_INITIALIZER_UNLOCKED;
+Can received{};
+Row* rows;
+End result{};
+bool attempted=false;
+
+uint64_t now() { return esp_timer_get_time(); }
+uint32_t checksum(const void* data,size_t n) {
+    return esp_rom_crc32_le(0,static_cast<const uint8_t*>(data),n);
+}
+
+void receiveTask(void*) {
+    for (;;) {
+        twai_message_t msg{};
+        if (twai_receive(&msg,portMAX_DELAY)!=ESP_OK) {
+            portENTER_CRITICAL(&mux);
+            received.down=1;
+            portEXIT_CRITICAL(&mux);
+            vTaskDelete(nullptr);
+            return;
+        }
+        const auto rx=now();
+        portENTER_CRITICAL(&mux);
+        received.receive(msg.identifier,msg.extd,msg.rtr,msg.data_length_code,msg.data,rx);
+        portEXIT_CRITICAL(&mux);
+    }
+}
+
+bool listen() {
+    twai_general_config_t general=TWAI_GENERAL_CONFIG_DEFAULT(
+        GPIO_NUM_5,GPIO_NUM_4,TWAI_MODE_LISTEN_ONLY);
+    general.tx_queue_len=0;
+    general.rx_queue_len=128;
+    twai_timing_config_t timing=TWAI_TIMING_CONFIG_500KBITS();
+    twai_filter_config_t filter=TWAI_FILTER_CONFIG_ACCEPT_ALL();
+    return twai_driver_install(&general,&timing,&filter)==ESP_OK &&
+           twai_start()==ESP_OK &&
+           xTaskCreatePinnedToCore(receiveTask,"CAN RX",4096,nullptr,4,nullptr,0)==pdPASS;
+}
+
+uint64_t snapshot(Can& can) {
+    twai_status_info_t info{};
+    const auto ok=twai_get_status_info(&info)==ESP_OK;
+    portENTER_CRITICAL(&mux);
+    can=received;
+    const auto time=now();
+    portEXIT_CRITICAL(&mux);
+    can.down|=!ok || info.state!=TWAI_STATE_RUNNING;
+    can.missed=info.rx_missed_count;
+    can.overrun=info.rx_overrun_count;
+    can.busErrors=info.bus_error_count;
+    can.queued=info.msgs_to_rx;
+    return time;
+}
+
+void dump() {
+    Serial.printf("TL1 %u\n",unsigned(result.saved));
+    Serial.write(reinterpret_cast<const uint8_t*>(rows),sizeof(Row)*result.saved);
+    Serial.write(reinterpret_cast<const uint8_t*>(&result),sizeof(result));
+}
+
+void record() {
+    attempted=true;
+    rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)));
+    if (!rows || !digitalRead(cs) || !digitalRead(ad0) || !Wire.begin(sda,scl,400000)) {
+        Serial.println("ERROR memory/pins");
+        return;
+    }
+    Wire.setTimeOut(5);
+    address=0x69;
+    if (Wire.getClock()!=400000 || !check(0x75,0x47) || !init()) {
+        Serial.println("ERROR ICM");
+        return;
+    }
+    if (!listen()) {
+        Serial.println("ERROR CAN");
+        return;
+    }
+    Serial.println("READY TL1");
+    Serial.flush();
+    Recorder recorder(rows,slots,false);
+    Sensor sensor;
+    const auto origin=now()+period;
+    while (recorder.index()<slots) {
+        const auto due=origin+uint64_t(recorder.index())*period;
+        if (now()+2000<due) delay(1);
+        while (now()<due) {}
+        recorder.step(origin,sensor,now,snapshot,checksum);
+    }
+    result=recorder.finish(checksum);
+    Wire.end();
+    dump();
+}
+}
+
+void setup() {
+    for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
+    Serial.begin(921600);
+}
+void loop() {
+    delay(1);
+    const int op=Serial.read();
+    if (op=='?') Serial.println("PASSIVE TL1");
+    if (op=='T') {
+        if (!attempted) record();
+        else Serial.println("ERROR already started");
+    }
+    if (op=='D' && result.tag==endTag) dump();
+}
