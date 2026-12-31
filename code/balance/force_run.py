@@ -6,11 +6,13 @@ from local_control import Backup
 
 
 class Loop:
+    controller = Force
+
     def __init__(self,pack,step=.0001,age=2,backup=True,compensation=1.,timeout=3):
         self.step = step
         self.queue = deque([(0.,0.)]*age)
         self.previous = 0.
-        self.ctrl = Force(pack,step,age,compensation=compensation)
+        self.ctrl = self.controller(pack,step,age,compensation=compensation)
         self.local = Backup(pack,timeout) if backup else None
         if self.local and step:
             self.local.speed_weight = .9
