@@ -21,28 +21,34 @@ HEADER = ('pack variant gains mode imu_ms cap_Nm event level seed result end_s t
 
 
 @lru_cache(None)
-def gains(pack):
+def gains(pack, knee=75):
     # Линеаризация при ЦМ над W. В самом опыте ноль угла задан корпусом.
-    b = body(pack)
+    b = body(pack, knee=knee)
     plant = model(b.total, b.h, inertia=b.inertia)
     return {i: tuple(map(float, gain(plant, (i,*weights[2][1:])))) for i in (10,14,18,26,64)}
 
 
+def configuration(pack, variant):
+    if isinstance(variant, int):
+        return body(pack, knee=variant)
+    return body(pack, **VARIANTS[variant])
+
+
 @lru_cache(None)
 def plant(pack, variant):
-    b = body(pack, **VARIANTS[variant])
+    b = configuration(pack, variant)
     return model(b.total, b.z, offset=b.x, inertia=b.inertia)
 
 
 class Locked(Timed):
-    def __init__(self, pack, age, mode, version):
+    def __init__(self, pack, age, mode, version, knee=75):
         super().__init__(pack, age, mode)
         self.commands = []
         if version == 'old':
             return
         assert version == 'new'
         # При изменениях нагрузки оценка и LQR остаются номинальными.
-        b, k = body(pack), gains(pack)
+        b, k = body(pack, knee=knee), gains(pack, knee)
         c = self.ctrl
         c.k = c.normal = c.initial_gain = self.local.k = k[14]
         c.base, c.return_gain = k[10], k[64]
@@ -90,7 +96,11 @@ def jobs():
 
 def trace(job):
     pack, variant, version, mode, age, cap, event, level, seed = job
-    ctrl = Locked(pack, age//5, mode, version)
+    if version == 'matched':
+        assert isinstance(variant, int)
+        ctrl = Locked(pack, age//5, mode, 'new', knee=variant)
+    else:
+        ctrl = Locked(pack, age//5, mode, version)
     angle = level if event == 'start_deg' else 0
     loss = level//5 if event == 'push_loss_ms' else 0
     force = 5 if loss else level if event in ('push_N', 'pressure_N') else 0
@@ -103,7 +113,7 @@ def trace(job):
 
 def trial(job):
     tr, start, cmd, used = trace(job)
-    eq = body(job[0], **VARIANTS[job[1]]).pitch
+    eq = configuration(job[0], job[1]).pitch
     err = max(abs(tr[start-1:,2]-eq), default=np.nan)
     return [*job, *metrics(tr, start), *np.max(abs(tr[:,[2,1,3,4]]), axis=0),
             max(abs(cmd)), np.count_nonzero(abs(cmd) >= job[5]), used, eq, err]
