@@ -2,7 +2,7 @@
 import csv
 import math
 from dataclasses import dataclass, replace, astuple
-from balance import model, gain, step, run, mj, np, plt, DT
+from balance import model, gain, step, run, mj, np, plt, DT, R
 
 
 @dataclass(frozen=True)
@@ -18,8 +18,9 @@ class Case:
 
 
 def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, ticks=0, outage=0,
-             controller=None, *, observe=None, release_dead=None, ramp_ticks=0, second=None):
+             controller=None, *, observe=None, release_dead=None, ramp_ticks=0, second=None, radius=R):
     d = mj.MjData(m)
+    encoder_scale = R/radius  # Энкодер измеряет вращение, контроллер использует номинальный радиус.
     d.qpos[1] = math.radians(angle)
     x, p, v, w = 0., d.qpos[1], 0., 0.
     noise, timing, phase = np.random.SeedSequence(seed).spawn(3)
@@ -35,7 +36,7 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, tick
     for n, (ep,ew) in enumerate(errors):
         cmd = -(k[0]*x + k[1]*(p+ep) + k[2]*v + k[3]*(w+5*ew))
         if controller is not None:
-            cmd = controller(x, p+ep, v, w+5*ew, cap)
+            cmd = controller(x*encoder_scale, p+ep, v*encoder_scale, w+5*ew, cap)
         pending[arrivals[n]] = (n, max(-cap,min(cap,cmd)))
         fresh = False
         if n in pending:
@@ -75,7 +76,7 @@ def simulate(m, k, case, seed, cap=.096, mode="subtract", angle=3, force=0, tick
                 d.xfrc_applied[2,0] = 0.
         if observe is not None:
             observe(n, x, p, v, w, cmd, applied, u)
-        x,p,v,w = step(m,d,u)
+        x,p,v,w = step(m,d,u,radius=radius)
         tr.append(((n+1)*DT,x,math.degrees(p),v,u,int(abs(u)>=cap)))
         if abs(tr[-1][2]) >= 30:
             break

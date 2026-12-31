@@ -31,8 +31,8 @@ def model(total, h, offset=0, incline=0, *, inertia=None):
     </mujoco>""")
 
 
-def step(m, d, u):
-    d.qfrc_applied[:] = (2*u/R, -2*u)
+def step(m, d, u, *, radius=R):
+    d.qfrc_applied[:] = (2*u/radius, -2*u)
     mj.mj_step(m, d)
     return (*d.qpos, *d.qvel)
 
