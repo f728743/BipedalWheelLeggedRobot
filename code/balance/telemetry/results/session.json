@@ -1,0 +1,14 @@
+{
+  "commit": "340668c",
+  "notes": "Синтетика normal, без оборудования и батареи",
+  "port": null,
+  "serial": null,
+  "utc": "2026-12-31T19:20:30.393543+00:00",
+  "profile": "TL1",
+  "synthetic": true,
+  "knee_deg": 75,
+  "motion_enabled": false,
+  "period_us": 5000,
+  "i2c_hz": 400000,
+  "can_bps": 500000
+}
