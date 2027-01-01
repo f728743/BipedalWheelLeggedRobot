@@ -1,0 +1,120 @@
+{
+  "synthetic": false,
+  "saved": 6400,
+  "peak_us": 2048,
+  "faults": 769,
+  "pitch_checked": 0,
+  "invalid_imu": 8,
+  "can_counts": {
+    "malformed": 0,
+    "missed": 0,
+    "overrun": 0,
+    "bus_errors": 0
+  },
+  "nodes": {
+    "1": {
+      "received": 320,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99982,
+        "median": 99996,
+        "p99": 100001,
+        "max": 100002
+      },
+      "max_age_us": 99918,
+      "stale": 0,
+      "absent": 0,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    },
+    "2": {
+      "received": 320,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99988,
+        "median": 99996,
+        "p99": 100000,
+        "max": 100001
+      },
+      "max_age_us": 99993,
+      "stale": 0,
+      "absent": 0,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    }
+  },
+  "imu_reasons": {
+    "sample_error": 6,
+    "status_error": 2
+  },
+  "first_invalid_tick": 60,
+  "bus_error_updates": 0,
+  "first_updates": [],
+  "coincident_ticks": 0,
+  "wheel_hb_ticks": 345,
+  "invalid_on_wheel_hb": 7,
+  "invalid_windows": [
+    {
+      "tick": 60,
+      "read_us": 818,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 200,
+      "read_us": 1224,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 940,
+      "read_us": 614,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 1740,
+      "read_us": 189,
+      "nearest_rx_gap_us": 86
+    },
+    {
+      "tick": 1940,
+      "read_us": 632,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 2600,
+      "read_us": 618,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 3340,
+      "read_us": 184,
+      "nearest_rx_gap_us": 63
+    },
+    {
+      "tick": 3700,
+      "read_us": 308,
+      "nearest_rx_gap_us": 65
+    }
+  ],
+  "pairs": 320,
+  "wheel_rx_gap_us": {
+    "min": 489,
+    "median": 525,
+    "p99": 630,
+    "max": 632
+  },
+  "bus_update_gap_ticks": {}
+}

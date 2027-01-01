@@ -1,0 +1,97 @@
+{
+  "events": 2048,
+  "dropped": 27792,
+  "total": 29840,
+  "complete_rows": 459,
+  "ids": {
+    "0x021/8/0": 23,
+    "0x041/8/0": 23,
+    "0x7e1/8/0": 2002
+  },
+  "hb63": 2002,
+  "runs63": {
+    "2": 12,
+    "361": 5,
+    "173": 1
+  },
+  "long_runs63": [
+    {
+      "start_us": 3686021,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 4086004,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 4485988,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 4885971,
+      "duration_us": 100496,
+      "count": 361
+    },
+    {
+      "start_us": 5285955,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 5685938,
+      "duration_us": 47814,
+      "count": 173
+    }
+  ],
+  "invalid_imu_in_complete_rows": 2,
+  "payloads63": {
+    "0000000001000000": 2002
+  },
+  "per_row63": {
+    "2": 12,
+    "4": 2,
+    "18": 77,
+    "22": 2,
+    "14": 2,
+    "20": 5,
+    "13": 4,
+    "19": 3,
+    "17": 9,
+    "6": 4,
+    "21": 2,
+    "15": 2,
+    "16": 3
+  },
+  "interval63_us": {
+    "min": 246,
+    "median": 278,
+    "p99": 778,
+    "max": 100025
+  },
+  "short_interval63_us": {
+    "min": 246,
+    "median": 278,
+    "p99": 284,
+    "max": 779
+  },
+  "bus_errors": 80,
+  "bus_update_rows": 6,
+  "bus_update_rows_by_hb63": {
+    "4": 2,
+    "6": 4
+  },
+  "bus_update_gap_ticks": {
+    "80": 5
+  },
+  "invalid_imu": 50,
+  "invalid_to_hb63_us": {
+    "min": 0,
+    "median": 0,
+    "p99": 0,
+    "max": 0
+  },
+  "invalid_with_hb63_during_read": 2
+}

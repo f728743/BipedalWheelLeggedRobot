@@ -1,8 +1,13 @@
 {
   "events": 0,
   "dropped": 0,
+  "total": 0,
+  "complete_rows": 6400,
   "ids": {},
   "hb63": 0,
+  "runs63": {},
+  "long_runs63": [],
+  "invalid_imu_in_complete_rows": 0,
   "payloads63": {},
   "per_row63": {},
   "interval63_us": null,

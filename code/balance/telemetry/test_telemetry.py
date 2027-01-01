@@ -97,6 +97,20 @@ class TestTelemetry(unittest.TestCase):
         full = inspect_events(*split(generate('tc-full')))
         self.assertEqual((full['events'], full['dropped']), (2048, 5632))
 
+    def test_tc1_recordings(self):
+        for trial, count, lost, rows, invalid in [('idle', 640, 0, 6400, 8),
+                                                  ('repeat', 2002, 27792, 459, 50)]:
+            p = Path(__file__).parent/'events'/trial
+            data = (p/'run.bin').read_bytes()+(p/'events.bin').read_bytes()
+            info = inspect_events(*split(data))
+            self.assertEqual((info['hb63'], info['dropped'], info['complete_rows']),
+                             (count, lost, rows))
+            self.assertEqual(info['invalid_imu'], invalid)
+            self.assertEqual(info['invalid_imu_in_complete_rows'], 2 if lost else invalid)
+            if lost:
+                self.assertEqual(info['runs63'], {2: 12, 361: 5, 173: 1})
+                self.assertEqual(info['bus_update_rows'], 6)
+
     def test_event_blocks(self):
         class Blocks(Uart):
             def write(self, op):
