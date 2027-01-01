@@ -92,7 +92,20 @@ void sendBlock() {
     Serial.write(reinterpret_cast<const uint8_t*>(&crc),sizeof(crc));
 }
 
-void record(bool baseline,bool withEvents) {
+uint64_t anchoredOrigin(bool nearRx) {
+    const auto limit=now()+heartbeatLimit;
+    while (now()<limit) {
+        portENTER_CRITICAL(&mux);
+        const auto rx=received.packet[0].rx;
+        const auto count=received.seq[0];
+        portEXIT_CRITICAL(&mux);
+        if (count) return count==1?phaseOrigin(rx,nearRx):0;
+        delay(1);
+    }
+    return 0;
+}
+
+void record(bool baseline,bool withEvents,int op) {
     attempted=true;
     // Одинаковое резервирование в обеих сериях. Короткая трасса во внутренней RAM.
     rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)+sizeof(End)+(withEvents?extraBytes:0)));
@@ -123,11 +136,21 @@ void record(bool baseline,bool withEvents) {
         Serial.println("ERROR CAN");
         return;
     }
+    const bool anchored=op=='P' || op=='Q';
+    const auto target=anchored?anchoredOrigin(op=='P'):0;
+    if (anchored && target<=now()+period) {
+        portENTER_CRITICAL(&mux);
+        collecting=false;
+        portEXIT_CRITICAL(&mux);
+        Serial.println("ERROR heartbeat");
+        return;
+    }
     Serial.println(baseline?"READY TB1":events?"READY TC1":"READY TL1");
     Serial.flush();
     Recorder recorder(baseline?nullptr:rows,slots,false,trace);
     Sensor sensor;
-    const auto origin=now()+period;
+    const auto origin=anchored?target:now()+period;
+    while (now()+period<origin) delay(1);
     while (recorder.index()<slots) {
         const auto due=origin+uint64_t(recorder.index())*period;
         if (now()+2000<due) delay(1);
@@ -163,9 +186,9 @@ void loop() {
     const int op=Serial.read();
     if (op=='?') Serial.println("PASSIVE TL1");
     if (op=='b') Serial.println("PASSIVE TB1");
-    if (op=='c') Serial.println("PASSIVE TC1");
-    if (op=='B' || op=='T' || op=='C') {
-        if (!attempted) record(op=='B',op=='C');
+    if (op=='c' || op=='p' || op=='q') Serial.println("PASSIVE TC1");
+    if (op=='B' || op=='T' || op=='C' || op=='P' || op=='Q') {
+        if (!attempted) record(op=='B',op!='B' && op!='T',op);
         else Serial.println("ERROR already started");
     }
     if (op=='D' && payload) announce();

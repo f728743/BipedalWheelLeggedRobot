@@ -9,6 +9,7 @@ sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE.parents[2]/'drive_audit/iq'))
 from pair_idle import BOARDS, check_config
 from capture import capture
+from can_events import split
 from analyze import require
 from wheels.inspect_log import inspect_log
 from groups import groups
@@ -79,19 +80,19 @@ def experiment(devices, read_config, root, record):
     save(root/'complete.json', dict(verified=True, right_axis1_ms=[100, 0, 0, 100]))
 
 
-def record_tc1(folder, period):
+def record_tc1(folder, period, *, phase=None, commit='c7d1bd9'):
     import serial
     from serial.tools.list_ports import comports
     port, = [p.device for p in comports() if p.serial_number == ESP and p.vid == 0x1a86 and p.pid == 0x55d3]
     uart = serial.Serial(None, 921600, timeout=3, write_timeout=2)
     uart.dtr = uart.rts = False
     uart.port = port
-    meta = dict(commit='c7d1bd9', port=port, serial=ESP, right_axis1_ms=period,
+    meta = dict(commit=commit, port=port, serial=ESP, right_axis1_ms=period,
                 notes='Две Mini в IDLE по USB. По данным владельца корпус закреплён под наклоном, колёса сняты. Приём CAN без команд.')
     print('Начало', folder, flush=True)
     with uart:
         time.sleep(3)
-        info = capture(folder, uart, meta, events=True)
+        info = capture(folder, uart, meta, events=True, phase=phase)
     data = (folder/'run.bin').read_bytes()
     wheels = inspect_log(data)
     save(folder/'wheels.json', wheels)
@@ -99,10 +100,15 @@ def record_tc1(folder, period):
     print(folder.name, 'hb63', events['hb63'], 'TWAI', events['bus_errors'],
           'IMU', events['invalid_imu'], 'lost', events['dropped'], flush=True)
     require(not info['events_dropped'] and info['saved'] == 6400, 'Неполная запись')
-    for hb in wheels['nodes'].values():
-        require(hb['received'] >= 319 and hb['states'] == {1: hb['received']}
-                and hb['errors'] == {'0x0': hb['received']}, 'Проверить рабочую ось')
-    save(folder/'groups.json', groups(data+(folder/'events.bin').read_bytes()))
+    tc = data+(folder/'events.bin').read_bytes()
+    # До первого среза TL1 возможны два heartbeat одной оси. Проверяем каждый в TC1.
+    _, frames, _ = split(tc)
+    for node, hb in wheels['nodes'].items():
+        packets = [p for _, ident, _, dlc, flags, p in frames
+                   if ident == node*32+1 and dlc == 8 and not flags]
+        require(len(packets) == hb['received'] >= 319 and
+                all(p == bytes.fromhex('0000000001000000') for p in packets), 'Проверить рабочую ось')
+    save(folder/'groups.json', groups(tc))
 
 
 if __name__ == '__main__' and sys.argv[1:] == ['--attended-id63']:

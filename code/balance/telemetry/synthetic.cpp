@@ -25,7 +25,7 @@ struct Sim {
     bool fault(const char* type) const { return tick==injection && mode==type; }
     bool status(uint8_t& value) {
         value=fault("ready")?0:8;
-        return !fault("imu");
+        return !fault("imu") && !fault("tc-near") && !fault("tc-far");
     }
     bool burst(int16_t* v) {
         v[0]=0;
@@ -43,11 +43,18 @@ struct Sim {
         // Пропуски задаём независимо по источникам, активность ID 63 не помогает.
         uint8_t hb[8]={0,0,0,0,1,0,0,0};
         if (events) {
-            auto push=[&](unsigned node,unsigned dt) {
+            auto push=[&](unsigned node,int dt) {
                 can.receive(node*32+1,false,false,8,hb,start+dt);
                 events->receive(node*32+1,false,false,8,hb,start+dt);
             };
-            if (tick%20==0) {
+            if (mode=="tc-near" || mode=="tc-far") {
+                const int offset=int(phaseOrigin(0,mode=="tc-near"));
+                if (!tick) push(1,-offset);
+                if (tick%20==0) {
+                    push(1,99750-offset);
+                    push(2,100000-offset);
+                }
+            } else if (tick%20==0) {
                 push(1,100); push(2,340); push(63,580);
                 hb[0]=4;
                 push(63,820);
@@ -136,7 +143,7 @@ int main(int argc,char** argv) {
         }
         return 0;
     }
-    if (!baseline && (mode=="tc" || mode=="tc-full")) {
+    if (!baseline && (mode=="tc" || mode=="tc-full" || mode=="tc-near" || mode=="tc-far")) {
         std::vector<uint8_t> data(slots*sizeof(Row)+sizeof(End)+extraBytes);
         Events events(reinterpret_cast<RxEvent*>(data.data()+slots*sizeof(Row)+sizeof(End)));
         End result=run(mode,rows.data(),nullptr,&events);

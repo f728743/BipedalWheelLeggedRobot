@@ -3,6 +3,11 @@
 #include <cstring>
 
 namespace telemetry {
+// Один сдвиг старта относительно первого heartbeat ID 1. Дальше часы идут свободно.
+constexpr uint64_t phaseOrigin(uint64_t rx,bool nearRx) {
+    return rx+(nearRx?98750:101250);
+}
+
 // TC1. События до фильтрации. Номер среза относится к сохранённым строкам TL1.
 struct RxEvent {
     uint64_t rx;

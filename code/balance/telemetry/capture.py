@@ -28,14 +28,18 @@ def read_block(uart, index, size, retries):
     raise ValueError(f'Не удалось получить блок {index}')
 
 
-def download(uart, raw, repeat=False, baseline=False, events=False):
+def download(uart, raw, repeat=False, baseline=False, events=False, phase=None):
     profile = b'TB1' if baseline else b'TC1' if events else b'TL1'
+    require(phase is None or (profile == b'TC1' and phase in ('near', 'far')), 'Фаза только для TC1')
     if not repeat:
         uart.timeout = 3
         uart.reset_input_buffer()
-        uart.write(b'b' if baseline else b'c' if events else b'?')
+        query = b'b' if baseline else b'c' if events else b'?'
+        if phase:
+            query = b'p' if phase == 'near' else b'q'
+        uart.write(query)
         require(uart.readline().strip() == b'PASSIVE '+profile, 'Профиль не подтверждён')
-        uart.write(b'B' if baseline else b'C' if events else b'T')
+        uart.write(query.upper() if query != b'?' else b'T')
         reply = uart.readline().strip()
         require(reply == b'READY '+profile, f'Ошибка запуска {reply!r}')
         uart.timeout = 45
@@ -81,9 +85,11 @@ def download(uart, raw, repeat=False, baseline=False, events=False):
     require(not remaining, f'Не получено байт {remaining}')
 
 
-def capture(directory, source, metadata, synthetic=False, baseline=False, events=False):
+def capture(directory, source, metadata, synthetic=False, baseline=False, events=False, phase=None):
     require(not (baseline and events), "Выберите один профиль")
     directory.mkdir()
+    if phase:
+        metadata = dict(metadata, phase=phase)
     metadata = dict(metadata, utc=datetime.now(timezone.utc).isoformat(),
                     profile='TB1' if baseline else 'TC1' if events else 'TL1', synthetic=synthetic, knee_deg=75, motion_enabled=False,
                     period_us=5000, i2c_hz=400000, can_bps=500000)
@@ -96,7 +102,7 @@ def capture(directory, source, metadata, synthetic=False, baseline=False, events
                     extra = CAPACITY*EVENT.size+FOOTER.size if events else 0
                     raw.write(source.read(SLOTS*FRAME.size+END.size+extra+1))
                 else:
-                    transfer = download(source, raw, repeat=bool(attempt), baseline=baseline, events=events)
+                    transfer = download(source, raw, repeat=bool(attempt), baseline=baseline, events=events, phase=phase)
                     if transfer:
                         (directory/f'transfer{attempt}.json').write_text(json.dumps(transfer)+'\n')
             data = path.read_bytes()

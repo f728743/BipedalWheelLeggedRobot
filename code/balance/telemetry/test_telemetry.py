@@ -12,6 +12,7 @@ import zlib
 from analyze import analyze, FRAME, END, SLOTS, Source
 from can_events import split, inspect_events
 from capture import capture, download
+from events.phase import measure
 from wheels.inspect_log import inspect_log
 from timing import baseline_report, compare, compare_sessions
 
@@ -114,9 +115,9 @@ class TestTelemetry(unittest.TestCase):
     def test_event_blocks(self):
         class Blocks(Uart):
             def write(self, op):
-                if op == b'c':
+                if op == query:
                     reply = b'PASSIVE TC1\n'
-                elif op == b'C':
+                elif op == query.upper():
                     count = struct.unpack_from('<I', self.data, len(self.data)-12)[0]
                     reply = f'READY TC1\nTC1 6400 {count} BLOCK\n'.encode()
                 else:
@@ -129,11 +130,26 @@ class TestTelemetry(unittest.TestCase):
             def read(self, n):
                 return self.buffer.read(n)
 
-        for mode in ('tc', 'tc-full'):
+        for mode, phase, query in [('tc', None, b'c'), ('tc-full', None, b'c'),
+                                   ('tc-near', 'near', b'p'), ('tc-far', 'far', b'q')]:
             tc = generate(mode)
             dest = io.BytesIO()
-            download(Blocks(tc), dest, events=True)
+            download(Blocks(tc), dest, events=True, phase=phase)
             self.assertEqual(dest.getvalue(), tc)
+
+    def test_phase(self):
+        for phase in ('near', 'far'):
+            data = generate('tc-'+phase)
+            result = measure(data, phase)
+            self.assertEqual(result['invalid_imu'], 1)
+            for key in ('planned', 'actual', 'planned_id1'):
+                counts = result[key]
+                self.assertEqual(counts['close'], 320 if phase == 'near' else 0)
+                self.assertEqual(counts['other']+counts['close'], 6399)
+                self.assertEqual(counts['failed_close'], int(phase == 'near'))
+                self.assertEqual(counts['failed_other'], int(phase == 'far'))
+            with self.assertRaisesRegex(ValueError, 'фаза'):
+                measure(data, 'far' if phase == 'near' else 'near')
 
     def test_wheels_idle(self):
         for trial, errors, bad, median in [('idle', 0, 3, 495), ('idle-repeat', 80, 44, 245)]:
