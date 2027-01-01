@@ -1,0 +1,54 @@
+{
+  "first_tick": 60,
+  "detection_us": 301587,
+  "margin_us": 3279,
+  "bursts": {
+    "2": 3563,
+    "3": 2837
+  },
+  "pitch_min_deg": -0.07978528697479675,
+  "pitch_max_deg": 0.011627821221710194,
+  "pitch_std_deg": 0.007317756976639804,
+  "pitch_change_deg": 0.0021000505706040323,
+  "working_ticks": 5999,
+  "TB1": {
+    "read_us": {
+      "min": 1116,
+      "median": 1129,
+      "p99": 1576,
+      "max": 1587
+    },
+    "cost_us": {
+      "min": 1215,
+      "median": 1228,
+      "p99": 1675,
+      "max": 1693
+    },
+    "after_read_us": {
+      "min": 90,
+      "median": 91,
+      "p99": 93,
+      "max": 109
+    }
+  },
+  "TL1": {
+    "read_us": {
+      "min": 1116,
+      "median": 1121,
+      "p99": 1570,
+      "max": 1580
+    },
+    "cost_us": {
+      "min": 1244,
+      "median": 1251,
+      "p99": 1700,
+      "max": 1721
+    },
+    "after_read_us": {
+      "min": 118,
+      "median": 122,
+      "p99": 123,
+      "max": 142
+    }
+  }
+}

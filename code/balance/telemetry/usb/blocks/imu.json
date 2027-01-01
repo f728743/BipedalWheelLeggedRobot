@@ -1,0 +1,13 @@
+{
+  "first_tick": 60,
+  "detection_us": 301587,
+  "margin_us": 3279,
+  "bursts": {
+    "2": 3563,
+    "3": 2837
+  },
+  "pitch_min_deg": -0.07978528697479675,
+  "pitch_max_deg": 0.011627821221710194,
+  "pitch_std_deg": 0.007317756976639804,
+  "pitch_change_deg": 0.0021000505706040323
+}

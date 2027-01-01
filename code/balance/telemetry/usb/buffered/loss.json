@@ -1,0 +1,30 @@
+[
+  {
+    "file": "raw0.partial",
+    "bytes": 2968925,
+    "sha256": "0bc0d12f3fc33ce2ac1560025fa5674687506c9265de530c9b741fc5499baa33",
+    "missing_bytes": 723,
+    "valid": 6397,
+    "missing": [
+      35,
+      36,
+      37
+    ],
+    "peak_us": 1742,
+    "faults": 768
+  },
+  {
+    "file": "raw1.partial",
+    "bytes": 2968917,
+    "sha256": "43f60495daa77b0ccb292aeae5ae4c7bab3957c704a85c10fe2f659d6e3564d4",
+    "missing_bytes": 731,
+    "valid": 6397,
+    "missing": [
+      35,
+      36,
+      37
+    ],
+    "peak_us": 1742,
+    "faults": 768
+  }
+]

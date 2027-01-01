@@ -1,0 +1,35 @@
+{
+  "saved": 6400,
+  "skipped": 0,
+  "dropped": 0,
+  "late": 0,
+  "peak_us": 1693,
+  "first": 768,
+  "first_us": 3746590,
+  "faults": 768,
+  "synthetic": false,
+  "timing": {
+    "dt_us": {
+      "min": 4996,
+      "median": 5000,
+      "p99": 5002,
+      "max": 5004
+    },
+    "read_us": {
+      "min": 1093,
+      "median": 1129,
+      "p99": 1576,
+      "max": 1587
+    },
+    "cost_us": {
+      "min": 1122,
+      "median": 1228,
+      "p99": 1675,
+      "max": 1693
+    }
+  },
+  "reasons": [
+    "heartbeat",
+    "encoder"
+  ]
+}
