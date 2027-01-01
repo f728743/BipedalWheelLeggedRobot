@@ -10,6 +10,7 @@ import zlib
 
 from analyze import analyze, FRAME, END, SLOTS, Source
 from capture import capture, download
+from wheels.inspect_log import inspect_log
 from timing import baseline_report, compare, compare_sessions
 
 GEN = Path(__file__).resolve().parents[1]/'cpp/build/synthetic'
@@ -72,6 +73,26 @@ class TestTelemetry(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.clean = generate('normal')
+
+    def test_wheels(self):
+        for trial, errors, bad, counts, coincident in [
+                ('passive', 175, 50, [321, 320], 4), ('repeat', 0, 6, [320, 320], 6)]:
+            data = (Path(__file__).parent/'wheels'/trial/'run.bin').read_bytes()
+            info = inspect_log(data)
+            self.assertFalse(info['synthetic'])
+            self.assertEqual(info['can_counts']['bus_errors'], errors)
+            self.assertEqual(info['invalid_imu'], bad)
+            self.assertEqual(info['invalid_on_wheel_hb'], coincident)
+            for node, count in enumerate(counts, 1):
+                hb = info['nodes'][node]
+                self.assertEqual(hb['states'], {8: count})
+                self.assertEqual(hb['errors'], {'0x0': count})
+                self.assertEqual(hb['received'], count)
+            if errors:
+                self.assertEqual(info['periodic_tail']['period_us'], 400000)
+                self.assertEqual(info['periodic_tail']['updates'], 71)
+            else:
+                self.assertNotIn('periodic_tail', info)
 
     def test_scenarios(self):
         for mode, expected in SCENARIOS.items():
