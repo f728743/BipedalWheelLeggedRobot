@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проводка IMU и CAN · TP1</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5f0;color:#14282b;font:16px/1.45 system-ui,sans-serif}
+main{width:min(1200px,96%);margin:1.6rem auto 3rem}
+header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+header{justify-content:space-between;margin-bottom:1rem}
+h1{font-size:clamp(1.3rem,3vw,2rem);line-height:1.2;letter-spacing:-.03em;margin:0}
+a{color:#176369}
+button{color:inherit;background:transparent;border:1px solid #9aabab;border-radius:20px;padding:.42rem .88rem;font:inherit;font-size:.94rem;cursor:pointer}
+button[aria-pressed=true]{background:#12383d;color:white;border-color:#12383d}
+button:hover{outline:2px solid #36b6b0}
+svg{display:block;width:100%;height:auto;background:#18282a;border-radius:10px}
+svg g{fill:none;stroke-width:4;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 1px 3px #000)}
+svg rect{fill:#101e24;stroke-width:2}
+svg text{font:bold 25px system-ui;stroke:none;fill:white}
+.can{stroke:#ffe452}.imu{stroke:#5fffee}.bus{stroke:#fff}
+#marksOff g{display:none}
+section{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem}
+h2{font-size:1.1rem;margin:1.2rem 0 .4rem}
+p{margin:.35rem 0}
+footer{margin-top:1rem;border-top:1px solid #b0bdbc;padding-top:.7rem;font-size:.93rem}
+@media(max-width:680px){section{display:block}main{margin-top:1rem}button{font-size:.85rem;padding:.38rem .65rem}}
+</style>
+<main>
+<header>
+<h1>Проводка IMU и CAN</h1>
+<nav aria-label="Вид фотографии">
+<button data-view="0 0 1650 930" aria-pressed="true">Общий вид</button>
+<button data-view="112 493 921 495" aria-pressed="false">У ESP32</button>
+<button data-view="888 92 762 710" aria-pressed="false">У модулей</button>
+<button id="labels" aria-pressed="true">Метки</button>
+</nav>
+</header>
+<svg viewBox="0 0 1650 930" role="img" aria-label="Слева ESP32, в центре IMU, справа CAN. Жёлтый RX проходит вдоль нижнего края ESP32 рядом с контактами IMU.">
+<image href="IMG_2584.jpg" width="1650" height="1237.5"/>
+<g class="can">
+<path d="M272 679 L238 551 H177"/>
+<circle cx="273" cy="687" r="13"/>
+<rect x="134" y="506" width="195" height="45" rx="8"/>
+<text x="150" y="537">GPIO4 · RXD</text>
+<path d="M1485 625 L1435 548 H1336"/>
+<circle cx="1485" cy="607" r="17"/>
+<rect x="1212" y="521" width="171" height="45" rx="8"/>
+<text x="1227" y="552">RX модуля</text>
+<path d="M531 797 L476 862 H420"/>
+<circle cx="540" cy="785" r="14"/>
+<rect x="185" y="840" width="284" height="46" rx="8"/>
+<text x="200" y="872">Петля жёлтого RX</text>
+</g>
+<g class="imu">
+<path d="M661 676 V651 H709 V676 M685 651 V555"/>
+<rect x="543" y="509" width="287" height="46" rx="8"/>
+<text x="557" y="541">GPIO11/12 · SDA/SCL</text>
+<path d="M1042 496 L1124 542 H1190"/>
+<circle cx="1030" cy="490" r="17"/>
+<rect x="1054" y="520" width="140" height="46" rx="8"/>
+<text x="1067" y="552">К IMU</text>
+</g>
+<g class="bus">
+<path d="M1434 241 L1370 171 H1298 M1493 241 L1505 171 H1480"/>
+<rect x="1257" y="125" width="297" height="46" rx="8"/>
+<text x="1273" y="157">CANH / CANL · шина</text>
+</g>
+</svg>
+<section>
+<div>
+<h2>Как отличить жёлтые провода</h2>
+<p>Петля под ESP32 идёт к GPIO4. На модуле CAN жёлтый провод припаян к RX, рядом с бирюзовым TX. Отдельная пара на винтовой клемме справа вверху — жёлтый CANH и белый CANL.</p>
+</div>
+<div>
+<h2>Что проверить перед опытом</h2>
+<p>У тонких проводов IMU внизу ESP32 видны белый и оранжевый выводы. Часть трассы под держателем скрыта. При полностью отключённом питании проверь, есть ли у жёлтой петли свободный ход без натяжения пайки.</p>
+</div>
+</section>
+<footer>01.01.2027 · <a href="IMG_2584.jpg">Фото без меток</a> · <a href="../code/balance/telemetry/events/pcnt-20270101-204937/README.md">Измерения TP1</a> · Метки показывают видимые участки. Распиновка по прошивке, соединения под держателем не прозванивали.</footer>
+</main>
+<script>
+const picture=document.querySelector('svg');
+const views=document.querySelectorAll('[data-view]');
+for(const button of views) button.onclick=()=>{
+  picture.setAttribute('viewBox',button.dataset.view);
+  for(const other of views)other.setAttribute('aria-pressed',String(other===button));
+};
+const labels=document.getElementById('labels');
+labels.onclick=()=>{
+  picture.id=picture.id?'':'marksOff';
+  labels.setAttribute('aria-pressed',String(!picture.id));
+};
+</script>
+</html>
