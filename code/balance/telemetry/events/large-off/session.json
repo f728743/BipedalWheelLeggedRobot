@@ -1,0 +1,14 @@
+{
+  "commit": "c7d1bd9",
+  "notes": "Контроль выделения 3 МиБ под журнал событий TC1 в PSRAM. Обе Mini обесточены по подтверждению владельца. Без команд и запросов.",
+  "port": "/dev/cu.usbmodem5C361408301",
+  "serial": "5C36140830",
+  "utc": "2027-01-01T12:10:43.864185+00:00",
+  "profile": "TC1",
+  "synthetic": false,
+  "knee_deg": 75,
+  "motion_enabled": false,
+  "period_us": 5000,
+  "i2c_hz": 400000,
+  "can_bps": 500000
+}

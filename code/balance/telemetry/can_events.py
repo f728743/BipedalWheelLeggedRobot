@@ -1,4 +1,5 @@
 """TC1. Все принятые кадры TWAI до фильтрации, включая виртуальные оси Mini."""
+from bisect import bisect_left
 from collections import Counter
 import json
 from pathlib import Path
@@ -22,6 +23,11 @@ def split(data):
     n = len(data)-FOOTER.size-count*EVENT.size
     require(n >= END.size, 'Длина TC1')
     return data[:n], list(EVENT.iter_unpack(data[n:-FOOTER.size])), lost
+
+
+def nearest_gap(times, start, end):
+    i = bisect_left(times, start)
+    return min(max(start-t, t-end, 0) for t in times[max(0, i-1):i+1])
 
 
 def inspect_events(tl1, events, lost):
@@ -69,7 +75,7 @@ def inspect_events(tl1, events, lost):
     require(cursor == len(events), 'Событие за пределами TL1')
     gaps = [b-a for a, b in zip(virtual, virtual[1:])]
     # Время извлечения из очереди, без привязки к фронтам на физической шине.
-    distances = [min(max(a-t, t-b, 0) for t in virtual) for a, b in bad] if virtual else []
+    distances = [nearest_gap(virtual, a, b) for a, b in bad] if virtual else []
     # Серия повторов с паузами менее 1 мс. Последняя может оборваться
     # на границе буфера, поэтому её длина является нижней оценкой.
     runs = []
