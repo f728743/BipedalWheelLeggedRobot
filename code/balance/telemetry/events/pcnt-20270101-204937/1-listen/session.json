@@ -1,0 +1,19 @@
+{
+  "commit": "98b581f",
+  "serial": "5C36140830",
+  "port": "/dev/cu.usbmodem5C361408301",
+  "mini_power": true,
+  "notes": "Две Mini в IDLE по USB, период heartbeat 100 мс. Корпус закреплён под наклоном, колёса сняты.",
+  "twai": "listen",
+  "pcnt_gpio": 4,
+  "edge": "falling",
+  "filter_ns": 500,
+  "utc": "2027-01-01T17:49:41.055161+00:00",
+  "profile": "TP1",
+  "synthetic": false,
+  "knee_deg": 75,
+  "motion_enabled": false,
+  "period_us": 5000,
+  "i2c_hz": 400000,
+  "can_bps": 500000
+}

@@ -1,0 +1,113 @@
+{
+  "events": 3763,
+  "dropped": 0,
+  "total": 3763,
+  "complete_rows": 6400,
+  "ids": {
+    "0x021/8/0": 320,
+    "0x7e1/8/0": 3123,
+    "0x041/8/0": 320
+  },
+  "hb63": 3123,
+  "runs63": {
+    "2": 307,
+    "343": 1,
+    "361": 6
+  },
+  "long_runs63": [
+    {
+      "start_us": 33064002,
+      "duration_us": 95059,
+      "count": 343
+    },
+    {
+      "start_us": 33160118,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 33560039,
+      "duration_us": 100494,
+      "count": 361
+    },
+    {
+      "start_us": 33960023,
+      "duration_us": 100494,
+      "count": 361
+    },
+    {
+      "start_us": 34360006,
+      "duration_us": 100499,
+      "count": 361
+    },
+    {
+      "start_us": 34759987,
+      "duration_us": 100502,
+      "count": 361
+    },
+    {
+      "start_us": 35159971,
+      "duration_us": 100505,
+      "count": 361
+    }
+  ],
+  "invalid_imu_in_complete_rows": 5,
+  "payloads63": {
+    "0000000001000000": 3123
+  },
+  "per_row63": {
+    "2": 306,
+    "1": 2,
+    "9": 1,
+    "20": 6,
+    "18": 104,
+    "16": 2,
+    "15": 2,
+    "13": 1,
+    "23": 1,
+    "12": 5,
+    "5": 1,
+    "19": 4,
+    "17": 10,
+    "6": 2,
+    "7": 2,
+    "21": 1,
+    "24": 1,
+    "14": 2
+  },
+  "interval63_us": {
+    "min": 241,
+    "median": 278,
+    "p99": 99498,
+    "max": 103966
+  },
+  "short_interval63_us": {
+    "min": 241,
+    "median": 278,
+    "p99": 502,
+    "max": 1057
+  },
+  "bus_errors": 110,
+  "bus_update_rows": 8,
+  "bus_update_rows_by_hb63": {
+    "0": 1,
+    "9": 1,
+    "15": 1,
+    "5": 1,
+    "6": 2,
+    "7": 2
+  },
+  "bus_update_gap_ticks": {
+    "1": 1,
+    "19": 1,
+    "80": 5
+  },
+  "invalid_imu": 5,
+  "invalid_to_hb63_us": {
+    "min": 0,
+    "median": 0,
+    "p99": 175,
+    "max": 175
+  },
+  "invalid_with_hb63_during_read": 4
+}

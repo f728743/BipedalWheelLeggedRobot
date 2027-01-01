@@ -1,0 +1,122 @@
+{
+  "twai": "listen",
+  "fixed": {
+    "active": 390,
+    "failed_active": 5,
+    "quiet": 6008,
+    "failed_quiet": 0,
+    "excluded": 2,
+    "failed_excluded": 0
+  },
+  "actual": {
+    "active": 391,
+    "failed_active": 5,
+    "quiet": 6009,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "period": {
+    "active": 690,
+    "failed_active": 5,
+    "quiet": 5709,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "missing_samples": 0,
+  "wraps": 2,
+  "periods": 6399,
+  "excluded_periods": 0,
+  "edges": 81105,
+  "active_periods": 690,
+  "longest_active_run": 42,
+  "edges_per_period": {
+    "min": 0,
+    "median": 0,
+    "p99": 378,
+    "max": 406
+  },
+  "window_end_us": {
+    "min": 2002,
+    "median": 2003,
+    "p99": 2005,
+    "max": 3130
+  },
+  "wire_stages": {
+    "requestFrom": 5
+  },
+  "invalid_imu": 5,
+  "failures": [
+    {
+      "tick": 404,
+      "flags": 64,
+      "read_us": 317,
+      "fixed_edges": 86,
+      "actual_edges": 29,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      }
+    },
+    {
+      "tick": 1524,
+      "flags": 128,
+      "read_us": 696,
+      "fixed_edges": 63,
+      "actual_edges": 63,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 5962,
+      "flags": 128,
+      "read_us": 421,
+      "fixed_edges": 152,
+      "actual_edges": 34,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 6199,
+      "flags": 64,
+      "read_us": 287,
+      "fixed_edges": 150,
+      "actual_edges": 22,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      }
+    },
+    {
+      "tick": 6264,
+      "flags": 128,
+      "read_us": 1190,
+      "fixed_edges": 148,
+      "actual_edges": 86,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    }
+  ]
+}

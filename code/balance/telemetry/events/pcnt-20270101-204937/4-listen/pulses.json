@@ -1,0 +1,66 @@
+{
+  "twai": "listen",
+  "fixed": {
+    "active": 316,
+    "failed_active": 1,
+    "quiet": 6079,
+    "failed_quiet": 0,
+    "excluded": 5,
+    "failed_excluded": 0
+  },
+  "actual": {
+    "active": 320,
+    "failed_active": 1,
+    "quiet": 6080,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "period": {
+    "active": 447,
+    "failed_active": 1,
+    "quiet": 5952,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "missing_samples": 0,
+  "wraps": 0,
+  "periods": 6399,
+  "excluded_periods": 0,
+  "edges": 28480,
+  "active_periods": 447,
+  "longest_active_run": 2,
+  "edges_per_period": {
+    "min": 0,
+    "median": 0,
+    "p99": 89,
+    "max": 89
+  },
+  "window_end_us": {
+    "min": 2002,
+    "median": 2003,
+    "p99": 2005,
+    "max": 3008
+  },
+  "wire_stages": {
+    "requestFrom": 1
+  },
+  "invalid_imu": 1,
+  "failures": [
+    {
+      "tick": 2973,
+      "flags": 128,
+      "read_us": 370,
+      "fixed_edges": 89,
+      "actual_edges": 14,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    }
+  ]
+}

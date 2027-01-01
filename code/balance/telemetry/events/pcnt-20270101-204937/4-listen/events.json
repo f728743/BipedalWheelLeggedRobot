@@ -1,0 +1,48 @@
+{
+  "events": 1280,
+  "dropped": 0,
+  "total": 1280,
+  "complete_rows": 6400,
+  "ids": {
+    "0x041/8/0": 320,
+    "0x7e1/8/0": 640,
+    "0x021/8/0": 320
+  },
+  "hb63": 640,
+  "runs63": {
+    "1": 640
+  },
+  "long_runs63": [],
+  "invalid_imu_in_complete_rows": 1,
+  "payloads63": {
+    "0000000001000000": 640
+  },
+  "per_row63": {
+    "1": 486,
+    "2": 77
+  },
+  "interval63_us": {
+    "min": 1144,
+    "median": 1396,
+    "p99": 98845,
+    "max": 98851
+  },
+  "short_interval63_us": {
+    "min": 1144,
+    "median": 1258,
+    "p99": 1390,
+    "max": 1396
+  },
+  "bus_errors": 0,
+  "bus_update_rows": 0,
+  "bus_update_rows_by_hb63": {},
+  "bus_update_gap_ticks": {},
+  "invalid_imu": 1,
+  "invalid_to_hb63_us": {
+    "min": 361,
+    "median": 361,
+    "p99": 361,
+    "max": 361
+  },
+  "invalid_with_hb63_during_read": 0
+}

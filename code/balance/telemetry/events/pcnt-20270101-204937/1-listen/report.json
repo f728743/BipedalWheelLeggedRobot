@@ -1,0 +1,236 @@
+{
+  "saved": 6400,
+  "skipped": 0,
+  "dropped": 0,
+  "late": 0,
+  "peak_us": 3115,
+  "first": 768,
+  "first_us": 3741373,
+  "faults": 803,
+  "synthetic": false,
+  "gaps_in_rows": 0,
+  "pitch_checked": 0,
+  "pitch_max_error_rad": 0.0,
+  "inputs_ok": 0,
+  "invalid_imu": 5,
+  "repeated_raw_imu": 0,
+  "first_axis_errors": {},
+  "can_counts": {
+    "malformed": 0,
+    "missed": 0,
+    "overrun": 0,
+    "bus_errors": 110
+  },
+  "reasons": [
+    "imu",
+    "zero",
+    "can_loss",
+    "heartbeat",
+    "encoder"
+  ],
+  "timing": {
+    "late_us": {
+      "min": 3,
+      "median": 3,
+      "p99": 12,
+      "max": 35
+    },
+    "read_us": {
+      "min": 287,
+      "median": 1157,
+      "p99": 1649,
+      "max": 3021
+    },
+    "read_age_us": {
+      "min": 11,
+      "median": 15,
+      "p99": 23,
+      "max": 44
+    },
+    "compute_us": {
+      "min": 11,
+      "median": 15,
+      "p99": 41,
+      "max": 62
+    },
+    "total_us": {
+      "min": 334,
+      "median": 1207,
+      "p99": 1705,
+      "max": 3080
+    },
+    "queued": {
+      "min": 0,
+      "median": 0,
+      "p99": 0,
+      "max": 1
+    },
+    "dt_us": {
+      "min": 4977,
+      "median": 5000,
+      "p99": 5009,
+      "max": 5032
+    },
+    "previous_write_us": {
+      "min": 30,
+      "median": 34,
+      "p99": 38,
+      "max": 81
+    },
+    "previous_cost_us": {
+      "min": 368,
+      "median": 1242,
+      "p99": 1740,
+      "max": 3115
+    }
+  },
+  "sources": {
+    "hb1": {
+      "received": 320,
+      "absent": 4,
+      "repeated": 6076,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": {
+        "min": 59,
+        "median": 47553,
+        "p99": 97056,
+        "max": 97610
+      },
+      "interval_us": {
+        "min": 99937,
+        "median": 99996,
+        "p99": 100005,
+        "max": 100030
+      }
+    },
+    "hb2": {
+      "received": 320,
+      "absent": 4,
+      "repeated": 6076,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": {
+        "min": 233,
+        "median": 47329,
+        "p99": 96627,
+        "max": 99595
+      },
+      "interval_us": {
+        "min": 99745,
+        "median": 99996,
+        "p99": 100020,
+        "max": 100058
+      }
+    },
+    "hb3": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "hb4": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "enc1": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "enc2": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "iq1": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "iq2": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "iq3": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "iq4": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "bus1": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "bus2": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "bus3": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    },
+    "bus4": {
+      "received": 0,
+      "absent": 6400,
+      "repeated": 0,
+      "stale": 0,
+      "between_snapshots": 0,
+      "age_us": null,
+      "interval_us": null
+    }
+  },
+  "events_dropped": 0
+}

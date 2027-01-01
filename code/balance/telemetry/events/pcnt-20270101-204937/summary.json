@@ -1,0 +1,188 @@
+[
+  {
+    "mode": "listen",
+    "saved": 6400,
+    "late": 0,
+    "peak_us": 3115,
+    "heartbeat": {
+      "1": 320,
+      "2": 320,
+      "63": 3123
+    },
+    "bus_errors": 110,
+    "edges": 81105,
+    "active_periods": 690,
+    "longest_active_run": 42,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 378,
+      "max": 406
+    },
+    "invalid_imu": 5,
+    "wire_stages": {
+      "requestFrom": 5
+    },
+    "fixed": {
+      "active": 390,
+      "failed_active": 5,
+      "quiet": 6008,
+      "failed_quiet": 0,
+      "excluded": 2,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 391,
+      "failed_active": 5,
+      "quiet": 6009,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 690,
+      "failed_active": 5,
+      "quiet": 5709,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    }
+  },
+  {
+    "mode": "off",
+    "saved": 6400,
+    "late": 0,
+    "peak_us": 3383,
+    "heartbeat": null,
+    "bus_errors": null,
+    "edges": 442025,
+    "active_periods": 1365,
+    "longest_active_run": 21,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 378,
+      "max": 379
+    },
+    "invalid_imu": 20,
+    "wire_stages": {
+      "requestFrom": 20
+    },
+    "fixed": {
+      "active": 1149,
+      "failed_active": 20,
+      "quiet": 5237,
+      "failed_quiet": 0,
+      "excluded": 14,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 1100,
+      "failed_active": 20,
+      "quiet": 5300,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 1365,
+      "failed_active": 20,
+      "quiet": 5034,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    }
+  },
+  {
+    "mode": "off",
+    "saved": 6400,
+    "late": 0,
+    "peak_us": 1641,
+    "heartbeat": null,
+    "bus_errors": null,
+    "edges": 28480,
+    "active_periods": 320,
+    "longest_active_run": 1,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 89,
+      "max": 89
+    },
+    "invalid_imu": 0,
+    "wire_stages": {},
+    "fixed": {
+      "active": 0,
+      "failed_active": 0,
+      "quiet": 6399,
+      "failed_quiet": 0,
+      "excluded": 1,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 0,
+      "failed_active": 0,
+      "quiet": 6400,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 320,
+      "failed_active": 0,
+      "quiet": 6079,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    }
+  },
+  {
+    "mode": "listen",
+    "saved": 6400,
+    "late": 0,
+    "peak_us": 2995,
+    "heartbeat": {
+      "1": 320,
+      "2": 320,
+      "63": 640
+    },
+    "bus_errors": 0,
+    "edges": 28480,
+    "active_periods": 447,
+    "longest_active_run": 2,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 89,
+      "max": 89
+    },
+    "invalid_imu": 1,
+    "wire_stages": {
+      "requestFrom": 1
+    },
+    "fixed": {
+      "active": 316,
+      "failed_active": 1,
+      "quiet": 6079,
+      "failed_quiet": 0,
+      "excluded": 5,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 320,
+      "failed_active": 1,
+      "quiet": 6080,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 447,
+      "failed_active": 1,
+      "quiet": 5952,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    }
+  }
+]
