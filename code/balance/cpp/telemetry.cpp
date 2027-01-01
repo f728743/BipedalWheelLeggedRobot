@@ -12,7 +12,8 @@ portMUX_TYPE mux=portMUX_INITIALIZER_UNLOCKED;
 Can received{};
 Row* rows;
 Timing* trace;
-uint32_t traceCrc;
+const uint8_t* payload;
+size_t payloadSize;
 End result{};
 bool attempted=false;
 
@@ -65,24 +66,32 @@ uint64_t snapshot(Can& can) {
     return time;
 }
 
-void dump() {
-    if (trace) {
-        Serial.println("TB1");
-        Serial.write(reinterpret_cast<const uint8_t*>(trace),sizeof(Timing)*slots);
-        Serial.write(reinterpret_cast<const uint8_t*>(&traceCrc),sizeof(traceCrc));
-    } else {
-        Serial.printf("TL1 %u\n",unsigned(result.saved));
-        Serial.write(reinterpret_cast<const uint8_t*>(rows),sizeof(Row)*result.saved);
-    }
-    Serial.write(reinterpret_cast<const uint8_t*>(&result),sizeof(result));
+// Передача начинается только по запросу Mac после завершения измерений.
+// Повтор G с тем же номером возвращает тот же участок неизменяемой серии.
+void announce() {
+    if (trace) Serial.println("TB1 BLOCK");
+    else Serial.printf("TL1 %u BLOCK\n",unsigned(result.saved));
+}
+
+void sendBlock() {
+    constexpr size_t block=4096;
+    uint16_t index;
+    if (Serial.readBytes(reinterpret_cast<char*>(&index),sizeof(index))!=sizeof(index)) return;
+    const size_t offset=size_t(index)*block;
+    if (offset>=payloadSize) return;
+    const auto count=std::min(block,payloadSize-offset);
+    const uint32_t crc=checksum(payload+offset,count);
+    Serial.write(reinterpret_cast<const uint8_t*>(&index),sizeof(index));
+    Serial.write(payload+offset,count);
+    Serial.write(reinterpret_cast<const uint8_t*>(&crc),sizeof(crc));
 }
 
 void record(bool baseline) {
     attempted=true;
     // Одинаковое резервирование в обеих сериях. Короткая трасса во внутренней RAM.
-    rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)));
+    rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)+sizeof(End)));
     if (baseline) {
-        trace=static_cast<Timing*>(heap_caps_calloc(slots,sizeof(Timing),MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT));
+        trace=static_cast<Timing*>(heap_caps_calloc(1,slots*sizeof(Timing)+sizeof(uint32_t)+sizeof(End),MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT));
         if (!trace) {
             Serial.println("ERROR timing memory");
             return;
@@ -114,9 +123,18 @@ void record(bool baseline) {
         recorder.step(origin,sensor,now,snapshot,checksum);
     }
     result=recorder.finish(checksum);
-    if (trace) traceCrc=checksum(trace,sizeof(Timing)*slots);
     Wire.end();
-    dump();
+    auto* data=trace?reinterpret_cast<uint8_t*>(trace):reinterpret_cast<uint8_t*>(rows);
+    size_t bytes=trace?sizeof(Timing)*slots:sizeof(Row)*result.saved;
+    if (trace) {
+        const auto crc=checksum(data,bytes);
+        std::memcpy(data+bytes,&crc,sizeof(crc));
+        bytes+=sizeof(crc);
+    }
+    std::memcpy(data+bytes,&result,sizeof(result));
+    payload=data;
+    payloadSize=bytes+sizeof(result);
+    announce();
 }
 }
 
@@ -133,5 +151,6 @@ void loop() {
         if (!attempted) record(op=='B');
         else Serial.println("ERROR already started");
     }
-    if (op=='D' && (result.tag==endTag || result.tag==timingTag)) dump();
+    if (op=='D' && payload) announce();
+    if (op=='G' && payload) sendBlock();
 }

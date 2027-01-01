@@ -4,11 +4,27 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import re
+import struct
 import sys
+import zlib
 import time
 
 from analyze import analyze, require, FRAME, END, SLOTS
 from timing import baseline_report, TRACE_SIZE
+
+
+def read_block(uart, index, size, retries):
+    number = struct.pack('<H', index)
+    for attempt in range(4):
+        if attempt:
+            retries.append(index)
+            uart.reset_input_buffer()
+        uart.write(b'G'+number)
+        reply = uart.read(size+6)
+        if (len(reply) == size+6 and reply[:2] == number and
+                zlib.crc32(reply[2:-4]) == struct.unpack_from('<I', reply, size+2)[0]):
+            return reply[2:-4]
+    raise ValueError(f'Не удалось получить блок {index}')
 
 
 def download(uart, raw, repeat=False, baseline=False):
@@ -27,6 +43,9 @@ def download(uart, raw, repeat=False, baseline=False):
         uart.reset_input_buffer()
         uart.write(b'D')
     header = uart.readline().strip()
+    blocked = header.endswith(b' BLOCK')
+    if blocked:
+        header = header[:-6]
     if baseline:
         require(header == profile, f'Не получена трасса TB1 {header!r}')
         remaining = TRACE_SIZE
@@ -34,14 +53,25 @@ def download(uart, raw, repeat=False, baseline=False):
         match = re.fullmatch(rb'TL1 (\d{1,4})', header)
         require(match and int(match[1]) <= SLOTS, f'Не получен размер серии {header!r}')
         remaining = int(match[1])*FRAME.size+END.size
+    if blocked:
+        uart.timeout = .5
+        retries = []
+        for index, offset in enumerate(range(0, remaining, 4096)):
+            raw.write(read_block(uart, index, min(4096, remaining-offset), retries))
+        return dict(blocks=index+1, retries=retries)
     uart.timeout = 2
     deadline = time.monotonic()+70
-    while remaining and time.monotonic() < deadline:
-        chunk = uart.read(min(remaining, 16384))
-        if not chunk:
-            break
-        raw.write(chunk)
-        remaining -= len(chunk)
+    # Совместимость с непрерывной выгрузкой в первой версии прошивки.
+    payload = bytearray()
+    try:
+        while remaining and time.monotonic() < deadline:
+            chunk = uart.read(min(remaining, 16384))
+            if not chunk:
+                break
+            payload.extend(chunk)
+            remaining -= len(chunk)
+    finally:
+        raw.write(payload)
     require(not remaining, f'Не получено байт {remaining}')
 
 
@@ -58,7 +88,9 @@ def capture(directory, source, metadata, synthetic=False, baseline=False):
                 if synthetic:
                     raw.write(source.read(SLOTS*FRAME.size+END.size+1))
                 else:
-                    download(source, raw, repeat=bool(attempt), baseline=baseline)
+                    transfer = download(source, raw, repeat=bool(attempt), baseline=baseline)
+                    if transfer:
+                        (directory/f'transfer{attempt}.json').write_text(json.dumps(transfer)+'\n')
             result = (baseline_report if baseline else analyze)(path.read_bytes())
             require(result['synthetic'] == synthetic, 'Не совпадает источник записи')
         except ValueError as exc:

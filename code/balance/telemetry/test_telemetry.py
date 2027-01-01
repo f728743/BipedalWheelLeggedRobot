@@ -9,7 +9,7 @@ import unittest
 import zlib
 
 from analyze import analyze, FRAME, END, SLOTS, Source
-from capture import capture
+from capture import capture, download
 from timing import baseline_report, compare, compare_sessions
 
 GEN = Path(__file__).resolve().parents[1]/'cpp/build/synthetic'
@@ -171,6 +171,53 @@ class TestTelemetry(unittest.TestCase):
                 self.assertEqual(info['late'], int(mode in ('deadline', 'write')))
         with self.assertRaisesRegex(ValueError, 'отказов'):
             compare(generate('tb:skip'), self.clean)
+
+    def test_blocks(self):
+        class Blocks(Uart):
+            def write(self, op):
+                if op == b'D':
+                    self.buffer = io.BytesIO(b'TL1 6400 BLOCK\n')
+                    return
+                assert op[:1] == b'G'
+                i, = struct.unpack('<H', op[1:])
+                chunk = self.data[i*4096:(i+1)*4096]
+                reply = op[1:]+chunk+struct.pack('<I', zlib.crc32(chunk))
+                if i == 4:
+                    self.commands.append(i)
+                    if len(self.commands) == 1:
+                        reply = reply[:-718]
+                    elif len(self.commands) == 2:
+                        reply = b'!!'+reply[2:]
+                    elif len(self.commands) == 3:
+                        reply = reply[:2]+b'!'+reply[3:]
+                self.buffer = io.BytesIO(reply)
+
+            def read(self, n):
+                return self.buffer.read(n)
+
+        dest = io.BytesIO()
+        stats = download(Blocks(self.clean), dest, repeat=True)
+        self.assertEqual(stats, dict(blocks=726, retries=[4, 4, 4]))
+        self.assertEqual(dest.getvalue(), self.clean)
+        with self.assertRaisesRegex(ValueError, 'блок 0'):
+            download(Blocks(b''), io.BytesIO(), repeat=True)
+
+    def test_buffered_download(self):
+        class Sink(io.BytesIO):
+            def write(self, data):
+                # За всю передачу одна запись после исчерпания потока.
+                if uart.buffer.read(1) or self.tell():
+                    raise AssertionError('Запись до конца приёма UART')
+                return super().write(data)
+
+        uart = Uart(self.clean)
+        dest = Sink()
+        with self.assertRaisesRegex(ValueError, 'Не получено байт 7'):
+            download(uart, dest)
+        self.assertEqual(dest.getvalue(), self.clean[:-7])
+        dest = Sink()
+        download(uart, dest, repeat=True)
+        self.assertEqual(dest.getvalue(), self.clean)
 
     def test_timing_download(self):
         data = bytearray(generate('tb:normal'))
