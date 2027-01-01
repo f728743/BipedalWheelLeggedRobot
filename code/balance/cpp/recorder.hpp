@@ -70,8 +70,18 @@ struct End {
 static_assert(sizeof(Can)==352 && sizeof(Row)==464 && offsetof(Row,crc)==460,"TLR1");
 static_assert(sizeof(End)==48 && offsetof(End,crc)==44,"TLE1");
 
+// Контрольная серия TB1. Массив обнуляется до старта. Нулевой cost
+// означает пропуск. Сохраняем измерение после последней отметки часов.
+struct Timing {
+    uint16_t late,read;
+    uint32_t cost;
+};
+static_assert(sizeof(Timing)==8,"TB1");
+constexpr uint32_t timingTag=0x31454254; // TBE1
+
 class Recorder {
     Row* log;
+    Timing* timing;
     unsigned capacity,next=0;
     imu::Reference reference;
     imu::Tilt tilt;
@@ -108,8 +118,9 @@ class Recorder {
     }
 
 public:
-    Recorder(Row* rows,unsigned count,bool synthetic):log(rows),capacity(count) {
-        summary.tag=endTag;
+    Recorder(Row* rows,unsigned count,bool synthetic,Timing* trace=nullptr):
+        log(rows),timing(trace),capacity(count) {
+        summary.tag=timing?timingTag:endTag;
         summary.status=synthetic?uint32_t(Synthetic):0u;
     }
     unsigned index() const { return next; }
@@ -185,6 +196,12 @@ public:
         const auto end=clock();
         previousEnd=end;
         const auto cost=end-r.due;
+        if (timing) {
+            const auto read=r.readEnd-r.start;
+            timing[r.tick]={uint16_t(r.start-r.due),uint16_t(read>65535?65535:read),
+                            uint32_t(cost>UINT32_MAX?UINT32_MAX:cost)};
+            ++summary.saved;
+        }
         if (cost>summary.peak) summary.peak=cost>UINT32_MAX?UINT32_MAX:cost;
         if (cost>=period) {
             ++summary.late;

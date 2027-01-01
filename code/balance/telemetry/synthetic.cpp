@@ -74,8 +74,8 @@ struct Sim {
     }
 };
 
-End run(const std::string& mode,Row* rows) {
-    Recorder recorder(rows,mode=="overflow"?injection:slots,true);
+End run(const std::string& mode,Row* rows,Timing* trace=nullptr) {
+    Recorder recorder(rows,mode=="overflow"?injection:slots,true,trace);
     Sim sim{};
     sim.mode=mode;
     uint64_t available=0;
@@ -85,7 +85,7 @@ End run(const std::string& mode,Row* rows) {
         sim.start=origin+uint64_t(sim.tick)*period+sim.tick%4;
         if (sim.start<available) sim.start=available;
         const unsigned times[]={0,1500,sim.fault("deadline")?5000u:1540u,
-                                sim.fault("write")?5100u:sim.fault("deadline")?5010u:1550u};
+                                sim.fault("write")?5100u:sim.fault("deadline")?5010u:trace?1541u:1550u};
         unsigned n=0;
         recorder.step(origin,sim,[&]{return sim.start+times[n++];},
                       [&](Can& can){return sim.snapshot(can);},checksum);
@@ -98,7 +98,10 @@ End run(const std::string& mode,Row* rows) {
 int main(int argc,char** argv) {
     if (argc!=2) return 2;
     std::vector<Row> rows(slots);
-    const std::string mode=argv[1];
+    const std::string option=argv[1];
+    const bool baseline=option.compare(0,3,"tb:")==0;
+    const std::string mode=baseline?option.substr(3):option;
+    if (baseline && (mode=="overflow" || mode=="bench")) return 2;
     if (mode=="bench") {
         using Clock=std::chrono::steady_clock;
         std::puts("pair,logging,ns_per_slot");
@@ -114,6 +117,14 @@ int main(int argc,char** argv) {
     }
     const std::string modes=" normal imu ready jump zero deadline write skip loss down dlc nan axis heartbeat encoder missing optional overflow ";
     if (modes.find(" "+mode+" ")==std::string::npos) return 2;
+    if (baseline) {
+        std::vector<Timing> trace(slots);
+        End result=run(mode,nullptr,trace.data());
+        uint32_t crc=checksum(trace.data(),slots*sizeof(Timing));
+        return std::fwrite(trace.data(),sizeof(Timing),slots,stdout)==slots &&
+               std::fwrite(&crc,sizeof(crc),1,stdout)==1 &&
+               std::fwrite(&result,sizeof(result),1,stdout)==1 ? 0:1;
+    }
     End result=run(mode,rows.data());
     return std::fwrite(rows.data(),sizeof(Row),result.saved,stdout)==result.saved &&
            std::fwrite(&result,sizeof(result),1,stdout)==1 ? 0:1;

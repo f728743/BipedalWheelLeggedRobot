@@ -10,6 +10,7 @@ import zlib
 
 from analyze import analyze, FRAME, END, SLOTS
 from capture import capture
+from timing import baseline_report, compare, compare_sessions
 
 GEN = Path(__file__).resolve().parents[1]/'cpp/build/synthetic'
 SCENARIOS = {
@@ -46,12 +47,17 @@ class Uart:
 
     def write(self, op):
         self.commands.append(op)
-        if op == b'?':
+        if op == b'b':
+            self.buffer = io.BytesIO(b'PASSIVE TB1\n')
+        elif op == b'B':
+            self.buffer = io.BytesIO(b'READY TB1\r\nTB1\r\n'+self.data[:-7])
+        elif op == b'?':
             self.buffer = io.BytesIO(b'PASSIVE TL1\n')
         elif op == b'T':
             self.buffer = io.BytesIO(b'READY TL1\r\nTL1 6400\n'+self.data[:-7])
         elif op == b'D':
-            self.buffer = io.BytesIO(b'TL1 6400\n'+self.data)
+            header = b'TB1\n' if self.commands[0] == b'b' else b'TL1 6400\n'
+            self.buffer = io.BytesIO(header+self.data)
         else:
             raise AssertionError(op)
 
@@ -128,6 +134,50 @@ class TestTelemetry(unittest.TestCase):
             with self.assertRaises(ValueError):
                 capture(Path(tmp)/'short', io.BytesIO(self.clean[:-10]), {}, True)
             self.assertTrue((Path(tmp)/'short/raw0.partial').exists())
+
+    def test_timing(self):
+        off = generate('tb:normal')
+        with tempfile.TemporaryDirectory() as tmp:
+            a, b = Path(tmp)/'off', Path(tmp)/'on'
+            meta = dict(commit='test', serial=None)
+            capture(a, io.BytesIO(off), meta, synthetic=True, baseline=True)
+            capture(b, io.BytesIO(self.clean), meta, synthetic=True)
+            delta = compare_sessions(a, b)
+            self.assertEqual(delta['count'], 5999)
+            for key, value in [('late_us', 0), ('read_us', 0), ('cost_us', 9)]:
+                self.assertEqual(set(delta[key]['delta'].values()), {value})
+            path = a/'session.json'
+            path.write_text(path.read_text().replace('"test"', '"other"'))
+            with self.assertRaisesRegex(ValueError, 'commit'):
+                compare_sessions(a, b)
+        for data in (off[:-1], off+b'!', off[:10]+b'!'+off[11:], self.clean):
+            with self.assertRaises(ValueError):
+                baseline_report(data)
+
+    def test_timing_faults(self):
+        for mode, (first, _) in SCENARIOS.items():
+            if mode == 'overflow':
+                continue
+            with self.subTest(mode=mode):
+                info = baseline_report(generate('tb:'+mode))
+                self.assertEqual(info['first'], first)
+                self.assertEqual(info['skipped'], 2 if mode == 'skip' else 0)
+                self.assertEqual(info['late'], int(mode in ('deadline', 'write')))
+        with self.assertRaisesRegex(ValueError, 'отказов'):
+            compare(generate('tb:skip'), self.clean)
+
+    def test_timing_download(self):
+        data = bytearray(generate('tb:normal'))
+        data[-END.size+28] = 0
+        struct.pack_into('<I', data, len(data)-4, zlib.crc32(data[-END.size:-4]))
+        uart = Uart(data)
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)/'retry'
+            capture(directory, uart, {}, baseline=True)
+            self.assertEqual(uart.commands, [b'b', b'B', b'D'])
+            self.assertEqual((directory/'run.bin').read_bytes(), data)
+        with self.assertRaisesRegex(ValueError, 'источники'):
+            compare(data, self.clean)
 
     def test_serial_retry_without_hardware(self):
         # Эмулятор второго источника меняет метку синтетики только в памяти.

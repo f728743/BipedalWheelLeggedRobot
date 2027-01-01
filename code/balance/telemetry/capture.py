@@ -1,4 +1,4 @@
-"""Приём TL1 из stdin (синтетика) или с указанной ESP32-S3 (отдельный стенд)."""
+"""Приём TL1 или TB1 из stdin (синтетика) или с указанной ESP32-S3 (отдельный стенд)."""
 import argparse
 from datetime import datetime, timezone
 import json
@@ -8,26 +8,32 @@ import sys
 import time
 
 from analyze import analyze, require, FRAME, END, SLOTS
+from timing import baseline_report, TRACE_SIZE
 
 
-def download(uart, raw, repeat=False):
+def download(uart, raw, repeat=False, baseline=False):
+    profile = b'TB1' if baseline else b'TL1'
     if not repeat:
         uart.timeout = 3
         uart.reset_input_buffer()
-        uart.write(b'?')
-        require(uart.readline().strip() == b'PASSIVE TL1', 'Профиль TL1 не подтверждён')
-        uart.write(b'T')
+        uart.write(b'b' if baseline else b'?')
+        require(uart.readline().strip() == b'PASSIVE '+profile, 'Профиль не подтверждён')
+        uart.write(b'B' if baseline else b'T')
         reply = uart.readline().strip()
-        require(reply == b'READY TL1', f'Ошибка запуска {reply!r}')
+        require(reply == b'READY '+profile, f'Ошибка запуска {reply!r}')
         uart.timeout = 45
     else:
         uart.timeout = 3
         uart.reset_input_buffer()
         uart.write(b'D')
     header = uart.readline().strip()
-    match = re.fullmatch(rb'TL1 (\d{1,4})', header)
-    require(match and int(match[1]) <= SLOTS, f'Не получен размер серии {header!r}')
-    remaining = int(match[1])*FRAME.size+END.size
+    if baseline:
+        require(header == profile, f'Не получена трасса TB1 {header!r}')
+        remaining = TRACE_SIZE
+    else:
+        match = re.fullmatch(rb'TL1 (\d{1,4})', header)
+        require(match and int(match[1]) <= SLOTS, f'Не получен размер серии {header!r}')
+        remaining = int(match[1])*FRAME.size+END.size
     uart.timeout = 2
     deadline = time.monotonic()+70
     while remaining and time.monotonic() < deadline:
@@ -39,10 +45,10 @@ def download(uart, raw, repeat=False):
     require(not remaining, f'Не получено байт {remaining}')
 
 
-def capture(directory, source, metadata, synthetic=False):
+def capture(directory, source, metadata, synthetic=False, baseline=False):
     directory.mkdir()
     metadata = dict(metadata, utc=datetime.now(timezone.utc).isoformat(),
-                    profile='TL1', synthetic=synthetic, knee_deg=75, motion_enabled=False,
+                    profile='TB1' if baseline else 'TL1', synthetic=synthetic, knee_deg=75, motion_enabled=False,
                     period_us=5000, i2c_hz=400000, can_bps=500000)
     (directory/'session.json').write_text(json.dumps(metadata, ensure_ascii=False, indent=2)+'\n')
     for attempt in range(1 if synthetic else 2):
@@ -52,8 +58,8 @@ def capture(directory, source, metadata, synthetic=False):
                 if synthetic:
                     raw.write(source.read(SLOTS*FRAME.size+END.size+1))
                 else:
-                    download(source, raw, repeat=bool(attempt))
-            result = analyze(path.read_bytes())
+                    download(source, raw, repeat=bool(attempt), baseline=baseline)
+            result = (baseline_report if baseline else analyze)(path.read_bytes())
             require(result['synthetic'] == synthetic, 'Не совпадает источник записи')
         except ValueError as exc:
             (directory/f'error{attempt}.txt').write_text(str(exc)+'\n')
@@ -72,6 +78,7 @@ if __name__ == '__main__':
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--synthetic', action='store_true', help='Читать stdin без USB')
     mode.add_argument('--port', help='Только для будущего стенда')
+    parser.add_argument('--baseline', action='store_true', help='TB1, только измерение времени без кадров TL1')
     parser.add_argument('--serial', help='Ожидаемый серийный номер USB–UART')
     parser.add_argument('--commit', required=True, help='Версия генератора или прошивки')
     parser.add_argument('--notes', required=True, help='Условия, конфигурация и ссылки на снимки')
@@ -80,7 +87,7 @@ if __name__ == '__main__':
     if args.directory.exists():
         parser.error('Каталог уже существует')
     if args.synthetic:
-        info = capture(args.directory, sys.stdin.buffer, meta, synthetic=True)
+        info = capture(args.directory, sys.stdin.buffer, meta, synthetic=True, baseline=args.baseline)
     else:
         if not args.serial:
             parser.error('Укажите --serial')
@@ -93,6 +100,6 @@ if __name__ == '__main__':
         uart.port = args.port
         with uart:
             time.sleep(3)
-            info = capture(args.directory, uart, meta)
+            info = capture(args.directory, uart, meta, baseline=args.baseline)
     print(args.directory, info['saved'], info['reasons'])
     raise SystemExit(1 if info['faults'] else 0)

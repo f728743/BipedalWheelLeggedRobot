@@ -29,10 +29,10 @@ def verify(chunk, layout, tag):
     return fields[1:-1]
 
 
-def validate(data):
+def validate(data, baseline=False):
     saved, skipped, dropped, late, peak, first, source, when, faults = verify(
-        data[-END.size:], END, b'TLE1')
-    require(saved+skipped+dropped == SLOTS and len(data) == saved*FRAME.size+END.size,
+        data[-END.size:], END, b'TBE1' if baseline else b'TLE1')
+    require(saved+skipped+dropped == SLOTS and (baseline or len(data) == saved*FRAME.size+END.size),
             'Неполная серия или неверные счётчики')
     require(source in (0, 8) and first & ~faults == 0 and bool(first) == bool(when)
             and bool(first) == bool(faults) and bool(skipped) == bool(faults & 8)

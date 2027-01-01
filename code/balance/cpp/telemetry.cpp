@@ -11,6 +11,8 @@ using namespace telemetry;
 portMUX_TYPE mux=portMUX_INITIALIZER_UNLOCKED;
 Can received{};
 Row* rows;
+Timing* trace;
+uint32_t traceCrc;
 End result{};
 bool attempted=false;
 
@@ -64,14 +66,28 @@ uint64_t snapshot(Can& can) {
 }
 
 void dump() {
-    Serial.printf("TL1 %u\n",unsigned(result.saved));
-    Serial.write(reinterpret_cast<const uint8_t*>(rows),sizeof(Row)*result.saved);
+    if (trace) {
+        Serial.println("TB1");
+        Serial.write(reinterpret_cast<const uint8_t*>(trace),sizeof(Timing)*slots);
+        Serial.write(reinterpret_cast<const uint8_t*>(&traceCrc),sizeof(traceCrc));
+    } else {
+        Serial.printf("TL1 %u\n",unsigned(result.saved));
+        Serial.write(reinterpret_cast<const uint8_t*>(rows),sizeof(Row)*result.saved);
+    }
     Serial.write(reinterpret_cast<const uint8_t*>(&result),sizeof(result));
 }
 
-void record() {
+void record(bool baseline) {
     attempted=true;
+    // Одинаковое резервирование в обеих сериях. Короткая трасса во внутренней RAM.
     rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)));
+    if (baseline) {
+        trace=static_cast<Timing*>(heap_caps_calloc(slots,sizeof(Timing),MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT));
+        if (!trace) {
+            Serial.println("ERROR timing memory");
+            return;
+        }
+    }
     if (!rows || !digitalRead(cs) || !digitalRead(ad0) || !Wire.begin(sda,scl,400000)) {
         Serial.println("ERROR memory/pins");
         return;
@@ -86,9 +102,9 @@ void record() {
         Serial.println("ERROR CAN");
         return;
     }
-    Serial.println("READY TL1");
+    Serial.println(baseline?"READY TB1":"READY TL1");
     Serial.flush();
-    Recorder recorder(rows,slots,false);
+    Recorder recorder(baseline?nullptr:rows,slots,false,trace);
     Sensor sensor;
     const auto origin=now()+period;
     while (recorder.index()<slots) {
@@ -98,6 +114,7 @@ void record() {
         recorder.step(origin,sensor,now,snapshot,checksum);
     }
     result=recorder.finish(checksum);
+    if (trace) traceCrc=checksum(trace,sizeof(Timing)*slots);
     Wire.end();
     dump();
 }
@@ -111,9 +128,10 @@ void loop() {
     delay(1);
     const int op=Serial.read();
     if (op=='?') Serial.println("PASSIVE TL1");
-    if (op=='T') {
-        if (!attempted) record();
+    if (op=='b') Serial.println("PASSIVE TB1");
+    if (op=='B' || op=='T') {
+        if (!attempted) record(op=='B');
         else Serial.println("ERROR already started");
     }
-    if (op=='D' && result.tag==endTag) dump();
+    if (op=='D' && (result.tag==endTag || result.tag==timingTag)) dump();
 }

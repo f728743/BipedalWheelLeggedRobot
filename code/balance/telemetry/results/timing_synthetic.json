@@ -1,0 +1,68 @@
+{
+  "synthetic": true,
+  "count": 5999,
+  "first_tick": 400,
+  "last_tick": 6398,
+  "baseline_peak_us": 1544,
+  "logged_peak_us": 1553,
+  "late_us": {
+    "baseline": {
+      "min": 0,
+      "median": 1,
+      "p99": 3,
+      "max": 3
+    },
+    "logged": {
+      "min": 0,
+      "median": 1,
+      "p99": 3,
+      "max": 3
+    },
+    "delta": {
+      "min": 0,
+      "median": 0,
+      "p99": 0,
+      "max": 0
+    }
+  },
+  "read_us": {
+    "baseline": {
+      "min": 1500,
+      "median": 1500,
+      "p99": 1500,
+      "max": 1500
+    },
+    "logged": {
+      "min": 1500,
+      "median": 1500,
+      "p99": 1500,
+      "max": 1500
+    },
+    "delta": {
+      "min": 0,
+      "median": 0,
+      "p99": 0,
+      "max": 0
+    }
+  },
+  "cost_us": {
+    "baseline": {
+      "min": 1541,
+      "median": 1542,
+      "p99": 1544,
+      "max": 1544
+    },
+    "logged": {
+      "min": 1550,
+      "median": 1551,
+      "p99": 1553,
+      "max": 1553
+    },
+    "delta": {
+      "min": 9,
+      "median": 9,
+      "p99": 9,
+      "max": 9
+    }
+  }
+}
