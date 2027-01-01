@@ -8,7 +8,7 @@ import tempfile
 import unittest
 import zlib
 
-from analyze import analyze, FRAME, END, SLOTS
+from analyze import analyze, FRAME, END, SLOTS, Source
 from capture import capture
 from timing import baseline_report, compare, compare_sessions
 
@@ -96,6 +96,12 @@ class TestTelemetry(unittest.TestCase):
                     self.assertEqual(src['enc2']['age_us']['max'], 5321)
                     self.assertEqual(info['timing']['dt_us']['min'], 4997)
                     self.assertEqual(info['timing']['dt_us']['max'], 5001)
+
+    def test_mini_vbus(self):
+        row = dict(snapshot_us=1500, synthetic=0)
+        Source().update(row, 'bus1', 1, 1200, struct.pack('<ff', 22.5, 0), None, None)
+        self.assertEqual(row['bus1_V'], 22.5)
+        self.assertIsNone(row['bus1_A'])
 
     def test_units(self):
         stream = io.StringIO()

@@ -112,6 +112,10 @@ class Source:
                       'bus': ('V', 'A')}[name[:-1]]
             for label, value in zip(labels, (a, b)):
                 row[name+'_'+label] = value if seq else None
+            # Mini 0.5.1 заполняет второе слово 0x17 нулями. Ток шины
+            # определён лишь в синтетическом профиле с известной раскладкой.
+            if name.startswith('bus') and not row['synthetic']:
+                row[name+'_A'] = None
             if name.startswith('enc'):
                 row[name+'_rx_minus_read_us'] = rx-row['read_end_us'] if seq else None
                 row[name+'_m'] = row[name+'_m_s'] = None
