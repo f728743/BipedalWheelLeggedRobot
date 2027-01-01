@@ -74,6 +74,16 @@ class TestTelemetry(unittest.TestCase):
     def setUpClass(cls):
         cls.clean = generate('normal')
 
+    def test_wheels_off(self):
+        data = (Path(__file__).parent/'wheels/off/run.bin').read_bytes()
+        info = inspect_log(data)
+        self.assertEqual(info['faults'], 768)
+        self.assertEqual(info['invalid_imu'], 0)
+        self.assertEqual(info['saved'], SLOTS)
+        self.assertEqual(info['wheel_hb_ticks'], 0)
+        self.assertEqual(info['bus_error_updates'], 0)
+        self.assertEqual(info['pitch_checked'], 6000)
+
     def test_wheels(self):
         for trial, errors, bad, counts, coincident in [
                 ('passive', 175, 50, [321, 320], 4), ('repeat', 0, 6, [320, 320], 6)]:

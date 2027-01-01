@@ -1,0 +1,49 @@
+{
+  "synthetic": false,
+  "saved": 6400,
+  "peak_us": 1721,
+  "faults": 768,
+  "pitch_checked": 6000,
+  "invalid_imu": 0,
+  "can_counts": {
+    "malformed": 0,
+    "missed": 0,
+    "overrun": 0,
+    "bus_errors": 0
+  },
+  "nodes": {
+    "1": {
+      "received": 0,
+      "observed": 0,
+      "states": {},
+      "errors": {},
+      "interval_us": null,
+      "max_age_us": null,
+      "stale": 0,
+      "absent": 6400,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    },
+    "2": {
+      "received": 0,
+      "observed": 0,
+      "states": {},
+      "errors": {},
+      "interval_us": null,
+      "max_age_us": null,
+      "stale": 0,
+      "absent": 6400,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    }
+  },
+  "imu_reasons": {},
+  "first_invalid_tick": null,
+  "bus_error_updates": 0,
+  "first_updates": [],
+  "coincident_ticks": 0,
+  "wheel_hb_ticks": 0,
+  "invalid_on_wheel_hb": 0
+}
