@@ -87,7 +87,7 @@ def record_tc1(folder, period):
     uart.dtr = uart.rts = False
     uart.port = port
     meta = dict(commit='c7d1bd9', port=port, serial=ESP, right_axis1_ms=period,
-                notes='Две Mini в IDLE по USB. Стенд с вывешенными колёсами. Приём CAN без команд.')
+                notes='Две Mini в IDLE по USB. По данным владельца корпус закреплён под наклоном, колёса сняты. Приём CAN без команд.')
     print('Начало', folder, flush=True)
     with uart:
         time.sleep(3)
