@@ -1,0 +1,111 @@
+{
+  "synthetic": false,
+  "saved": 6400,
+  "peak_us": 1685,
+  "faults": 771,
+  "pitch_checked": 0,
+  "invalid_imu": 6,
+  "can_counts": {
+    "malformed": 0,
+    "missed": 0,
+    "overrun": 0,
+    "bus_errors": 0
+  },
+  "nodes": {
+    "1": {
+      "received": 320,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99980,
+        "median": 99995,
+        "p99": 100003,
+        "max": 100233
+      },
+      "max_age_us": 99993,
+      "stale": 0,
+      "absent": 16,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    },
+    "2": {
+      "received": 320,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99758,
+        "median": 99996,
+        "p99": 100000,
+        "max": 100001
+      },
+      "max_age_us": 99760,
+      "stale": 0,
+      "absent": 16,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    }
+  },
+  "imu_reasons": {
+    "sample_error": 2,
+    "no_data": 1,
+    "status_error": 3
+  },
+  "first_invalid_tick": 636,
+  "bus_error_updates": 0,
+  "first_updates": [],
+  "coincident_ticks": 0,
+  "wheel_hb_ticks": 320,
+  "invalid_on_wheel_hb": 3,
+  "invalid_windows": [
+    {
+      "tick": 636,
+      "read_us": 867,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 1996,
+      "read_us": 189,
+      "nearest_rx_gap_us": 64
+    },
+    {
+      "tick": 2116,
+      "read_us": 187,
+      "nearest_rx_gap_us": 42
+    },
+    {
+      "tick": 2156,
+      "read_us": 217,
+      "nearest_rx_gap_us": 4
+    },
+    {
+      "tick": 2616,
+      "read_us": 649,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 3836,
+      "read_us": 172,
+      "nearest_rx_gap_us": 0
+    }
+  ],
+  "pairs": 320,
+  "wheel_rx_gap_us": {
+    "min": 223,
+    "median": 238,
+    "p99": 243,
+    "max": 244
+  },
+  "bus_update_gap_ticks": {}
+}

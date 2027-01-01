@@ -1,0 +1,76 @@
+{
+  "synthetic": false,
+  "saved": 6400,
+  "peak_us": 1666,
+  "faults": 770,
+  "pitch_checked": 0,
+  "invalid_imu": 0,
+  "can_counts": {
+    "malformed": 0,
+    "missed": 0,
+    "overrun": 0,
+    "bus_errors": 0
+  },
+  "nodes": {
+    "1": {
+      "received": 320,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99977,
+        "median": 99996,
+        "p99": 100001,
+        "max": 100001
+      },
+      "max_age_us": 98636,
+      "stale": 0,
+      "absent": 1,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    },
+    "2": {
+      "received": 320,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99987,
+        "median": 99995,
+        "p99": 99998,
+        "max": 100001
+      },
+      "max_age_us": 97554,
+      "stale": 0,
+      "absent": 1,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    }
+  },
+  "imu_reasons": {},
+  "first_invalid_tick": null,
+  "bus_error_updates": 0,
+  "first_updates": [],
+  "coincident_ticks": 0,
+  "wheel_hb_ticks": 320,
+  "invalid_on_wheel_hb": 0,
+  "invalid_windows": [],
+  "pairs": 320,
+  "wheel_rx_gap_us": {
+    "min": 1078,
+    "median": 1215,
+    "p99": 1352,
+    "max": 1357
+  },
+  "bus_update_gap_ticks": {}
+}

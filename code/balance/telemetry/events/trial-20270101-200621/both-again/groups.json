@@ -1,0 +1,23 @@
+{
+  "groups": 320,
+  "order": {
+    "63,2,1,63": 320
+  },
+  "groups_near_bus_update": {},
+  "bus_update_rows": 0,
+  "unmatched_bus_updates": 0,
+  "valid_rx_gap_us": {
+    "min": 0,
+    "median": 16978,
+    "p99": 38601,
+    "max": 73663
+  },
+  "invalid_rx_gap_us": {
+    "min": 0,
+    "median": 0,
+    "p99": 99,
+    "max": 99
+  },
+  "valid_overlap": 185,
+  "invalid_overlap": 1
+}
