@@ -1,0 +1,106 @@
+{
+  "off": {
+    "excluded_fixed": [
+      {
+        "tick": 0,
+        "before_us": 54,
+        "end_us": 2003
+      }
+    ],
+    "commit": "98b581f",
+    "saved": 6400,
+    "invalid_imu": 0,
+    "raw_pcnt_range": [
+      0,
+      0
+    ],
+    "pcnt_samples": 19200,
+    "dt_us": {
+      "min": 4984,
+      "median": 5000,
+      "p99": 5000,
+      "max": 5000
+    },
+    "read_us": {
+      "min": 1101,
+      "median": 1104,
+      "p99": 1562,
+      "max": 1569
+    },
+    "tl1_peak_us": 1640,
+    "window_end_us": {
+      "min": 2002,
+      "median": 2002,
+      "p99": 2004,
+      "max": 2006
+    },
+    "before_us": {
+      "min": 6,
+      "median": 6,
+      "p99": 7,
+      "max": 54
+    },
+    "mean_y_g": 0.6578292846679688,
+    "bursts": {
+      "2": 3512,
+      "3": 2888
+    },
+    "faults": 786,
+    "first_tick": 0,
+    "zero_faults": [
+      399
+    ]
+  },
+  "listen": {
+    "excluded_fixed": [
+      {
+        "tick": 0,
+        "before_us": 56,
+        "end_us": 2002
+      }
+    ],
+    "commit": "98b581f",
+    "saved": 6400,
+    "invalid_imu": 0,
+    "raw_pcnt_range": [
+      0,
+      0
+    ],
+    "pcnt_samples": 19200,
+    "dt_us": {
+      "min": 4984,
+      "median": 5000,
+      "p99": 5000,
+      "max": 5000
+    },
+    "read_us": {
+      "min": 1115,
+      "median": 1123,
+      "p99": 1577,
+      "max": 1784
+    },
+    "tl1_peak_us": 1938,
+    "window_end_us": {
+      "min": 2002,
+      "median": 2003,
+      "p99": 2005,
+      "max": 2006
+    },
+    "before_us": {
+      "min": 6,
+      "median": 6,
+      "p99": 8,
+      "max": 56
+    },
+    "mean_y_g": 0.658050537109375,
+    "bursts": {
+      "3": 2881,
+      "2": 3519
+    },
+    "faults": 770,
+    "first_tick": 60,
+    "zero_faults": [
+      399
+    ]
+  }
+}
