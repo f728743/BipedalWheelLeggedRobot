@@ -45,5 +45,9 @@
   "first_updates": [],
   "coincident_ticks": 0,
   "wheel_hb_ticks": 0,
-  "invalid_on_wheel_hb": 0
+  "invalid_on_wheel_hb": 0,
+  "invalid_windows": [],
+  "pairs": 0,
+  "wheel_rx_gap_us": null,
+  "bus_update_gap_ticks": {}
 }

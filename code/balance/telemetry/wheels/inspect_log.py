@@ -1,4 +1,5 @@
 """Два колеса. Разбор готовой записи TL1 без обращения к USB."""
+from bisect import bisect_left
 import collections
 import json
 from pathlib import Path
@@ -63,6 +64,31 @@ def inspect_log(data):
             fresh.add(row[1])
             last = row[42:44]
     result.update(wheel_hb_ticks=len(fresh), invalid_on_wheel_hb=len(fresh.intersection(invalid)))
+    # Ближайшая из наблюдавшихся меток RX относительно окна чтения.
+    # Следующий heartbeat может попасть лишь в следующий срез TL1.
+    rx_times = sorted({row[i] for row in rows for i in (10, 12) if row[i]})
+    windows = []
+    for row in rows:
+        if row[73] & 1:
+            continue
+        start, end = row[3:5]
+        i = bisect_left(rx_times, start)
+        nearby = rx_times[max(i-1, 0):i+1]
+        delta = min((max(start-t, t-end, 0) for t in nearby), default=None)
+        windows.append(dict(tick=row[1], read_us=end-start, nearest_rx_gap_us=delta))
+    result['invalid_windows'] = windows
+    # Каждой метке ID 1 сопоставляем ближайшую ID 2 в пределах половины
+    # номинального периода heartbeat. Неполные пары на краях не учитываем.
+    left, right = (sorted({r[k] for r in rows if r[k]}) for k in (10, 12))
+    gaps = []
+    for t in left:
+        i = bisect_left(right, t)
+        gap = min((abs(t-u) for u in right[max(i-1, 0):i+1]), default=None)
+        if gap is not None and gap < 50000:
+            gaps.append(gap)
+    result.update(pairs=len(gaps), wheel_rx_gap_us=distribution(gaps))
+    result['bus_update_gap_ticks'] = dict(collections.Counter(
+        b[0]-a[0] for a, b in zip(changes, changes[1:])))
     # Проверяем постоянный период в конце записи, не предполагая фиксированную фазу.
     if len(changes) >= 4:
         gap = changes[-1][0]-changes[-2][0]

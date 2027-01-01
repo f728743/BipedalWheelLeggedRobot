@@ -66,5 +66,45 @@
   "first_updates": [],
   "coincident_ticks": 0,
   "wheel_hb_ticks": 323,
-  "invalid_on_wheel_hb": 6
+  "invalid_on_wheel_hb": 6,
+  "invalid_windows": [
+    {
+      "tick": 1271,
+      "read_us": 292,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 2191,
+      "read_us": 1088,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 2631,
+      "read_us": 1081,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 4431,
+      "read_us": 214,
+      "nearest_rx_gap_us": 2
+    },
+    {
+      "tick": 4791,
+      "read_us": 188,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 5851,
+      "read_us": 208,
+      "nearest_rx_gap_us": 77
+    }
+  ],
+  "pairs": 320,
+  "wheel_rx_gap_us": {
+    "min": 739,
+    "median": 870,
+    "p99": 975,
+    "max": 977
+  },
+  "bus_update_gap_ticks": {}
 }

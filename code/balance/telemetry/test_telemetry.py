@@ -74,6 +74,25 @@ class TestTelemetry(unittest.TestCase):
     def setUpClass(cls):
         cls.clean = generate('normal')
 
+    def test_wheels_idle(self):
+        for trial, errors, bad, median in [('idle', 0, 3, 495), ('idle-repeat', 80, 44, 245)]:
+            data = (Path(__file__).parent/'wheels'/trial/'run.bin').read_bytes()
+            info = inspect_log(data)
+            self.assertEqual(info['saved'], SLOTS)
+            self.assertEqual(info['pairs'], 320)
+            self.assertEqual(info['wheel_rx_gap_us']['median'], median)
+            self.assertEqual(info['can_counts']['bus_errors'], errors)
+            self.assertEqual(info['invalid_imu'], bad)
+            self.assertEqual(len(info['invalid_windows']), bad)
+            for hb in info['nodes'].values():
+                self.assertEqual(hb['states'], {1: 320})
+                self.assertEqual(hb['errors'], {'0x0': 320})
+            if errors:
+                self.assertEqual(info['bus_update_gap_ticks'], {79: 2, 80: 75, 81: 2})
+            else:
+                self.assertEqual([w['nearest_rx_gap_us'] for w in info['invalid_windows']],
+                                 [0, 0, 167])
+
     def test_wheels_off(self):
         data = (Path(__file__).parent/'wheels/off/run.bin').read_bytes()
         info = inspect_log(data)
