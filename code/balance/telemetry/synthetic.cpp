@@ -1,5 +1,6 @@
 // Тот же регистратор и формат, виртуальные часы и подмена на границе I²C/TWAI.
 #include "recorder.hpp"
+#include "can_events.hpp"
 #include <chrono>
 #include <cstdio>
 #include <string>
@@ -19,6 +20,7 @@ struct Sim {
     unsigned tick;
     Can can;
     uint64_t start;
+    Events* events;
 
     bool fault(const char* type) const { return tick==injection && mode==type; }
     bool status(uint8_t& value) {
@@ -40,6 +42,22 @@ struct Sim {
     uint64_t snapshot(Can& out) {
         // Пропуски задаём независимо по источникам, активность ID 63 не помогает.
         uint8_t hb[8]={0,0,0,0,1,0,0,0};
+        if (events) {
+            auto push=[&](unsigned node,unsigned dt) {
+                can.receive(node*32+1,false,false,8,hb,start+dt);
+                events->receive(node*32+1,false,false,8,hb,start+dt);
+            };
+            if (tick%20==0) {
+                push(1,100); push(2,340); push(63,580);
+                hb[0]=4;
+                push(63,820);
+                if (tick%80==0) ++can.busErrors;
+            }
+            if (mode=="tc-full") events->receive(18,true,true,8,hb,start+1050);
+            events->snapshot();
+            out=can;
+            return start+1520;
+        }
         can.receive(63*32+1,false,false,8,hb,start);
         for (unsigned node=1;node<=4;++node) {
             unsigned base=node*32;
@@ -74,10 +92,11 @@ struct Sim {
     }
 };
 
-End run(const std::string& mode,Row* rows,Timing* trace=nullptr) {
+End run(const std::string& mode,Row* rows,Timing* trace=nullptr,Events* events=nullptr) {
     Recorder recorder(rows,mode=="overflow"?injection:slots,true,trace);
     Sim sim{};
     sim.mode=mode;
+    sim.events=events;
     uint64_t available=0;
     while (recorder.index()<slots) {
         sim.tick=recorder.index();
@@ -114,6 +133,16 @@ int main(int argc,char** argv) {
             if (i>=2) std::printf("%d,%d,%.2f\n",i/2,int(logging),double(ns.count())/slots);
         }
         return 0;
+    }
+    if (!baseline && (mode=="tc" || mode=="tc-full")) {
+        Events events{};
+        End result=run(mode,rows.data(),nullptr,&events);
+        const size_t n=result.saved*sizeof(Row);
+        std::vector<uint8_t> data(n+sizeof(result)+extraBytes);
+        std::memcpy(data.data(),rows.data(),n);
+        std::memcpy(data.data()+n,&result,sizeof(result));
+        const size_t bytes=events.append(data.data(),n+sizeof(result),checksum);
+        return std::fwrite(data.data(),1,bytes,stdout)==bytes?0:1;
     }
     const std::string modes=" normal imu ready jump zero deadline write skip loss down dlc nan axis heartbeat encoder missing optional overflow ";
     if (modes.find(" "+mode+" ")==std::string::npos) return 2;

@@ -1,6 +1,7 @@
 """Офлайн-проверки. Порт не открывается, pyserial не нужен."""
 import csv
 import io
+import json
 from pathlib import Path
 import struct
 import subprocess
@@ -9,6 +10,7 @@ import unittest
 import zlib
 
 from analyze import analyze, FRAME, END, SLOTS, Source
+from can_events import split, inspect_events
 from capture import capture, download
 from wheels.inspect_log import inspect_log
 from timing import baseline_report, compare, compare_sessions
@@ -73,6 +75,49 @@ class TestTelemetry(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.clean = generate('normal')
+
+    def test_events(self):
+        tc = generate('tc')
+        data, events, lost = split(tc)
+        info = inspect_events(data, events, lost)
+        self.assertEqual((info['hb63'], info['per_row63']), (640, {2: 320}))
+        self.assertEqual(info['bus_update_rows_by_hb63'], {2: 80})
+        self.assertEqual(info['short_interval63_us']['median'], 240)
+        self.assertEqual(len(info['payloads63']), 2)
+        with self.assertRaisesRegex(ValueError, 'CRC TC1'):
+            split(tc[:-1]+bytes([tc[-1]^1]))
+        with self.assertRaisesRegex(ValueError, 'Расхождение'):
+            inspect_events(data, events[1:], lost)
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)/'events'
+            result = capture(directory, io.BytesIO(tc), {}, synthetic=True, events=True)
+            self.assertEqual(result['events_dropped'], 0)
+            self.assertEqual((directory/'run.bin').read_bytes()+(directory/'events.bin').read_bytes(), tc)
+            self.assertEqual(json.loads((directory/'events.json').read_text())['hb63'], 640)
+        full = inspect_events(*split(generate('tc-full')))
+        self.assertEqual((full['events'], full['dropped']), (2048, 5632))
+
+    def test_event_blocks(self):
+        class Blocks(Uart):
+            def write(self, op):
+                if op == b'c':
+                    reply = b'PASSIVE TC1\n'
+                elif op == b'C':
+                    reply = b'READY TC1\nTC1 6400 1280 BLOCK\n'
+                else:
+                    assert op[:1] == b'G'
+                    i, = struct.unpack('<H', op[1:])
+                    chunk = self.data[i*4096:(i+1)*4096]
+                    reply = op[1:]+chunk+struct.pack('<I', zlib.crc32(chunk))
+                self.buffer = io.BytesIO(reply)
+
+            def read(self, n):
+                return self.buffer.read(n)
+
+        tc = generate('tc')
+        dest = io.BytesIO()
+        download(Blocks(tc), dest, events=True)
+        self.assertEqual(dest.getvalue(), tc)
 
     def test_wheels_idle(self):
         for trial, errors, bad, median in [('idle', 0, 3, 495), ('idle-repeat', 80, 44, 245)]:

@@ -5,6 +5,8 @@
 #include <esp_rom_crc.h>
 #include "wire_imu.hpp"
 #include "recorder.hpp"
+#include "can_events.hpp"
+#include <new>
 
 namespace {
 using namespace telemetry;
@@ -12,6 +14,7 @@ portMUX_TYPE mux=portMUX_INITIALIZER_UNLOCKED;
 Can received{};
 Row* rows;
 Timing* trace;
+Events* events;
 const uint8_t* payload;
 size_t payloadSize;
 End result{};
@@ -34,6 +37,7 @@ void receiveTask(void*) {
         }
         const auto rx=now();
         portENTER_CRITICAL(&mux);
+        if (events) events->receive(msg.identifier,msg.extd,msg.rtr,msg.data_length_code,msg.data,rx);
         received.receive(msg.identifier,msg.extd,msg.rtr,msg.data_length_code,msg.data,rx);
         portEXIT_CRITICAL(&mux);
     }
@@ -56,6 +60,7 @@ uint64_t snapshot(Can& can) {
     const auto ok=twai_get_status_info(&info)==ESP_OK;
     portENTER_CRITICAL(&mux);
     can=received;
+    if (events) events->snapshot();
     const auto time=now();
     portEXIT_CRITICAL(&mux);
     can.down|=!ok || info.state!=TWAI_STATE_RUNNING;
@@ -70,6 +75,7 @@ uint64_t snapshot(Can& can) {
 // Повтор G с тем же номером возвращает тот же участок неизменяемой серии.
 void announce() {
     if (trace) Serial.println("TB1 BLOCK");
+    else if (events) Serial.printf("TC1 %u %u BLOCK\n",unsigned(result.saved),events->saved);
     else Serial.printf("TL1 %u BLOCK\n",unsigned(result.saved));
 }
 
@@ -86,10 +92,18 @@ void sendBlock() {
     Serial.write(reinterpret_cast<const uint8_t*>(&crc),sizeof(crc));
 }
 
-void record(bool baseline) {
+void record(bool baseline,bool withEvents) {
     attempted=true;
     // Одинаковое резервирование в обеих сериях. Короткая трасса во внутренней RAM.
-    rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)+sizeof(End)));
+    rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)+sizeof(End)+(withEvents?extraBytes:0)));
+    if (withEvents) {
+        void* memory=heap_caps_malloc(sizeof(Events),MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT);
+        if (!memory) {
+            Serial.println("ERROR event memory");
+            return;
+        }
+        events=new(memory) Events{};
+    }
     if (baseline) {
         trace=static_cast<Timing*>(heap_caps_calloc(1,slots*sizeof(Timing)+sizeof(uint32_t)+sizeof(End),MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT));
         if (!trace) {
@@ -111,7 +125,7 @@ void record(bool baseline) {
         Serial.println("ERROR CAN");
         return;
     }
-    Serial.println(baseline?"READY TB1":"READY TL1");
+    Serial.println(baseline?"READY TB1":events?"READY TC1":"READY TL1");
     Serial.flush();
     Recorder recorder(baseline?nullptr:rows,slots,false,trace);
     Sensor sensor;
@@ -134,6 +148,7 @@ void record(bool baseline) {
     std::memcpy(data+bytes,&result,sizeof(result));
     payload=data;
     payloadSize=bytes+sizeof(result);
+    if (events) payloadSize=events->append(data,payloadSize,checksum);
     announce();
 }
 }
@@ -147,8 +162,9 @@ void loop() {
     const int op=Serial.read();
     if (op=='?') Serial.println("PASSIVE TL1");
     if (op=='b') Serial.println("PASSIVE TB1");
-    if (op=='B' || op=='T') {
-        if (!attempted) record(op=='B');
+    if (op=='c') Serial.println("PASSIVE TC1");
+    if (op=='B' || op=='T' || op=='C') {
+        if (!attempted) record(op=='B',op=='C');
         else Serial.println("ERROR already started");
     }
     if (op=='D' && payload) announce();

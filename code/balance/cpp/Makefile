@@ -22,7 +22,7 @@ build/check-cycle: force.cpp force.hpp models.inc check_cycle.cpp cycle.hpp cycl
 	mkdir -p build
 	$(CXX) $(CXXFLAGS) force.cpp check_cycle.cpp -o $@
 
-build/synthetic: ../telemetry/synthetic.cpp recorder.hpp cycle.hpp tilt.hpp guard.hpp
+build/synthetic: ../telemetry/synthetic.cpp can_events.hpp recorder.hpp cycle.hpp tilt.hpp guard.hpp
 	mkdir -p build
 	$(CXX) $(CXXFLAGS) -I. $< -lz -o $@
 
