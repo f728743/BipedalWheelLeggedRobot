@@ -27,10 +27,15 @@ build/synthetic: ../telemetry/synthetic.cpp can_events.hpp recorder.hpp cycle.hp
 	$(CXX) $(CXXFLAGS) -I. $< -lz -o $@
 
 .PHONY: check-telemetry
-check-telemetry: check-cycle build/synthetic build/check-probe
+check-telemetry: check-cycle build/synthetic build/check-probe build/synthetic-pulses
 	./build/check-probe
 	python3 -B ../telemetry/test_telemetry.py
+	python3 -B ../telemetry/test_pulses.py
 
 build/check-probe: check_probe.cpp wheel_probe.hpp
 	mkdir -p build
 	$(CXX) $(CXXFLAGS) check_probe.cpp -o $@
+
+build/synthetic-pulses: ../telemetry/synthetic_pulses.cpp pulse_log.hpp can_events.hpp recorder.hpp cycle.hpp tilt.hpp guard.hpp
+	mkdir -p build
+	$(CXX) $(CXXFLAGS) -I. $< -lz -o $@

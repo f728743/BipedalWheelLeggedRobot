@@ -1,0 +1,470 @@
+[
+  {
+    "scenario": "quiet",
+    "synthetic": true,
+    "saved": 6400,
+    "skipped": 0,
+    "events": 0,
+    "twai": "off",
+    "fixed": {
+      "active": 0,
+      "failed_active": 0,
+      "quiet": 6400,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 0,
+      "failed_active": 0,
+      "quiet": 6400,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 0,
+      "failed_active": 0,
+      "quiet": 6399,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "missing_samples": 0,
+    "wraps": 0,
+    "periods": 6399,
+    "excluded_periods": 0,
+    "edges": 0,
+    "active_periods": 0,
+    "longest_active_run": 0,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 0,
+      "max": 0
+    },
+    "window_end_us": {
+      "min": 2001,
+      "median": 2001,
+      "p99": 2001,
+      "max": 2001
+    },
+    "wire_stages": {},
+    "invalid_imu": 0,
+    "failures": []
+  },
+  {
+    "scenario": "off",
+    "synthetic": true,
+    "saved": 6400,
+    "skipped": 0,
+    "events": 0,
+    "twai": "off",
+    "fixed": {
+      "active": 1760,
+      "failed_active": 5,
+      "quiet": 4640,
+      "failed_quiet": 1,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 1679,
+      "failed_active": 3,
+      "quiet": 4721,
+      "failed_quiet": 3,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 1840,
+      "failed_active": 5,
+      "quiet": 4559,
+      "failed_quiet": 1,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "missing_samples": 0,
+    "wraps": 11,
+    "periods": 6399,
+    "excluded_periods": 0,
+    "edges": 324800,
+    "active_periods": 1840,
+    "longest_active_run": 21,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 200,
+      "max": 200
+    },
+    "window_end_us": {
+      "min": 2001,
+      "median": 2001,
+      "p99": 2001,
+      "max": 2001
+    },
+    "wire_stages": {
+      "write": 1,
+      "endTransmission": 1,
+      "requestFrom": 2,
+      "readBytes": 1
+    },
+    "invalid_imu": 6,
+    "failures": [
+      {
+        "tick": 1,
+        "flags": 64,
+        "read_us": 1,
+        "fixed_edges": 80,
+        "actual_edges": 0,
+        "wire": {
+          "register": "0x2d",
+          "attempt": 0,
+          "stage": "write",
+          "result": 0,
+          "expected": 1
+        }
+      },
+      {
+        "tick": 2,
+        "flags": 128,
+        "read_us": 121,
+        "fixed_edges": 80,
+        "actual_edges": 4,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 1,
+          "stage": "endTransmission",
+          "result": 4,
+          "expected": 0
+        }
+      },
+      {
+        "tick": 3,
+        "flags": 64,
+        "read_us": 121,
+        "fixed_edges": 80,
+        "actual_edges": 4,
+        "wire": {
+          "register": "0x2d",
+          "attempt": 0,
+          "stage": "requestFrom",
+          "result": 0,
+          "expected": 1
+        }
+      },
+      {
+        "tick": 4,
+        "flags": 128,
+        "read_us": 1101,
+        "fixed_edges": 80,
+        "actual_edges": 44,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 2,
+          "stage": "readBytes",
+          "result": 11,
+          "expected": 12
+        }
+      },
+      {
+        "tick": 30,
+        "flags": 8,
+        "read_us": 121,
+        "fixed_edges": 0,
+        "actual_edges": 0,
+        "wire": null
+      },
+      {
+        "tick": 40,
+        "flags": 128,
+        "read_us": 1101,
+        "fixed_edges": 20,
+        "actual_edges": 0,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 2,
+          "stage": "requestFrom",
+          "result": 0,
+          "expected": 12
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "listen",
+    "synthetic": true,
+    "saved": 6400,
+    "skipped": 0,
+    "events": 320,
+    "twai": "listen",
+    "fixed": {
+      "active": 1760,
+      "failed_active": 5,
+      "quiet": 4640,
+      "failed_quiet": 1,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 1679,
+      "failed_active": 3,
+      "quiet": 4721,
+      "failed_quiet": 3,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 1840,
+      "failed_active": 5,
+      "quiet": 4559,
+      "failed_quiet": 1,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "missing_samples": 0,
+    "wraps": 11,
+    "periods": 6399,
+    "excluded_periods": 0,
+    "edges": 324800,
+    "active_periods": 1840,
+    "longest_active_run": 21,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 200,
+      "max": 200
+    },
+    "window_end_us": {
+      "min": 2001,
+      "median": 2001,
+      "p99": 2001,
+      "max": 2001
+    },
+    "wire_stages": {
+      "write": 1,
+      "endTransmission": 1,
+      "requestFrom": 2,
+      "readBytes": 1
+    },
+    "invalid_imu": 6,
+    "failures": [
+      {
+        "tick": 1,
+        "flags": 64,
+        "read_us": 1,
+        "fixed_edges": 80,
+        "actual_edges": 0,
+        "wire": {
+          "register": "0x2d",
+          "attempt": 0,
+          "stage": "write",
+          "result": 0,
+          "expected": 1
+        }
+      },
+      {
+        "tick": 2,
+        "flags": 128,
+        "read_us": 121,
+        "fixed_edges": 80,
+        "actual_edges": 4,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 1,
+          "stage": "endTransmission",
+          "result": 4,
+          "expected": 0
+        }
+      },
+      {
+        "tick": 3,
+        "flags": 64,
+        "read_us": 121,
+        "fixed_edges": 80,
+        "actual_edges": 4,
+        "wire": {
+          "register": "0x2d",
+          "attempt": 0,
+          "stage": "requestFrom",
+          "result": 0,
+          "expected": 1
+        }
+      },
+      {
+        "tick": 4,
+        "flags": 128,
+        "read_us": 1101,
+        "fixed_edges": 80,
+        "actual_edges": 44,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 2,
+          "stage": "readBytes",
+          "result": 11,
+          "expected": 12
+        }
+      },
+      {
+        "tick": 30,
+        "flags": 8,
+        "read_us": 121,
+        "fixed_edges": 0,
+        "actual_edges": 0,
+        "wire": null
+      },
+      {
+        "tick": 40,
+        "flags": 128,
+        "read_us": 1101,
+        "fixed_edges": 20,
+        "actual_edges": 0,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 2,
+          "stage": "requestFrom",
+          "result": 0,
+          "expected": 12
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "gaps",
+    "synthetic": true,
+    "saved": 6398,
+    "skipped": 2,
+    "events": 0,
+    "twai": "off",
+    "fixed": {
+      "active": 1758,
+      "failed_active": 5,
+      "quiet": 4638,
+      "failed_quiet": 1,
+      "excluded": 2,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 1679,
+      "failed_active": 3,
+      "quiet": 4718,
+      "failed_quiet": 3,
+      "excluded": 1,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 1837,
+      "failed_active": 5,
+      "quiet": 4557,
+      "failed_quiet": 1,
+      "excluded": 3,
+      "failed_excluded": 0
+    },
+    "missing_samples": 3,
+    "wraps": 11,
+    "periods": 6394,
+    "excluded_periods": 3,
+    "edges": 324560,
+    "active_periods": 1837,
+    "longest_active_run": 21,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 200,
+      "max": 200
+    },
+    "window_end_us": {
+      "min": 2001,
+      "median": 2001,
+      "p99": 2001,
+      "max": 2206
+    },
+    "wire_stages": {
+      "write": 1,
+      "endTransmission": 1,
+      "requestFrom": 2,
+      "readBytes": 1
+    },
+    "invalid_imu": 6,
+    "failures": [
+      {
+        "tick": 1,
+        "flags": 64,
+        "read_us": 1,
+        "fixed_edges": 80,
+        "actual_edges": 0,
+        "wire": {
+          "register": "0x2d",
+          "attempt": 0,
+          "stage": "write",
+          "result": 0,
+          "expected": 1
+        }
+      },
+      {
+        "tick": 2,
+        "flags": 128,
+        "read_us": 121,
+        "fixed_edges": 80,
+        "actual_edges": 4,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 1,
+          "stage": "endTransmission",
+          "result": 4,
+          "expected": 0
+        }
+      },
+      {
+        "tick": 3,
+        "flags": 64,
+        "read_us": 121,
+        "fixed_edges": 80,
+        "actual_edges": 4,
+        "wire": {
+          "register": "0x2d",
+          "attempt": 0,
+          "stage": "requestFrom",
+          "result": 0,
+          "expected": 1
+        }
+      },
+      {
+        "tick": 4,
+        "flags": 128,
+        "read_us": 1101,
+        "fixed_edges": 80,
+        "actual_edges": 44,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 2,
+          "stage": "readBytes",
+          "result": 11,
+          "expected": 12
+        }
+      },
+      {
+        "tick": 30,
+        "flags": 8,
+        "read_us": 121,
+        "fixed_edges": 0,
+        "actual_edges": 0,
+        "wire": null
+      },
+      {
+        "tick": 40,
+        "flags": 128,
+        "read_us": 1101,
+        "fixed_edges": 20,
+        "actual_edges": 0,
+        "wire": {
+          "register": "0x1f",
+          "attempt": 2,
+          "stage": "requestFrom",
+          "result": 0,
+          "expected": 12
+        }
+      }
+    ]
+  }
+]

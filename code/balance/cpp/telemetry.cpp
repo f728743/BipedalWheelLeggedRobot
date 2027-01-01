@@ -6,6 +6,7 @@
 #include "wire_imu.hpp"
 #include "recorder.hpp"
 #include "can_events.hpp"
+#include "pulse_counter.hpp"
 
 namespace {
 using namespace telemetry;
@@ -14,6 +15,8 @@ Can received{};
 Row* rows;
 Timing* trace;
 Events* events;
+PulseLog* pulses;
+bool txReady=false;
 bool collecting=false;
 const uint8_t* payload;
 size_t payloadSize;
@@ -74,7 +77,8 @@ uint64_t snapshot(Can& can) {
 // Передача начинается только по запросу Mac после завершения измерений.
 // Повтор G с тем же номером возвращает тот же участок неизменяемой серии.
 void announce() {
-    if (trace) Serial.println("TB1 BLOCK");
+    if (pulses) Serial.printf("TP1 %u %u %u BLOCK\n",unsigned(result.saved),events->saved,unsigned(pulses->listen));
+    else if (trace) Serial.println("TB1 BLOCK");
     else if (events) Serial.printf("TC1 %u %u BLOCK\n",unsigned(result.saved),events->saved);
     else Serial.printf("TL1 %u BLOCK\n",unsigned(result.saved));
 }
@@ -107,13 +111,25 @@ uint64_t anchoredOrigin(bool nearRx) {
 
 void record(bool baseline,bool withEvents,int op) {
     attempted=true;
+    const bool diagnostic=op=='X' || op=='Y';
+    const bool withTwai=op!='X';
+    if (!txReady) {
+        Serial.println("ERROR TXD");
+        return;
+    }
+    PulseCounter counter;
     // Одинаковое резервирование в обеих сериях. Короткая трасса во внутренней RAM.
-    rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)+sizeof(End)+(withEvents?extraBytes:0)));
+    rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)+sizeof(End)+(withEvents?extraBytes:0)+(diagnostic?pulseBytes:0)));
     if (withEvents && rows) {
         auto* buffer=reinterpret_cast<RxEvent*>(reinterpret_cast<uint8_t*>(rows)+slots*sizeof(Row)+sizeof(End));
         static Events storage(buffer);
         events=&storage;
-        collecting=true;
+        collecting=withTwai;
+        if (diagnostic) {
+            auto* tail=reinterpret_cast<uint8_t*>(buffer)+extraBytes;
+            static PulseLog log(reinterpret_cast<Pulse*>(tail),withTwai);
+            pulses=&log;
+        }
     }
     if (baseline) {
         trace=static_cast<Timing*>(heap_caps_calloc(1,slots*sizeof(Timing)+sizeof(uint32_t)+sizeof(End),MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT));
@@ -132,8 +148,12 @@ void record(bool baseline,bool withEvents,int op) {
         Serial.println("ERROR ICM");
         return;
     }
-    if (!listen()) {
+    if (withTwai && !listen()) {
         Serial.println("ERROR CAN");
+        return;
+    }
+    if (diagnostic && !counter.begin()) {
+        Serial.println("ERROR PCNT");
         return;
     }
     const bool anchored=op=='P' || op=='Q';
@@ -145,7 +165,7 @@ void record(bool baseline,bool withEvents,int op) {
         Serial.println("ERROR heartbeat");
         return;
     }
-    Serial.println(baseline?"READY TB1":events?"READY TC1":"READY TL1");
+    Serial.println(diagnostic?"READY TP1":baseline?"READY TB1":events?"READY TC1":"READY TL1");
     Serial.flush();
     Recorder recorder(baseline?nullptr:rows,slots,false,trace);
     Sensor sensor;
@@ -155,7 +175,8 @@ void record(bool baseline,bool withEvents,int op) {
         const auto due=origin+uint64_t(recorder.index())*period;
         if (now()+2000<due) delay(1);
         while (now()<due) {}
-        recorder.step(origin,sensor,now,snapshot,checksum);
+        if (pulses) pulses->step(recorder,origin,Wire,counter,now,snapshot,checksum);
+        else recorder.step(origin,sensor,now,snapshot,checksum);
     }
     portENTER_CRITICAL(&mux);
     collecting=false;
@@ -173,12 +194,16 @@ void record(bool baseline,bool withEvents,int op) {
     payload=data;
     payloadSize=bytes+sizeof(result);
     if (events) payloadSize=events->append(data,payloadSize,checksum);
+    if (pulses) payloadSize=pulses->append(data,payloadSize,checksum);
     announce();
 }
 }
 
 void setup() {
     for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
+    // Высокий уровень TXD до выбора режима и при отключённом TWAI.
+    txReady=gpio_set_level(GPIO_NUM_5,1)==ESP_OK &&
+            gpio_set_direction(GPIO_NUM_5,GPIO_MODE_OUTPUT)==ESP_OK;
     Serial.begin(921600);
 }
 void loop() {
@@ -187,7 +212,8 @@ void loop() {
     if (op=='?') Serial.println("PASSIVE TL1");
     if (op=='b') Serial.println("PASSIVE TB1");
     if (op=='c' || op=='p' || op=='q') Serial.println("PASSIVE TC1");
-    if (op=='B' || op=='T' || op=='C' || op=='P' || op=='Q') {
+    if (op=='x' || op=='y') Serial.println("PASSIVE TP1");
+    if (op=='X' || op=='Y' || op=='B' || op=='T' || op=='C' || op=='P' || op=='Q') {
         if (!attempted) record(op=='B',op!='B' && op!='T',op);
         else Serial.println("ERROR already started");
     }
