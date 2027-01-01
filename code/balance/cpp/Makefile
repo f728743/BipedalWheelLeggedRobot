@@ -27,5 +27,10 @@ build/synthetic: ../telemetry/synthetic.cpp recorder.hpp cycle.hpp tilt.hpp guar
 	$(CXX) $(CXXFLAGS) -I. $< -lz -o $@
 
 .PHONY: check-telemetry
-check-telemetry: check-cycle build/synthetic
+check-telemetry: check-cycle build/synthetic build/check-probe
+	./build/check-probe
 	python3 -B ../telemetry/test_telemetry.py
+
+build/check-probe: check_probe.cpp wheel_probe.hpp
+	mkdir -p build
+	$(CXX) $(CXXFLAGS) check_probe.cpp -o $@
