@@ -1,0 +1,379 @@
+[
+  {
+    "phase": "near",
+    "pre_roll": 4,
+    "bus_errors": 0,
+    "bursts": 0,
+    "invalid_imu": 3,
+    "failures": [
+      {
+        "tick": 360,
+        "flags": 144,
+        "gap_us": 0,
+        "read_us": 1575
+      },
+      {
+        "tick": 2320,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 813
+      },
+      {
+        "tick": 4880,
+        "flags": 64,
+        "gap_us": 0,
+        "read_us": 214
+      }
+    ],
+    "planned": {
+      "close": 309,
+      "failed_close": 3,
+      "other": 6090,
+      "failed_other": 0
+    },
+    "actual": {
+      "close": 313,
+      "failed_close": 3,
+      "other": 6086,
+      "failed_other": 0
+    },
+    "planned_id1": {
+      "close": 308,
+      "failed_close": 3,
+      "other": 6091,
+      "failed_other": 0
+    }
+  },
+  {
+    "phase": "far",
+    "pre_roll": 8,
+    "bus_errors": 0,
+    "bursts": 0,
+    "invalid_imu": 0,
+    "failures": [],
+    "planned": {
+      "close": 0,
+      "failed_close": 0,
+      "other": 6399,
+      "failed_other": 0
+    },
+    "actual": {
+      "close": 0,
+      "failed_close": 0,
+      "other": 6399,
+      "failed_other": 0
+    },
+    "planned_id1": {
+      "close": 0,
+      "failed_close": 0,
+      "other": 6399,
+      "failed_other": 0
+    }
+  },
+  {
+    "phase": "far",
+    "pre_roll": 144,
+    "bus_errors": 78,
+    "bursts": 79,
+    "invalid_imu": 35,
+    "failures": [
+      {
+        "tick": 46,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 1153
+      },
+      {
+        "tick": 283,
+        "flags": 64,
+        "gap_us": 0,
+        "read_us": 189
+      },
+      {
+        "tick": 448,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 1144
+      },
+      {
+        "tick": 531,
+        "flags": 64,
+        "gap_us": 6,
+        "read_us": 228
+      },
+      {
+        "tick": 770,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 879
+      },
+      {
+        "tick": 774,
+        "flags": 64,
+        "gap_us": 57,
+        "read_us": 175
+      },
+      {
+        "tick": 1162,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 868
+      },
+      {
+        "tick": 1170,
+        "flags": 144,
+        "gap_us": 0,
+        "read_us": 1709
+      },
+      {
+        "tick": 1253,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 690
+      },
+      {
+        "tick": 1497,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 889
+      },
+      {
+        "tick": 1969,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 676
+      },
+      {
+        "tick": 2044,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 358
+      },
+      {
+        "tick": 2130,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 424
+      },
+      {
+        "tick": 2214,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 675
+      },
+      {
+        "tick": 2216,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 827
+      },
+      {
+        "tick": 2292,
+        "flags": 64,
+        "gap_us": 0,
+        "read_us": 223
+      },
+      {
+        "tick": 2528,
+        "flags": 144,
+        "gap_us": 0,
+        "read_us": 1331
+      },
+      {
+        "tick": 2536,
+        "flags": 64,
+        "gap_us": 0,
+        "read_us": 190
+      },
+      {
+        "tick": 2608,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 840
+      },
+      {
+        "tick": 2683,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 695
+      },
+      {
+        "tick": 2699,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 879
+      },
+      {
+        "tick": 2854,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 848
+      },
+      {
+        "tick": 3178,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 369
+      },
+      {
+        "tick": 3249,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 1138
+      },
+      {
+        "tick": 3487,
+        "flags": 144,
+        "gap_us": 0,
+        "read_us": 1285
+      },
+      {
+        "tick": 3818,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 814
+      },
+      {
+        "tick": 3887,
+        "flags": 64,
+        "gap_us": 18,
+        "read_us": 219
+      },
+      {
+        "tick": 4043,
+        "flags": 64,
+        "gap_us": 48,
+        "read_us": 169
+      },
+      {
+        "tick": 4049,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 425
+      },
+      {
+        "tick": 4208,
+        "flags": 144,
+        "gap_us": 0,
+        "read_us": 1594
+      },
+      {
+        "tick": 4216,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 1159
+      },
+      {
+        "tick": 4614,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 695
+      },
+      {
+        "tick": 4695,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 881
+      },
+      {
+        "tick": 5412,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 364
+      },
+      {
+        "tick": 5562,
+        "flags": 64,
+        "gap_us": 0,
+        "read_us": 259
+      }
+    ],
+    "planned": {
+      "close": 1560,
+      "failed_close": 35,
+      "other": 4839,
+      "failed_other": 0
+    },
+    "actual": {
+      "close": 1560,
+      "failed_close": 35,
+      "other": 4839,
+      "failed_other": 0
+    },
+    "planned_id1": {
+      "close": 0,
+      "failed_close": 0,
+      "other": 6399,
+      "failed_other": 35
+    }
+  },
+  {
+    "phase": "near",
+    "pre_roll": 4,
+    "bus_errors": 0,
+    "bursts": 0,
+    "invalid_imu": 7,
+    "failures": [
+      {
+        "tick": 320,
+        "flags": 128,
+        "gap_us": 201,
+        "read_us": 387
+      },
+      {
+        "tick": 800,
+        "flags": 144,
+        "gap_us": 0,
+        "read_us": 1588
+      },
+      {
+        "tick": 1740,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 393
+      },
+      {
+        "tick": 1880,
+        "flags": 64,
+        "gap_us": 0,
+        "read_us": 245
+      },
+      {
+        "tick": 4720,
+        "flags": 64,
+        "gap_us": 48,
+        "read_us": 209
+      },
+      {
+        "tick": 4880,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 400
+      },
+      {
+        "tick": 5020,
+        "flags": 128,
+        "gap_us": 0,
+        "read_us": 658
+      }
+    ],
+    "planned": {
+      "close": 320,
+      "failed_close": 7,
+      "other": 6079,
+      "failed_other": 0
+    },
+    "actual": {
+      "close": 319,
+      "failed_close": 6,
+      "other": 6080,
+      "failed_other": 1
+    },
+    "planned_id1": {
+      "close": 309,
+      "failed_close": 7,
+      "other": 6090,
+      "failed_other": 0
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "groups": 243,
+  "order": {
+    "63x134,2,1,63x4": 1,
+    "2,1,63,63": 158,
+    "2,1,63x357,2,1,63x4": 78,
+    "2,63,1,63": 6
+  },
+  "groups_near_bus_update": {
+    "2,1,63x357,2,1,63x4": 78
+  },
+  "bus_update_rows": 78,
+  "unmatched_bus_updates": 0,
+  "valid_rx_gap_us": {
+    "min": 0,
+    "median": 16300,
+    "p99": 47110,
+    "max": 97357
+  },
+  "invalid_rx_gap_us": {
+    "min": 0,
+    "median": 0,
+    "p99": 57,
+    "max": 57
+  },
+  "valid_overlap": 1525,
+  "invalid_overlap": 31
+}

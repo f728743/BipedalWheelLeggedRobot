@@ -1,0 +1,115 @@
+{
+  "synthetic": false,
+  "saved": 6400,
+  "peak_us": 2085,
+  "faults": 769,
+  "pitch_checked": 0,
+  "invalid_imu": 7,
+  "can_counts": {
+    "malformed": 0,
+    "missed": 0,
+    "overrun": 0,
+    "bus_errors": 0
+  },
+  "nodes": {
+    "1": {
+      "received": 321,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99987,
+        "median": 99996,
+        "p99": 100000,
+        "max": 100002
+      },
+      "max_age_us": 99998,
+      "stale": 0,
+      "absent": 0,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    },
+    "2": {
+      "received": 321,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99987,
+        "median": 99995,
+        "p99": 100002,
+        "max": 100007
+      },
+      "max_age_us": 99808,
+      "stale": 0,
+      "absent": 0,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    }
+  },
+  "imu_reasons": {
+    "sample_error": 5,
+    "status_error": 2
+  },
+  "first_invalid_tick": 320,
+  "bus_error_updates": 0,
+  "first_updates": [],
+  "coincident_ticks": 0,
+  "wheel_hb_ticks": 333,
+  "invalid_on_wheel_hb": 6,
+  "invalid_windows": [
+    {
+      "tick": 320,
+      "read_us": 387,
+      "nearest_rx_gap_us": 201
+    },
+    {
+      "tick": 800,
+      "read_us": 1588,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 1740,
+      "read_us": 393,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 1880,
+      "read_us": 245,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 4720,
+      "read_us": 209,
+      "nearest_rx_gap_us": 48
+    },
+    {
+      "tick": 4880,
+      "read_us": 400,
+      "nearest_rx_gap_us": 0
+    },
+    {
+      "tick": 5020,
+      "read_us": 658,
+      "nearest_rx_gap_us": 0
+    }
+  ],
+  "pairs": 320,
+  "wheel_rx_gap_us": {
+    "min": 582,
+    "median": 698,
+    "p99": 811,
+    "max": 814
+  },
+  "bus_update_gap_ticks": {}
+}

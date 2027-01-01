@@ -1,0 +1,283 @@
+{
+  "synthetic": false,
+  "saved": 6400,
+  "peak_us": 3089,
+  "faults": 801,
+  "pitch_checked": 0,
+  "invalid_imu": 35,
+  "can_counts": {
+    "malformed": 0,
+    "missed": 0,
+    "overrun": 0,
+    "bus_errors": 78
+  },
+  "nodes": {
+    "1": {
+      "received": 321,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99967,
+        "median": 99995,
+        "p99": 100023,
+        "max": 100244
+      },
+      "max_age_us": 99426,
+      "stale": 0,
+      "absent": 0,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    },
+    "2": {
+      "received": 321,
+      "observed": 320,
+      "states": {
+        "1": 320
+      },
+      "errors": {
+        "0x0": 320
+      },
+      "interval_us": {
+        "min": 99983,
+        "median": 99995,
+        "p99": 100002,
+        "max": 100019
+      },
+      "max_age_us": 99653,
+      "stale": 0,
+      "absent": 0,
+      "enc": 0,
+      "iq": 0,
+      "bus": 0
+    }
+  },
+  "imu_reasons": {
+    "sample_error": 27,
+    "status_error": 8
+  },
+  "first_invalid_tick": 46,
+  "bus_error_updates": 78,
+  "first_updates": [
+    [
+      40,
+      1
+    ],
+    [
+      120,
+      1
+    ],
+    [
+      200,
+      1
+    ]
+  ],
+  "coincident_ticks": 0,
+  "wheel_hb_ticks": 320,
+  "invalid_on_wheel_hb": 0,
+  "invalid_windows": [
+    {
+      "tick": 46,
+      "read_us": 1153,
+      "nearest_rx_gap_us": 31291
+    },
+    {
+      "tick": 283,
+      "read_us": 189,
+      "nearest_rx_gap_us": 16350
+    },
+    {
+      "tick": 448,
+      "read_us": 1144,
+      "nearest_rx_gap_us": 41391
+    },
+    {
+      "tick": 531,
+      "read_us": 228,
+      "nearest_rx_gap_us": 43130
+    },
+    {
+      "tick": 770,
+      "read_us": 879,
+      "nearest_rx_gap_us": 47419
+    },
+    {
+      "tick": 774,
+      "read_us": 175,
+      "nearest_rx_gap_us": 28123
+    },
+    {
+      "tick": 1162,
+      "read_us": 868,
+      "nearest_rx_gap_us": 11569
+    },
+    {
+      "tick": 1170,
+      "read_us": 1709,
+      "nearest_rx_gap_us": 46490
+    },
+    {
+      "tick": 1253,
+      "read_us": 690,
+      "nearest_rx_gap_us": 32490
+    },
+    {
+      "tick": 1497,
+      "read_us": 889,
+      "nearest_rx_gap_us": 12233
+    },
+    {
+      "tick": 1969,
+      "read_us": 676,
+      "nearest_rx_gap_us": 46767
+    },
+    {
+      "tick": 2044,
+      "read_us": 358,
+      "nearest_rx_gap_us": 21786
+    },
+    {
+      "tick": 2130,
+      "read_us": 424,
+      "nearest_rx_gap_us": 47540
+    },
+    {
+      "tick": 2214,
+      "read_us": 675,
+      "nearest_rx_gap_us": 27268
+    },
+    {
+      "tick": 2216,
+      "read_us": 827,
+      "nearest_rx_gap_us": 17116
+    },
+    {
+      "tick": 2292,
+      "read_us": 223,
+      "nearest_rx_gap_us": 37702
+    },
+    {
+      "tick": 2528,
+      "read_us": 1331,
+      "nearest_rx_gap_us": 41903
+    },
+    {
+      "tick": 2536,
+      "read_us": 190,
+      "nearest_rx_gap_us": 17676
+    },
+    {
+      "tick": 2608,
+      "read_us": 840,
+      "nearest_rx_gap_us": 41924
+    },
+    {
+      "tick": 2683,
+      "read_us": 695,
+      "nearest_rx_gap_us": 16944
+    },
+    {
+      "tick": 2699,
+      "read_us": 879,
+      "nearest_rx_gap_us": 1947
+    },
+    {
+      "tick": 2854,
+      "read_us": 848,
+      "nearest_rx_gap_us": 26938
+    },
+    {
+      "tick": 3178,
+      "read_us": 369,
+      "nearest_rx_gap_us": 7336
+    },
+    {
+      "tick": 3249,
+      "read_us": 1138,
+      "nearest_rx_gap_us": 47083
+    },
+    {
+      "tick": 3487,
+      "read_us": 1285,
+      "nearest_rx_gap_us": 37141
+    },
+    {
+      "tick": 3818,
+      "read_us": 814,
+      "nearest_rx_gap_us": 6734
+    },
+    {
+      "tick": 3887,
+      "read_us": 219,
+      "nearest_rx_gap_us": 37240
+    },
+    {
+      "tick": 4043,
+      "read_us": 169,
+      "nearest_rx_gap_us": 17281
+    },
+    {
+      "tick": 4049,
+      "read_us": 425,
+      "nearest_rx_gap_us": 47280
+    },
+    {
+      "tick": 4208,
+      "read_us": 1594,
+      "nearest_rx_gap_us": 42319
+    },
+    {
+      "tick": 4216,
+      "read_us": 1159,
+      "nearest_rx_gap_us": 16290
+    },
+    {
+      "tick": 4614,
+      "read_us": 695,
+      "nearest_rx_gap_us": 26656
+    },
+    {
+      "tick": 4695,
+      "read_us": 881,
+      "nearest_rx_gap_us": 21452
+    },
+    {
+      "tick": 5412,
+      "read_us": 364,
+      "nearest_rx_gap_us": 36790
+    },
+    {
+      "tick": 5562,
+      "read_us": 259,
+      "nearest_rx_gap_us": 12656
+    }
+  ],
+  "pairs": 320,
+  "wheel_rx_gap_us": {
+    "min": 221,
+    "median": 231,
+    "p99": 480,
+    "max": 484
+  },
+  "bus_update_gap_ticks": {
+    "80": 77
+  },
+  "periodic_tail": {
+    "first_tick": 40,
+    "last_tick": 6200,
+    "updates": 78,
+    "period_us": 400000,
+    "imu_events": 35,
+    "imu_phase_tick": {
+      "min": 2,
+      "median": 10,
+      "p99": 19,
+      "max": 19
+    }
+  }
+}

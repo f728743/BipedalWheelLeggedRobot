@@ -1,0 +1,477 @@
+{
+  "events": 29266,
+  "dropped": 0,
+  "total": 29266,
+  "complete_rows": 6400,
+  "ids": {
+    "0x7e1/8/0": 28624,
+    "0x041/8/0": 321,
+    "0x021/8/0": 321
+  },
+  "hb63": 28624,
+  "runs63": {
+    "138": 1,
+    "2": 164,
+    "361": 78
+  },
+  "long_runs63": [
+    {
+      "start_us": 3434224,
+      "duration_us": 38483,
+      "count": 138
+    },
+    {
+      "start_us": 3772195,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 4172176,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 4572156,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 4972136,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 5372118,
+      "duration_us": 100490,
+      "count": 361
+    },
+    {
+      "start_us": 5772096,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 6172077,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 6572057,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 6972038,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 7372017,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 7771998,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 8171979,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 8571958,
+      "duration_us": 100496,
+      "count": 361
+    },
+    {
+      "start_us": 8971939,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 9371918,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 9771899,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 10171880,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 10571859,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 10971840,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 11371820,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 11771801,
+      "duration_us": 100490,
+      "count": 361
+    },
+    {
+      "start_us": 12171780,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 12571761,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 12971742,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 13371721,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 13771702,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 14171683,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 14571662,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 14971643,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 15371622,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 15771603,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 16171584,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 16571563,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 16971544,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 17371523,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 17771505,
+      "duration_us": 100490,
+      "count": 361
+    },
+    {
+      "start_us": 18171486,
+      "duration_us": 100490,
+      "count": 361
+    },
+    {
+      "start_us": 18571464,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 18971447,
+      "duration_us": 100490,
+      "count": 361
+    },
+    {
+      "start_us": 19371424,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 19771406,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 20171385,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 20571366,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 20971347,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 21371326,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 21771307,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 22171286,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 22571267,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 22971248,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 23371228,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 23771208,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 24171188,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 24571169,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 24971148,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 25371129,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 25771110,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 26171089,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 26571070,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 26971051,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 27371031,
+      "duration_us": 100490,
+      "count": 361
+    },
+    {
+      "start_us": 27771011,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 28170990,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 28570971,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 28970950,
+      "duration_us": 100496,
+      "count": 361
+    },
+    {
+      "start_us": 29370931,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 29770912,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 30170891,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 30570872,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 30970852,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 31370832,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 31770814,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 32170793,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 32570774,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 32970753,
+      "duration_us": 100499,
+      "count": 361
+    },
+    {
+      "start_us": 33370734,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 33770713,
+      "duration_us": 100491,
+      "count": 361
+    },
+    {
+      "start_us": 34170694,
+      "duration_us": 100492,
+      "count": 361
+    },
+    {
+      "start_us": 34570675,
+      "duration_us": 100492,
+      "count": 361
+    }
+  ],
+  "invalid_imu_in_complete_rows": 35,
+  "payloads63": {
+    "0000000001000000": 28624
+  },
+  "per_row63": {
+    "140": 1,
+    "2": 164,
+    "9": 21,
+    "18": 1248,
+    "16": 44,
+    "12": 21,
+    "8": 25,
+    "14": 18,
+    "23": 7,
+    "11": 22,
+    "15": 22,
+    "19": 34,
+    "20": 32,
+    "10": 28,
+    "17": 46,
+    "22": 11,
+    "21": 21,
+    "7": 11,
+    "13": 12,
+    "24": 1,
+    "6": 9,
+    "5": 4
+  },
+  "interval63_us": {
+    "min": 243,
+    "median": 278,
+    "p99": 778,
+    "max": 100025
+  },
+  "short_interval63_us": {
+    "min": 243,
+    "median": 278,
+    "p99": 290,
+    "max": 782
+  },
+  "bus_errors": 78,
+  "bus_update_rows": 78,
+  "bus_update_rows_by_hb63": {
+    "9": 9,
+    "8": 7,
+    "11": 16,
+    "10": 15,
+    "12": 15,
+    "13": 9,
+    "14": 6,
+    "15": 1
+  },
+  "bus_update_gap_ticks": {
+    "80": 77
+  },
+  "invalid_imu": 35,
+  "invalid_to_hb63_us": {
+    "min": 0,
+    "median": 0,
+    "p99": 57,
+    "max": 57
+  },
+  "invalid_with_hb63_during_read": 31
+}
