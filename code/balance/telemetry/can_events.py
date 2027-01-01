@@ -10,13 +10,13 @@ from analyze import FRAME, END, analyze, distribution, require
 
 EVENT = struct.Struct('<QIHBB8s')
 FOOTER = struct.Struct('<4sIII')
-CAPACITY = 2048
+CAPACITY = 131072
 
 
 def split(data):
     require(len(data) >= FOOTER.size, 'Короткая запись TC1')
     tag, count, lost, crc = FOOTER.unpack_from(data, len(data)-FOOTER.size)
-    require(tag == b'TCE1' and count <= CAPACITY and (not lost or count == CAPACITY),
+    require(tag == b'TCE1' and count <= CAPACITY and (not lost or count in (2048, CAPACITY)),
             'Некорректный итог TC1')
     require(zlib.crc32(data[:-4]) == crc, 'CRC TC1')
     n = len(data)-FOOTER.size-count*EVENT.size

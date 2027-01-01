@@ -6,7 +6,6 @@
 #include "wire_imu.hpp"
 #include "recorder.hpp"
 #include "can_events.hpp"
-#include <new>
 
 namespace {
 using namespace telemetry;
@@ -15,6 +14,7 @@ Can received{};
 Row* rows;
 Timing* trace;
 Events* events;
+bool collecting=false;
 const uint8_t* payload;
 size_t payloadSize;
 End result{};
@@ -37,7 +37,7 @@ void receiveTask(void*) {
         }
         const auto rx=now();
         portENTER_CRITICAL(&mux);
-        if (events) events->receive(msg.identifier,msg.extd,msg.rtr,msg.data_length_code,msg.data,rx);
+        if (collecting) events->receive(msg.identifier,msg.extd,msg.rtr,msg.data_length_code,msg.data,rx);
         received.receive(msg.identifier,msg.extd,msg.rtr,msg.data_length_code,msg.data,rx);
         portEXIT_CRITICAL(&mux);
     }
@@ -96,13 +96,11 @@ void record(bool baseline,bool withEvents) {
     attempted=true;
     // Одинаковое резервирование в обеих сериях. Короткая трасса во внутренней RAM.
     rows=static_cast<Row*>(ps_malloc(slots*sizeof(Row)+sizeof(End)+(withEvents?extraBytes:0)));
-    if (withEvents) {
-        void* memory=heap_caps_malloc(sizeof(Events),MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT);
-        if (!memory) {
-            Serial.println("ERROR event memory");
-            return;
-        }
-        events=new(memory) Events{};
+    if (withEvents && rows) {
+        auto* buffer=reinterpret_cast<RxEvent*>(reinterpret_cast<uint8_t*>(rows)+slots*sizeof(Row)+sizeof(End));
+        static Events storage(buffer);
+        events=&storage;
+        collecting=true;
     }
     if (baseline) {
         trace=static_cast<Timing*>(heap_caps_calloc(1,slots*sizeof(Timing)+sizeof(uint32_t)+sizeof(End),MALLOC_CAP_INTERNAL|MALLOC_CAP_8BIT));
@@ -136,6 +134,9 @@ void record(bool baseline,bool withEvents) {
         while (now()<due) {}
         recorder.step(origin,sensor,now,snapshot,checksum);
     }
+    portENTER_CRITICAL(&mux);
+    collecting=false;
+    portEXIT_CRITICAL(&mux);
     result=recorder.finish(checksum);
     Wire.end();
     auto* data=trace?reinterpret_cast<uint8_t*>(trace):reinterpret_cast<uint8_t*>(rows);

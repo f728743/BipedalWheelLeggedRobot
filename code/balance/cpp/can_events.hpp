@@ -15,11 +15,12 @@ struct RxEnd {
     uint32_t tag, count, dropped, crc;
 };
 static_assert(sizeof(RxEvent)==24 && sizeof(RxEnd)==16,"TC1");
-constexpr unsigned eventCapacity=2048;
+constexpr unsigned eventCapacity=131072;
 constexpr size_t extraBytes=eventCapacity*sizeof(RxEvent)+sizeof(RxEnd);
 
 struct Events {
-    RxEvent entries[eventCapacity];
+    RxEvent* entries;
+    explicit Events(RxEvent* buffer):entries(buffer) {}
     unsigned count=0, dropped=0, rows=0, saved=0, lost=0;
 
     void receive(uint32_t id,bool extended,bool remote,uint8_t dlc,const uint8_t* data,uint64_t time) {
@@ -40,11 +41,12 @@ struct Events {
         ++rows;
     }
 
-    // Вызывается после последнего среза. Задача RX больше не меняет
-    // сохранённый префикс. Общая CRC связывает события с их записью TL1.
+    // Вызывается после остановки записи событий под блокировкой. Общая CRC связывает события с их записью TL1.
     template<class Checksum>
     size_t append(uint8_t* out,size_t n,Checksum checksum) const {
-        std::memcpy(out+n,entries,saved*sizeof(RxEvent));
+        // Если такты не пропущены, буфер уже стоит сразу за концом TL1.
+        if (out+n!=reinterpret_cast<const uint8_t*>(entries))
+            std::memmove(out+n,entries,saved*sizeof(RxEvent));
         n+=saved*sizeof(RxEvent);
         RxEnd end{0x31454354,saved,lost,0}; // TCE1
         std::memcpy(out+n,&end,sizeof(end)-4);

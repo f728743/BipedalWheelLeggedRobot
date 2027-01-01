@@ -51,7 +51,7 @@ def download(uart, raw, repeat=False, baseline=False, events=False):
         require(header == profile, f'Не получена трасса TB1 {header!r}')
         remaining = TRACE_SIZE
     elif events:
-        match = re.fullmatch(rb'TC1 ([0-9]{1,4}) ([0-9]{1,4})', header)
+        match = re.fullmatch(rb'TC1 ([0-9]{1,4}) ([0-9]{1,6})', header)
         require(blocked and match and int(match[1]) <= SLOTS and int(match[2]) <= CAPACITY,
                 f'Заголовок TC1 {header!r}')
         remaining = int(match[1])*FRAME.size+END.size+int(match[2])*EVENT.size+FOOTER.size

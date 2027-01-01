@@ -95,7 +95,7 @@ class TestTelemetry(unittest.TestCase):
             self.assertEqual((directory/'run.bin').read_bytes()+(directory/'events.bin').read_bytes(), tc)
             self.assertEqual(json.loads((directory/'events.json').read_text())['hb63'], 640)
         full = inspect_events(*split(generate('tc-full')))
-        self.assertEqual((full['events'], full['dropped']), (2048, 5632))
+        self.assertEqual((full['events'], full['dropped']), (131072, 4608))
 
     def test_tc1_recordings(self):
         for trial, count, lost, rows, invalid in [('idle', 640, 0, 6400, 8),
@@ -117,7 +117,8 @@ class TestTelemetry(unittest.TestCase):
                 if op == b'c':
                     reply = b'PASSIVE TC1\n'
                 elif op == b'C':
-                    reply = b'READY TC1\nTC1 6400 1280 BLOCK\n'
+                    count = struct.unpack_from('<I', self.data, len(self.data)-12)[0]
+                    reply = f'READY TC1\nTC1 6400 {count} BLOCK\n'.encode()
                 else:
                     assert op[:1] == b'G'
                     i, = struct.unpack('<H', op[1:])
@@ -128,10 +129,11 @@ class TestTelemetry(unittest.TestCase):
             def read(self, n):
                 return self.buffer.read(n)
 
-        tc = generate('tc')
-        dest = io.BytesIO()
-        download(Blocks(tc), dest, events=True)
-        self.assertEqual(dest.getvalue(), tc)
+        for mode in ('tc', 'tc-full'):
+            tc = generate(mode)
+            dest = io.BytesIO()
+            download(Blocks(tc), dest, events=True)
+            self.assertEqual(dest.getvalue(), tc)
 
     def test_wheels_idle(self):
         for trial, errors, bad, median in [('idle', 0, 3, 495), ('idle-repeat', 80, 44, 245)]:

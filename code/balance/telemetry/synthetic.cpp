@@ -53,7 +53,9 @@ struct Sim {
                 push(63,820);
                 if (tick%80==0) ++can.busErrors;
             }
-            if (mode=="tc-full") events->receive(18,true,true,8,hb,start+1050);
+            if (mode=="tc-full") {
+                for (unsigned j=0;j<21;++j) events->receive(18,true,true,8,hb,start+900+25*j);
+            }
             events->snapshot();
             out=can;
             return start+1520;
@@ -135,10 +137,11 @@ int main(int argc,char** argv) {
         return 0;
     }
     if (!baseline && (mode=="tc" || mode=="tc-full")) {
-        Events events{};
+        std::vector<uint8_t> data(slots*sizeof(Row)+sizeof(End)+extraBytes);
+        Events events(reinterpret_cast<RxEvent*>(data.data()+slots*sizeof(Row)+sizeof(End)));
         End result=run(mode,rows.data(),nullptr,&events);
         const size_t n=result.saved*sizeof(Row);
-        std::vector<uint8_t> data(n+sizeof(result)+extraBytes);
+
         std::memcpy(data.data(),rows.data(),n);
         std::memcpy(data.data()+n,&result,sizeof(result));
         const size_t bytes=events.append(data.data(),n+sizeof(result),checksum);
