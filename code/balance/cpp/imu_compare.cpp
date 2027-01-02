@@ -1,0 +1,120 @@
+// TI1. Только приём RXD через PCNT. Драйвер TWAI и управление приводами отсутствуют.
+#include <Arduino.h>
+#include <esp_rom_crc.h>
+#include "wire_imu.hpp"
+#include "icm.hpp"
+#include "pulse_counter.hpp"
+#include "imu_compare.hpp"
+
+namespace {
+using namespace compare_imu;
+uint8_t* payload;
+bool attempted,txReady;
+char mode;
+uint64_t now() { return esp_timer_get_time(); }
+
+struct SpiSensor {
+    PulseCounter& counter;
+    Pulse& p;
+    bool status(uint8_t& value) {
+        p.before=counter.sample(p.beforeUs);
+        value=icm::readReg(0x2d);
+        return true;
+    }
+    bool burst(int16_t* v) {
+        icm::burst(v);
+        return true; // SPI не даёт подтверждения получения байтов
+    }
+};
+
+bool startSensor(bool spi) {
+    if (!digitalRead(cs) || !digitalRead(ad0)) return false;
+    if (spi) {
+        pinMode(cs,OUTPUT);
+        digitalWrite(cs,HIGH);
+        SPI.begin(scl,ad0,sda,cs);
+        return icm::initSensor();
+    }
+    address=0x69;
+    if (!Wire.begin(sda,scl,400000)) return false;
+    Wire.setTimeOut(5);
+    return Wire.getClock()==400000 && check(0x75,0x47) && init();
+}
+
+void announce() { Serial.printf("TI1 %c BLOCK\n",mode); }
+
+void record(char op) {
+    attempted=true;
+    mode=op;
+    const bool spi=mode=='S';
+    auto* buffer=static_cast<uint8_t*>(ps_malloc(bytes));
+    PulseCounter counter;
+    if (!txReady || !buffer || !counter.begin()) {
+        Serial.println("ERROR TXD/memory/PCNT");
+        return;
+    }
+    if (!startSensor(spi)) {
+        Serial.println("ERROR ICM");
+        return;
+    }
+    Serial.printf("READY TI1 %c\n",mode);
+    Serial.flush();
+    Series series;
+    Header header{0x31304954,spi?icm::clockHz:400000u,slots,0,now()+period}; // TI01
+    std::memcpy(buffer,&header,sizeof(header));
+    for (unsigned i=0;i<slots;++i) {
+        const auto due=header.origin+uint64_t(i)*period;
+        if (now()+2000<due) delay(1);
+        while (now()<due) {}
+        RowData row{};
+        if (spi) {
+            SpiSensor device{counter,row.pulse};
+            series.measure(row,i,due,device,counter,now);
+        } else {
+            PulseSensor<TwoWire,PulseCounter> device{Wire,counter,row.pulse};
+            series.measure(row,i,due,device,counter,now);
+        }
+        std::memcpy(buffer+sizeof(header)+i*sizeof(row),&row,sizeof(row));
+    }
+    if (spi) {
+        icm::transfer(0x11,1); // вернуть доступ I²C перед следующим запуском
+        delay(20);
+        SPI.end();
+        for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
+    } else Wire.end();
+    const auto crc=esp_rom_crc32_le(0,buffer,bytes-4);
+    std::memcpy(buffer+bytes-4,&crc,4);
+    payload=buffer;
+    announce();
+}
+
+void sendBlock() {
+    uint16_t index;
+    if (Serial.readBytes(reinterpret_cast<char*>(&index),2)!=2) return;
+    const size_t offset=size_t(index)*4096;
+    if (offset>=bytes) return;
+    const size_t count=std::min(size_t(4096),bytes-offset);
+    const auto crc=esp_rom_crc32_le(0,payload+offset,count);
+    Serial.write(reinterpret_cast<const uint8_t*>(&index),2);
+    Serial.write(payload+offset,count);
+    Serial.write(reinterpret_cast<const uint8_t*>(&crc),4);
+}
+}
+
+void setup() {
+    for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
+    txReady=gpio_set_level(GPIO_NUM_5,1)==ESP_OK &&
+            gpio_set_direction(GPIO_NUM_5,GPIO_MODE_OUTPUT)==ESP_OK;
+    Serial.begin(921600);
+}
+void loop() {
+    delay(1);
+    const int op=Serial.read();
+    if (op=='?') Serial.println("PASSIVE TI1");
+    if (op=='I' || op=='S') {
+        if (!attempted) record(op);
+        else Serial.println("ERROR already started");
+    }
+    if (op=='D' && payload) announce();
+    if (op=='G' && payload) sendBlock();
+}
