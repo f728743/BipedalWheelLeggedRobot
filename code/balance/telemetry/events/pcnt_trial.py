@@ -12,10 +12,20 @@ from pulses import inspect
 
 HERE = Path(__file__).resolve().parent
 ORDER = ('listen', 'off', 'off', 'listen')
+ROUTING_ORDER = ('off',) * 3
 
 
 def load(path):
     return json.loads(path.read_text())
+
+
+def order_for(root):
+    path = root/'routing.json'
+    if not path.exists():
+        return ORDER
+    meta = load(path)
+    require(meta['layout'] in ('A', 'B') and tuple(meta['order']) == ROUTING_ORDER, 'Условия укладки')
+    return ROUTING_ORDER
 
 
 def measure(folder, mode):
@@ -61,11 +71,13 @@ def record(folder, mode, commit):
         capture(folder, uart, meta, pcnt=mode)
 
 
-def run(root, boards, read_config, commit):
+def run(root, boards, read_config, commit, *, routing=None):
     root.mkdir()
+    if routing:
+        save(root/'routing.json', dict(layout=routing, order=ROUTING_ORDER))
     original = verify(boards, read_config, root, 'initial', 100)
     results = []
-    for i, mode in enumerate(ORDER, 1):
+    for i, mode in enumerate(ROUTING_ORDER if routing else ORDER, 1):
         folder = root/f'{i}-{mode}'
         try:
             record(folder, mode, commit)
@@ -82,11 +94,16 @@ if __name__ == '__main__':
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument('--attended-idle-tp1', metavar='FIRMWARE_COMMIT')
     source.add_argument('--folder', type=Path)
+    parser.add_argument('--routing', choices=('A', 'B'), help='Укладка жгута, три записи без TWAI')
     args = parser.parse_args()
     if args.folder:
-        print(json.dumps([measure(args.folder/f'{i}-{m}', m) for i,m in enumerate(ORDER, 1)], indent=2))
+        if args.routing:
+            parser.error('При разборе укладку читаем из каталога')
+        order = order_for(args.folder)
+        print(json.dumps([measure(args.folder/f'{i}-{m}', m) for i,m in enumerate(order, 1)], indent=2))
     else:
         import odrive
         from odrive.utils import backup_config
         boards = {s: odrive.find_any(serial_number=s, timeout=5) for s in BOARDS}
-        run(HERE/time.strftime('pcnt-%Y%m%d-%H%M%S'), boards, backup_config, args.attended_idle_tp1)
+        run(HERE/time.strftime('pcnt-%Y%m%d-%H%M%S'), boards, backup_config, args.attended_idle_tp1,
+            routing=args.routing)

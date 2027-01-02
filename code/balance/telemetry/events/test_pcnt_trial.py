@@ -11,6 +11,16 @@ IDLE = ROOT.parents[3]/'drive_audit/iq/pair-20270101-204908'
 
 
 class PcntTrial(unittest.TestCase):
+    def test_routing_reference(self):
+        baseline = window(ROOT/'2-off', 'off', routing=True)
+        self.assertEqual(baseline['dense_fixed'], dict(active=1033, failed_active=19,
+                         excluded=11, failed_excluded=0, quiet=0, failed_quiet=0))
+        self.assertEqual((baseline['dense_runs'], baseline['runs_with_failures']), (55, 15))
+        quiet = window(ROOT/'3-off', 'off', routing=True)
+        self.assertEqual((quiet['fixed']['active'], quiet['dense_runs']), (0, 0))
+        with self.assertRaisesRegex(ValueError, 'Несопоставимые условия'):
+            window(ROOT/'1-listen', 'listen', routing=True)
+
     def test_idle(self):
         for serial, (node, _) in BOARDS.items():
             cfg = load(ROOT/f'backup-{node}.json')
@@ -70,11 +80,23 @@ class PcntGuards(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)/'tp1'
 
-    def trial(self, record):
+    def trial(self, record, **kwargs):
         from unittest.mock import patch
         from pcnt_trial import run
         with patch('pcnt_trial.record', side_effect=record), patch('pcnt_trial.measure', return_value={}):
-            run(self.root, self.boards, self.cfg, 'test')
+            run(self.root, self.boards, self.cfg, 'test', **kwargs)
+
+    def test_routing(self):
+        from pcnt_trial import order_for
+        calls = []
+        self.trial(lambda folder, mode, commit: calls.append((folder.name, mode)), routing='B')
+        self.assertEqual(calls, [(f'{i}-off', 'off') for i in range(1, 4)])
+        self.assertEqual(load(self.root/'routing.json')['layout'], 'B')
+        self.assertEqual(order_for(self.root), ('off',)*3)
+        self.assertEqual(order_for(ROOT), ORDER)
+        for i in range(1, 4):
+            for node in (1, 2):
+                self.assertTrue((self.root/f'after{i}-{node}.json').exists())
 
     def test_not_idle(self):
         self.left.axis0.current_state = 8

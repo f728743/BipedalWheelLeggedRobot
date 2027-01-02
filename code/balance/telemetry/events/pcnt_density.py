@@ -3,15 +3,20 @@ from collections import Counter
 import json
 from itertools import groupby
 from pathlib import Path
-import sys
 
-from pcnt_trial import ORDER, measure, load
+from pcnt_trial import order_for, measure, load
 from analyze import FRAME, END, distribution, require
 from pulses import PULSE, delta, unpack
 
 
-def window(folder, mode):
+def window(folder, mode, *, routing=False):
     info = measure(folder, mode)
+    if routing:
+        meta = load(folder/'session.json')
+        require(mode == 'off' and meta['mini_power'] and meta['commit'] == '98b581f'
+                and meta['period_us'] == 5000 and meta['i2c_hz'] == 400000 and
+                meta['pcnt_gpio'] == 4 and meta['edge'] == 'falling' and meta['filter_ns'] == 500,
+                'Несопоставимые условия TP1')
     data = b''.join((folder/name).read_bytes() for name in ('run.bin', 'events.bin', 'pulses.bin'))
     _, trace = unpack(data, mode)
     samples = list(PULSE.iter_unpack(trace))
@@ -23,6 +28,8 @@ def window(folder, mode):
     runs, starts = Counter(), []
     per_count = {}
     bins = {name:Counter() for name in ('quiet', 'short', 'long')}
+    dense = Counter(active=0, failed_active=0, excluded=0, failed_excluded=0, quiet=0, failed_quiet=0)
+    dense_runs = []
     for active, group in groupby(range(len(edges)), key=lambda i: bool(edges[i])):
         ticks = list(group)
         name = 'quiet'
@@ -32,6 +39,7 @@ def window(folder, mode):
             if name == 'long':
                 starts.append(ticks[0])
         counts = bins[name]
+        selected = failed_selected = 0
         for i in ticks:
             p, row = samples[i], rows[i]
             a, b, c = p[3:6]
@@ -48,6 +56,21 @@ def window(folder, mode):
                 kind = 'active' if c != a else 'quiet'
             counts[kind] += 1
             counts['failed_'+kind] += failed
+            if routing and edges[i] in (377, 378):
+                dense[kind] += 1
+                dense['failed_'+kind] += failed
+                if kind == 'active':
+                    selected += 1
+                    failed_selected += failed
+        if selected:
+            dense_runs.append((selected, failed_selected))
+    if routing:
+        require(sum(n for n, _ in dense_runs) == dense['active'] and
+                sum(f for _, f in dense_runs) == dense['failed_active'], 'Серии PCNT')
+        return dict(folder=folder.name, fixed=info['fixed'], actual=info['actual'],
+                    dense_fixed=dense, dense_runs=len(dense_runs),
+                    runs_with_failures=sum(f > 0 for _, f in dense_runs),
+                    last_tick_failed=not bool(rows[-1][73] & 1))
     # Отдельно проверяем переходы счётчика TWAI, в off он недоступен.
     updates = None
     if mode == 'listen':
@@ -74,5 +97,10 @@ def window(folder, mode):
 
 
 if __name__ == '__main__':
-    root = Path(sys.argv[1])
-    print(json.dumps([window(root/f'{i}-{m}', m) for i,m in enumerate(ORDER, 1)], indent=2))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('root', type=Path)
+    parser.add_argument('--routing', action='store_true', help='Только off, срез по 377–378 спадам за период')
+    args = parser.parse_args()
+    print(json.dumps([window(args.root/f'{i}-{m}', m, routing=args.routing)
+                      for i,m in enumerate(order_for(args.root), 1) if not args.routing or m == 'off'], indent=2))
