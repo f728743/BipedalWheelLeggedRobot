@@ -7,6 +7,9 @@
 #include "imu_compare.hpp"
 #ifdef TI1_OFFLINE
 #include "offline_device.hpp"
+#if !ARDUINO_USB_CDC_ON_BOOT || !ARDUINO_USB_MODE
+#error TI1F requires native USB Serial/JTAG
+#endif
 #endif
 
 namespace {
@@ -18,6 +21,7 @@ PulseCounter counter;
 offline::Flash storage;
 offline::Trigger trigger;
 uint8_t* working;
+uint8_t spiIds[3]{};
 #else
 bool attempted;
 #endif
@@ -50,6 +54,9 @@ bool startSensor(bool spi) {
         delay(10);
         uint8_t ids[3];
         for (auto& id : ids) id=icm::readReg(0x75);
+#ifdef TI1_OFFLINE
+        std::memcpy(spiIds,ids,sizeof(ids));
+#endif
         Serial.printf("SPI WHO=%02x,%02x,%02x\n",ids[0],ids[1],ids[2]);
         if (ids[1]!=0x47 || ids[2]!=0x47) return false;
         if (icm::initSensor()) return true;
@@ -126,7 +133,15 @@ void standalone() {
     delay(30);
     for (char op : {'S','I'}) {
         record(op);
-        if (!payload || !offline::save(storage,op,payload,bytes,checksum)) break;
+        if (!payload) {
+            // Сохранить отказ запуска отдельно от валидных окон TI1.
+            const uint8_t failure[8]={'F','A','I','L',uint8_t(op),spiIds[0],spiIds[1],spiIds[2]};
+            if (!storage.write(offline::baseOf(op),failure,sizeof(failure))) break;
+            if (op=='S') {
+                SPI.end();
+                for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
+            } else Wire.end();
+        } else if (!offline::save(storage,op,payload,bytes,checksum)) break;
         payload=nullptr;
         delay(300);
     }
@@ -176,7 +191,13 @@ void loop() {
             mode=op;
             Serial.printf("READY TI1F %c\n",mode);
             announce();
-        } else Serial.println("ERROR no valid log");
+        } else {
+            uint8_t f[8];
+            if (storage.begin() && storage.read(offline::baseOf(op),f,sizeof(f)) &&
+                !std::memcmp(f,"FAIL",4) && f[4]==op)
+                Serial.printf("ERROR init %c SPI WHO=%02x,%02x,%02x\n",op,f[5],f[6],f[7]);
+            else Serial.println("ERROR no valid log");
+        }
     }
     if (trigger.press(millis(),digitalRead(0)==LOW)) standalone();
 #else

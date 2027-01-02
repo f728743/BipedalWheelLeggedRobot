@@ -5,7 +5,8 @@ import subprocess
 import unittest
 import zlib
 
-from imu_compare import HEADER, ROW, SIZE, download, inspect
+from types import SimpleNamespace
+from imu_compare import HEADER, ROW, SIZE, download, esp_port, inspect
 
 GEN = Path(__file__).resolve().parents[1]/'cpp/build/synthetic-compare'
 
@@ -81,6 +82,17 @@ class Comparison(unittest.TestCase):
         self.assertRaises(ValueError, download, Uart(self.data['S']), 'S', offline=True)
         self.assertEqual(download(uart, 'S', offline=True), (self.data['S'], [0]))
         self.assertEqual(download(uart, 'S', True), (self.data['S'], []))
+
+    def test_ports(self):
+        upper = SimpleNamespace(device='/dev/cu.test1', vid=0x303a, pid=0x1001,
+                                serial_number='AC:A7:04:F2:72:40')
+        lower = SimpleNamespace(device='/dev/cu.test2', vid=0x1a86, pid=0x55d3,
+                                serial_number='5C36140830')
+        self.assertIs(esp_port([upper, lower], True), upper)
+        self.assertIs(esp_port([upper, lower], False), lower)
+        self.assertRaises(ValueError, esp_port, [lower], True)
+        upper.serial_number = 'other'
+        self.assertRaises(ValueError, esp_port, [upper], True)
 
     def test_transfer(self):
         uart = Uart(self.data['S'])

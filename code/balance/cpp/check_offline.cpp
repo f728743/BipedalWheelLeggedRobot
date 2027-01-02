@@ -9,7 +9,7 @@ using namespace offline;
 struct Memory {
     std::vector<uint8_t> v;
     int remaining=2;
-    Memory(): v(2*stride,0xff) {}
+    Memory(): v(0x200000,0xff) {}
     size_t size() const { return v.size(); }
     bool read(size_t pos,void* out,size_t n) {
         if (pos+n>size()) return false;
@@ -35,6 +35,9 @@ int main() {
     std::vector<uint8_t> buf(n);
     auto* p=buf.data();
     Memory flash;
+    Memory small;
+    small.v.resize(2*stride);
+    assert(!blank(small,p));
     assert(blank(flash,p));
     flash.v.back()=0;
     assert(!blank(flash,p));
@@ -56,8 +59,10 @@ int main() {
     }
     assert(load(flash,'S',p,n,crc) && p[0]=='S');
     assert(load(flash,'I',p,n,crc) && p[0]=='I');
-    flash.v[30]^=1;
+    for (size_t i=0;i<chunk;++i) assert(flash.v[i]==0xff);
+    for (size_t i=chunk+2*stride;i<flash.size();++i) assert(flash.v[i]==0xff);
+    flash.v[baseOf('S')+30]^=1;
     assert(!load(flash,'S',p,n,crc));
-    flash.v[stride+4]='S';
+    flash.v[baseOf('I')+4]='S';
     assert(!load(flash,'I',p,n,crc));
 }

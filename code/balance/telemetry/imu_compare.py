@@ -17,6 +17,15 @@ ROW = struct.Struct('<3Q4H4BIQ2H12hI')
 SIZE = HEADER.size + SLOTS*ROW.size + 4
 HZ = {'I': 400000, 'S': 4000000}
 ESP = '5C36140830'
+NATIVE = 'AC:A7:04:F2:72:40'
+
+
+def esp_port(ports, offline):
+    identity = (0x303a, 0x1001, NATIVE) if offline else (0x1a86, 0x55d3, ESP)
+    matches = [p for p in ports if p.device.startswith('/dev/cu.') and
+               (p.vid, p.pid, p.serial_number) == identity]
+    require(len(matches) == 1, 'Нужен верхний USB у RGB' if offline else 'Нужен нижний USB у BOOT')
+    return matches[0]
 
 
 def compare(first, final):
@@ -134,14 +143,13 @@ def save(path, obj):
 def record(folder, mode, commit, powered, offline=False):
     import serial
     from serial.tools.list_ports import comports
-    ports = [p.device for p in comports() if p.serial_number == ESP and p.device.startswith('/dev/cu.')]
-    require(len(ports) == 1, 'USB ESP32-S3')
+    port = esp_port(comports(), offline)
     folder.mkdir()
-    save(folder/'session.json', dict(utc=datetime.now(timezone.utc).isoformat(), serial=ESP,
+    save(folder/'session.json', dict(utc=datetime.now(timezone.utc).isoformat(), serial=port.serial_number,
          mode=mode, commit=commit, offline=offline, mini_power=powered, twai=False, period_us=PERIOD, hz=HZ[mode]))
     uart = serial.Serial(None, 921600, timeout=3, write_timeout=2)
     uart.dtr = uart.rts = False
-    uart.port = ports[0]
+    uart.port = port.device
     with uart:
         time.sleep(3)
         print(folder, 'выгрузка' if offline else 'старт', flush=True)

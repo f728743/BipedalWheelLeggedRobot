@@ -1,5 +1,6 @@
 #pragma once
 #include <esp_partition.h>
+#include <esp_ota_ops.h>
 #include "offline_log.hpp"
 
 namespace offline {
@@ -7,14 +8,19 @@ class Flash {
     const esp_partition_t* part=nullptr;
 public:
     bool begin() {
-        part=esp_partition_find_first(ESP_PARTITION_TYPE_DATA,ESP_PARTITION_SUBTYPE_DATA_SPIFFS,"spiffs");
-        return part && !part->encrypted && part->address==0x410000 && part->size==0xbe0000;
+        const auto* running=esp_ota_get_running_partition();
+        const auto* boot=esp_ota_get_boot_partition();
+        part=esp_partition_find_first(ESP_PARTITION_TYPE_APP,ESP_PARTITION_SUBTYPE_APP_OTA_1,"app1");
+        return running && boot && running->address==0x10000 && boot->address==running->address &&
+               running->size==0x200000 && part && !part->encrypted &&
+               part->address==0x210000 && part->size==0x200000;
     }
     size_t size() const { return part->size; }
     bool read(size_t offset,void* data,size_t n) {
         return esp_partition_read(part,offset,data,n)==ESP_OK;
     }
     bool write(size_t offset,const void* data,size_t n) {
+        if (offset<chunk || offset>=chunk+2*stride || n>chunk+2*stride-offset) return false;
         const auto* src=static_cast<const uint8_t*>(data);
         for (size_t pos=0;pos<n;pos+=chunk) {
             if (esp_partition_write(part,offset+pos,src+pos,std::min(chunk,n-pos))!=ESP_OK) return false;
