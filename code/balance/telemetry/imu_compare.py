@@ -95,7 +95,8 @@ def inspect(data, mode, synthetic=False):
                 mean_us=duration/SLOTS, peak_us=peak, groups=groups, events=events)
 
 
-def download(uart, mode, repeat=False, startup=None):
+def download(uart, mode, repeat=False, startup=None, offline=False):
+    profile = b'TI1F' if offline else b'TI1'
     op = mode.encode()
     uart.timeout = 3
     if repeat:
@@ -103,7 +104,7 @@ def download(uart, mode, repeat=False, startup=None):
     else:
         uart.reset_input_buffer()
         uart.write(b'?')
-        require(uart.readline().strip() == b'PASSIVE TI1', 'Нет ответа TI1')
+        require(uart.readline().strip() == b'PASSIVE '+profile, f'Не подтверждён {profile!r}')
         uart.write(op)
         reply = uart.readline().strip()
         for _ in range(6):
@@ -113,7 +114,7 @@ def download(uart, mode, repeat=False, startup=None):
             if not reply.startswith(b'SPI '):
                 break
             reply = uart.readline().strip()
-        require(reply == b'READY TI1 '+op, f'Запуск TI1 {reply!r}')
+        require(reply == b'READY '+profile+b' '+op, f'Запуск TI1 {reply!r}')
         uart.timeout = 40
     reply = uart.readline().strip()
     require(reply == b'TI1 '+op+b' BLOCK', f'Ожидание TI1 {reply!r}')
@@ -130,22 +131,22 @@ def save(path, obj):
         out.write('\n')
 
 
-def record(folder, mode, commit, powered):
+def record(folder, mode, commit, powered, offline=False):
     import serial
     from serial.tools.list_ports import comports
     ports = [p.device for p in comports() if p.serial_number == ESP and p.device.startswith('/dev/cu.')]
     require(len(ports) == 1, 'USB ESP32-S3')
     folder.mkdir()
     save(folder/'session.json', dict(utc=datetime.now(timezone.utc).isoformat(), serial=ESP,
-         mode=mode, commit=commit, mini_power=powered, twai=False, period_us=PERIOD, hz=HZ[mode]))
+         mode=mode, commit=commit, offline=offline, mini_power=powered, twai=False, period_us=PERIOD, hz=HZ[mode]))
     uart = serial.Serial(None, 921600, timeout=3, write_timeout=2)
     uart.dtr = uart.rts = False
     uart.port = ports[0]
     with uart:
         time.sleep(3)
-        print(folder, 'старт', flush=True)
+        print(folder, 'выгрузка' if offline else 'старт', flush=True)
         with (folder/'startup.txt').open('xb') as startup:
-            data, retries = download(uart, mode, startup=startup)
+            data, retries = download(uart, mode, startup=startup, offline=offline)
         (folder/'run.bin').write_bytes(data)
         report = inspect(data, mode)
         save(folder/'report.json', report)
@@ -184,7 +185,14 @@ if __name__ == '__main__':
     action = parser.add_mutually_exclusive_group()
     action.add_argument('--mini-power-off', metavar='COMMIT')
     action.add_argument('--attended-idle', metavar='COMMIT')
+    action.add_argument('--read-offline-control', metavar='COMMIT',
+                        help='Выгрузить TI1F при отключённых батарее и Mini')
     args = parser.parse_args()
+    if args.read_offline_control:
+        args.folder.mkdir()
+        for mode in ('S', 'I'):
+            record(args.folder/mode, mode, args.read_offline_control, False, offline=True)
+        raise SystemExit(0)
     if args.mini_power_off or args.attended_idle:
         run(args.folder, args.mini_power_off or args.attended_idle, bool(args.attended_idle))
     else:

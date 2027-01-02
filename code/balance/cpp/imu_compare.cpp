@@ -5,11 +5,22 @@
 #include "icm.hpp"
 #include "pulse_counter.hpp"
 #include "imu_compare.hpp"
+#ifdef TI1_OFFLINE
+#include "offline_device.hpp"
+#endif
 
 namespace {
 using namespace compare_imu;
 uint8_t* payload;
-bool attempted,txReady;
+bool txReady;
+PulseCounter counter;
+#ifdef TI1_OFFLINE
+offline::Flash storage;
+offline::Trigger trigger;
+uint8_t* working;
+#else
+bool attempted;
+#endif
 char mode;
 uint64_t now() { return esp_timer_get_time(); }
 
@@ -55,15 +66,19 @@ bool startSensor(bool spi) {
 void announce() { Serial.printf("TI1 %c BLOCK\n",mode); }
 
 void record(char op) {
+#ifdef TI1_OFFLINE
+    auto* buffer=working;
+    payload=nullptr;
+#else
     attempted=true;
-    mode=op;
-    const bool spi=mode=='S';
     auto* buffer=static_cast<uint8_t*>(ps_malloc(bytes));
-    PulseCounter counter;
     if (!txReady || !buffer || !counter.begin()) {
         Serial.println("ERROR TXD/memory/PCNT");
         return;
     }
+#endif
+    mode=op;
+    const bool spi=mode=='S';
     if (!startSensor(spi)) {
         Serial.println("ERROR ICM");
         return;
@@ -99,6 +114,27 @@ void record(char op) {
     announce();
 }
 
+#ifdef TI1_OFFLINE
+uint32_t checksum(const uint8_t* data,size_t n) { return esp_rom_crc32_le(0,data,n); }
+void standby() {
+    for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT);
+}
+void standalone() {
+    if (!txReady || !working || !storage.begin() || !offline::blank(storage,working)
+        || !counter.begin()) return;
+    for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
+    delay(30);
+    for (char op : {'S','I'}) {
+        record(op);
+        if (!payload || !offline::save(storage,op,payload,bytes,checksum)) break;
+        payload=nullptr;
+        delay(300);
+    }
+    payload=nullptr;
+    standby();
+}
+#endif
+
 void sendBlock() {
     uint16_t index;
     if (Serial.readBytes(reinterpret_cast<char*>(&index),2)!=2) return;
@@ -113,7 +149,13 @@ void sendBlock() {
 }
 
 void setup() {
+#ifdef TI1_OFFLINE
+    standby();
+    pinMode(0,INPUT_PULLUP);
+    working=static_cast<uint8_t*>(ps_malloc(bytes));
+#else
     for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
+#endif
     txReady=gpio_set_level(GPIO_NUM_5,1)==ESP_OK &&
             gpio_set_direction(GPIO_NUM_5,GPIO_MODE_OUTPUT)==ESP_OK;
     Serial.begin(921600);
@@ -121,11 +163,29 @@ void setup() {
 void loop() {
     delay(1);
     const int op=Serial.read();
+#ifdef TI1_OFFLINE
+    if (op=='?') {
+        trigger.done=true; // в сеансе выгрузки кнопка не запускает измерения
+        Serial.println("PASSIVE TI1F");
+    }
+    if (op=='I' || op=='S') {
+        trigger.done=true;
+        payload=nullptr;
+        if (working && storage.begin() && offline::load(storage,op,working,bytes,checksum)) {
+            payload=working;
+            mode=op;
+            Serial.printf("READY TI1F %c\n",mode);
+            announce();
+        } else Serial.println("ERROR no valid log");
+    }
+    if (trigger.press(millis(),digitalRead(0)==LOW)) standalone();
+#else
     if (op=='?') Serial.println("PASSIVE TI1");
     if (op=='I' || op=='S') {
         if (!attempted) record(op);
         else Serial.println("ERROR already started");
     }
+#endif
     if (op=='D' && payload) announce();
     if (op=='G' && payload) sendBlock();
 }

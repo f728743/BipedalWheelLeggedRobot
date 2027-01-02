@@ -11,7 +11,8 @@ GEN = Path(__file__).resolve().parents[1]/'cpp/build/synthetic-compare'
 
 
 class Uart:
-    def __init__(self, data):
+    def __init__(self, data, offline=False):
+        self.offline = offline
         self.data = data
         self.damage = True
 
@@ -20,7 +21,9 @@ class Uart:
 
     def write(self, command):
         if command == b'?':
-            self.reply = b'PASSIVE TI1\n'
+            self.reply = b'PASSIVE TI1F\n' if self.offline else b'PASSIVE TI1\n'
+        elif command == b'S' and self.offline:
+            self.reply = b'READY TI1F S\nTI1 S BLOCK\n'
         elif command in (b'S', b'D'):
             self.reply = (b'SPI WHO=47,47,47\nREADY TI1 S\n' if command == b'S' else b'') + b'TI1 S BLOCK\n'
         else:
@@ -71,6 +74,13 @@ class Comparison(unittest.TestCase):
             row = data[start+offset*ROW.size:start+(offset+1)*ROW.size]
             d = data[:start+ROW.size]+row+data[start+2*ROW.size:-4]
             self.assertRaises(ValueError, inspect, d+struct.pack('<I', zlib.crc32(d)), 'S', True)
+
+    def test_offline(self):
+        uart = Uart(self.data['S'], True)
+        self.assertRaises(ValueError, download, uart, 'S')
+        self.assertRaises(ValueError, download, Uart(self.data['S']), 'S', offline=True)
+        self.assertEqual(download(uart, 'S', offline=True), (self.data['S'], [0]))
+        self.assertEqual(download(uart, 'S', True), (self.data['S'], []))
 
     def test_transfer(self):
         uart = Uart(self.data['S'])
