@@ -1,0 +1,1294 @@
+{
+  "mode": "I",
+  "synthetic": false,
+  "hz": 400000,
+  "sha256": "a0a20e7e70113eee397e4d7f8009be1d9bc199520767c431aef641454e62f5fe",
+  "edges": 497989,
+  "excluded_periods": 0,
+  "missing": 0,
+  "late": 0,
+  "mean_us": 1289.29859375,
+  "peak_us": 3321,
+  "groups": {
+    "all": {
+      "ticks": 6400,
+      "failed": 31,
+      "compared": 6369,
+      "changed": 2858,
+      "large": 3,
+      "shifts": 0
+    },
+    "actual_quiet": {
+      "ticks": 4893,
+      "failed": 0,
+      "compared": 4893,
+      "changed": 2180,
+      "large": 0,
+      "shifts": 0
+    },
+    "fixed_quiet": {
+      "ticks": 4893,
+      "failed": 0,
+      "compared": 4893,
+      "changed": 2180,
+      "large": 0,
+      "shifts": 0
+    },
+    "initial_quiet": {
+      "ticks": 4990,
+      "failed": 0,
+      "compared": 4990,
+      "changed": 2224,
+      "large": 0,
+      "shifts": 0
+    },
+    "actual_active": {
+      "ticks": 1507,
+      "failed": 31,
+      "compared": 1476,
+      "changed": 678,
+      "large": 3,
+      "shifts": 0
+    },
+    "fixed_active": {
+      "ticks": 1492,
+      "failed": 30,
+      "compared": 1462,
+      "changed": 664,
+      "large": 3,
+      "shifts": 0
+    },
+    "fixed_excluded": {
+      "ticks": 15,
+      "failed": 1,
+      "compared": 14,
+      "changed": 14,
+      "large": 0,
+      "shifts": 0
+    },
+    "initial_active": {
+      "ticks": 1402,
+      "failed": 23,
+      "compared": 1379,
+      "changed": 634,
+      "large": 3,
+      "shifts": 0
+    },
+    "dense_actual_active": {
+      "ticks": 1186,
+      "failed": 27,
+      "compared": 1159,
+      "changed": 534,
+      "large": 2,
+      "shifts": 0
+    },
+    "dense_fixed_active": {
+      "ticks": 1177,
+      "failed": 26,
+      "compared": 1151,
+      "changed": 526,
+      "large": 2,
+      "shifts": 0
+    },
+    "dense_initial_active": {
+      "ticks": 1178,
+      "failed": 19,
+      "compared": 1159,
+      "changed": 534,
+      "large": 2,
+      "shifts": 0
+    },
+    "initial_excluded": {
+      "ticks": 8,
+      "failed": 8,
+      "compared": 0,
+      "changed": 0,
+      "large": 0,
+      "shifts": 0
+    },
+    "dense_initial_excluded": {
+      "ticks": 8,
+      "failed": 8,
+      "compared": 0,
+      "changed": 0,
+      "large": 0,
+      "shifts": 0
+    },
+    "dense_fixed_excluded": {
+      "ticks": 9,
+      "failed": 1,
+      "compared": 8,
+      "changed": 8,
+      "large": 0,
+      "shifts": 0
+    }
+  },
+  "events": [
+    {
+      "tick": 1492,
+      "flags": 144,
+      "reads": 3,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -184,
+        5614,
+        6050,
+        21,
+        0,
+        30
+      ],
+      "last": [
+        -198,
+        5610,
+        6042,
+        23,
+        0,
+        30
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 118,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 1494,
+      "flags": 144,
+      "reads": 3,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -205,
+        5611,
+        6050,
+        17,
+        0,
+        34
+      ],
+      "last": [
+        -200,
+        5615,
+        6058,
+        21,
+        -3,
+        30
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 91,
+      "fixed": 151,
+      "period": 377
+    },
+    {
+      "tick": 1502,
+      "flags": 128,
+      "reads": 1,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 27,
+      "actual": 27,
+      "fixed": 151,
+      "period": 378
+    },
+    {
+      "tick": 1506,
+      "flags": 64,
+      "reads": 0,
+      "status": 0,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": null,
+      "actual": 15,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 1917,
+      "flags": 128,
+      "reads": 1,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 24,
+      "actual": 24,
+      "fixed": 150,
+      "period": 377
+    },
+    {
+      "tick": 1926,
+      "flags": 64,
+      "reads": 0,
+      "status": 0,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": null,
+      "actual": 6,
+      "fixed": 151,
+      "period": 378
+    },
+    {
+      "tick": 1928,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -185,
+        5608,
+        6042,
+        28,
+        4,
+        28
+      ],
+      "last": [
+        -185,
+        5608,
+        6042,
+        28,
+        4,
+        28
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 80,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 1929,
+      "flags": 128,
+      "reads": 1,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 47,
+      "actual": 47,
+      "fixed": 151,
+      "period": 378
+    },
+    {
+      "tick": 2154,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -208,
+        5623,
+        6035,
+        11,
+        6,
+        33
+      ],
+      "last": [
+        -208,
+        5623,
+        6035,
+        11,
+        6,
+        33
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 48,
+      "actual": 62,
+      "fixed": 150,
+      "period": 378
+    },
+    {
+      "tick": 2243,
+      "flags": 272,
+      "reads": 7,
+      "status": 8,
+      "wire": null,
+      "first": [
+        -206,
+        5601,
+        6040,
+        27,
+        -4,
+        24
+      ],
+      "last": [
+        -190,
+        5617,
+        6030,
+        22,
+        -7,
+        21
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 46,
+      "actual": 252,
+      "fixed": null,
+      "period": 378
+    },
+    {
+      "tick": 2472,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -197,
+        5614,
+        6030,
+        21,
+        2,
+        26
+      ],
+      "last": [
+        -197,
+        5614,
+        6030,
+        21,
+        2,
+        26
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 79,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 2567,
+      "flags": 64,
+      "reads": 0,
+      "status": 0,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": null,
+      "actual": 11,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 2647,
+      "flags": 64,
+      "reads": 0,
+      "status": 0,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": null,
+      "actual": 15,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 3036,
+      "flags": 144,
+      "reads": 3,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -192,
+        5627,
+        6030,
+        25,
+        -7,
+        32
+      ],
+      "last": [
+        -187,
+        5624,
+        6024,
+        29,
+        -4,
+        26
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 112,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 3048,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -205,
+        5633,
+        6034,
+        14,
+        8,
+        32
+      ],
+      "last": [
+        -205,
+        5633,
+        6034,
+        14,
+        8,
+        32
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 60,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 3125,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -192,
+        5617,
+        6047,
+        22,
+        -4,
+        34
+      ],
+      "last": [
+        -192,
+        5617,
+        6047,
+        22,
+        -4,
+        34
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 50,
+      "actual": 56,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 3310,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -181,
+        5621,
+        6033,
+        21,
+        -4,
+        28
+      ],
+      "last": [
+        -181,
+        5621,
+        6033,
+        21,
+        -4,
+        28
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 23,
+      "actual": 62,
+      "fixed": 89,
+      "period": 89
+    },
+    {
+      "tick": 3594,
+      "flags": 16,
+      "reads": 3,
+      "status": 8,
+      "wire": null,
+      "first": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "last": [
+        -193,
+        5616,
+        6031,
+        21,
+        -2,
+        32
+      ],
+      "shift_indices": [],
+      "large": true,
+      "initial": 50,
+      "actual": 119,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 3671,
+      "flags": 64,
+      "reads": 0,
+      "status": 0,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": null,
+      "actual": 15,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 3676,
+      "flags": 144,
+      "reads": 3,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -200,
+        5608,
+        6043,
+        18,
+        2,
+        28
+      ],
+      "last": [
+        -198,
+        5607,
+        6036,
+        21,
+        1,
+        34
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 92,
+      "fixed": 152,
+      "period": 377
+    },
+    {
+      "tick": 4002,
+      "flags": 64,
+      "reads": 0,
+      "status": 0,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": null,
+      "actual": 14,
+      "fixed": 151,
+      "period": 377
+    },
+    {
+      "tick": 4316,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -190,
+        5623,
+        6025,
+        29,
+        0,
+        24
+      ],
+      "last": [
+        -190,
+        5623,
+        6025,
+        29,
+        0,
+        24
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 60,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 4317,
+      "flags": 144,
+      "reads": 4,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 4,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -200,
+        5624,
+        6022,
+        15,
+        -4,
+        22
+      ],
+      "last": [
+        -185,
+        5632,
+        6030,
+        17,
+        -10,
+        31
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 124,
+      "fixed": 152,
+      "period": 377
+    },
+    {
+      "tick": 4564,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -186,
+        5610,
+        6028,
+        28,
+        -8,
+        23
+      ],
+      "last": [
+        -186,
+        5610,
+        6028,
+        28,
+        -8,
+        23
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 48,
+      "actual": 60,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 4670,
+      "flags": 128,
+      "reads": 1,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 23,
+      "actual": 23,
+      "fixed": 89,
+      "period": 89
+    },
+    {
+      "tick": 4806,
+      "flags": 64,
+      "reads": 0,
+      "status": 0,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": null,
+      "actual": 13,
+      "fixed": 150,
+      "period": 378
+    },
+    {
+      "tick": 4871,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -202,
+        5610,
+        6041,
+        25,
+        -4,
+        28
+      ],
+      "last": [
+        -202,
+        5610,
+        6041,
+        25,
+        -4,
+        28
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 50,
+      "actual": 84,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 5114,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -198,
+        5614,
+        6032,
+        23,
+        3,
+        24
+      ],
+      "last": [
+        -198,
+        5614,
+        6032,
+        23,
+        3,
+        24
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 59,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 5433,
+      "flags": 16,
+      "reads": 4,
+      "status": 8,
+      "wire": null,
+      "first": [
+        -179,
+        5631,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "last": [
+        -185,
+        5620,
+        6044,
+        17,
+        -3,
+        27
+      ],
+      "shift_indices": [],
+      "large": true,
+      "initial": 49,
+      "actual": 151,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 5675,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -198,
+        5620,
+        6027,
+        14,
+        -4,
+        23
+      ],
+      "last": [
+        -198,
+        5620,
+        6027,
+        14,
+        -4,
+        23
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 49,
+      "actual": 80,
+      "fixed": 152,
+      "period": 378
+    },
+    {
+      "tick": 6073,
+      "flags": 64,
+      "reads": 0,
+      "status": 0,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": null,
+      "actual": 8,
+      "fixed": 148,
+      "period": 378
+    },
+    {
+      "tick": 6170,
+      "flags": 128,
+      "reads": 2,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        -204,
+        5611,
+        6049,
+        14,
+        3,
+        28
+      ],
+      "last": [
+        -204,
+        5611,
+        6049,
+        14,
+        3,
+        28
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 57,
+      "actual": 94,
+      "fixed": 115,
+      "period": 115
+    },
+    {
+      "tick": 6210,
+      "flags": 16,
+      "reads": 3,
+      "status": 8,
+      "wire": null,
+      "first": [
+        -190,
+        5599,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "last": [
+        -190,
+        5615,
+        6034,
+        7,
+        0,
+        25
+      ],
+      "shift_indices": [],
+      "large": true,
+      "initial": 56,
+      "actual": 68,
+      "fixed": 68,
+      "period": 68
+    },
+    {
+      "tick": 6370,
+      "flags": 128,
+      "reads": 1,
+      "status": 8,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      },
+      "first": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 56,
+      "actual": 56,
+      "fixed": 66,
+      "period": 66
+    }
+  ]
+}
