@@ -4,6 +4,13 @@
 #include "offline_log.hpp"
 
 namespace offline {
+#ifdef TI1_IDLE
+constexpr bool idle=true;
+constexpr const char* profile="TI1A";
+#else
+constexpr bool idle=false;
+constexpr const char* profile="TI1F";
+#endif
 class Flash {
     const esp_partition_t* part=nullptr;
 public:
@@ -20,7 +27,7 @@ public:
         return esp_partition_read(part,offset,data,n)==ESP_OK;
     }
     bool write(size_t offset,const void* data,size_t n) {
-        if (offset<chunk || offset>=chunk+2*stride || n>chunk+2*stride-offset) return false;
+        if (!writable(idle,offset,n)) return false;
         const auto* src=static_cast<const uint8_t*>(data);
         for (size_t pos=0;pos<n;pos+=chunk) {
             if (esp_partition_write(part,offset+pos,src+pos,std::min(chunk,n-pos))!=ESP_OK) return false;

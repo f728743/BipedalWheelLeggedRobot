@@ -127,7 +127,7 @@ void standby() {
     for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT);
 }
 void standalone() {
-    if (!txReady || !working || !storage.begin() || !offline::blank(storage,working)
+    if (!txReady || !working || !storage.begin() || !offline::ready(storage,working,bytes,checksum,offline::idle)
         || !counter.begin()) return;
     for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
     delay(30);
@@ -136,12 +136,12 @@ void standalone() {
         if (!payload) {
             // Сохранить отказ запуска отдельно от валидных окон TI1.
             const uint8_t failure[8]={'F','A','I','L',uint8_t(op),spiIds[0],spiIds[1],spiIds[2]};
-            if (!storage.write(offline::baseOf(op),failure,sizeof(failure))) break;
+            if (!storage.write(offline::baseOf(op,offline::idle),failure,sizeof(failure))) break;
             if (op=='S') {
                 SPI.end();
                 for (int pin : {cs,ad0,sda,scl}) pinMode(pin,INPUT_PULLUP);
             } else Wire.end();
-        } else if (!offline::save(storage,op,payload,bytes,checksum)) break;
+        } else if (!offline::save(storage,op,payload,bytes,checksum,offline::idle)) break;
         payload=nullptr;
         delay(300);
     }
@@ -181,19 +181,19 @@ void loop() {
 #ifdef TI1_OFFLINE
     if (op=='?') {
         trigger.done=true; // в сеансе выгрузки кнопка не запускает измерения
-        Serial.println("PASSIVE TI1F");
+        Serial.printf("PASSIVE %s\n",offline::profile);
     }
     if (op=='I' || op=='S') {
         trigger.done=true;
         payload=nullptr;
-        if (working && storage.begin() && offline::load(storage,op,working,bytes,checksum)) {
+        if (working && storage.begin() && offline::load(storage,op,working,bytes,checksum,offline::idle)) {
             payload=working;
             mode=op;
-            Serial.printf("READY TI1F %c\n",mode);
+            Serial.printf("READY %s %c\n",offline::profile,mode);
             announce();
         } else {
             uint8_t f[8];
-            if (storage.begin() && storage.read(offline::baseOf(op),f,sizeof(f)) &&
+            if (storage.begin() && storage.read(offline::baseOf(op,offline::idle),f,sizeof(f)) &&
                 !std::memcmp(f,"FAIL",4) && f[4]==op)
                 Serial.printf("ERROR init %c SPI WHO=%02x,%02x,%02x\n",op,f[5],f[6],f[7]);
             else Serial.println("ERROR no valid log");

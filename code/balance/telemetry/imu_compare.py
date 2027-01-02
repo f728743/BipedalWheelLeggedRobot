@@ -104,8 +104,8 @@ def inspect(data, mode, synthetic=False):
                 mean_us=duration/SLOTS, peak_us=peak, groups=groups, events=events)
 
 
-def download(uart, mode, repeat=False, startup=None, offline=False):
-    profile = b'TI1F' if offline else b'TI1'
+def download(uart, mode, repeat=False, startup=None, offline=False, powered=False):
+    profile = (b'TI1A' if powered else b'TI1F') if offline else b'TI1'
     op = mode.encode()
     uart.timeout = 3
     if repeat:
@@ -154,7 +154,7 @@ def record(folder, mode, commit, powered, offline=False):
         time.sleep(3)
         print(folder, 'выгрузка' if offline else 'старт', flush=True)
         with (folder/'startup.txt').open('xb') as startup:
-            data, retries = download(uart, mode, startup=startup, offline=offline)
+            data, retries = download(uart, mode, startup=startup, offline=offline, powered=powered)
         (folder/'run.bin').write_bytes(data)
         report = inspect(data, mode)
         save(folder/'report.json', report)
@@ -195,11 +195,19 @@ if __name__ == '__main__':
     action.add_argument('--attended-idle', metavar='COMMIT')
     action.add_argument('--read-offline-control', metavar='COMMIT',
                         help='Выгрузить TI1F при отключённых батарее и Mini')
+    action.add_argument('--read-offline-idle', metavar='COMMIT',
+                        help='Выгрузить TI1A после отключения батареи')
     args = parser.parse_args()
-    if args.read_offline_control:
+    if args.read_offline_control or args.read_offline_idle:
         args.folder.mkdir()
+        errors = []
         for mode in ('S', 'I'):
-            record(args.folder/mode, mode, args.read_offline_control, False, offline=True)
+            try:
+                record(args.folder/mode, mode, args.read_offline_control or args.read_offline_idle,
+                       bool(args.read_offline_idle), offline=True)
+            except ValueError as exc:
+                errors.append(f'{mode} {exc}')
+        require(not errors, ', '.join(errors))
         raise SystemExit(0)
     if args.mini_power_off or args.attended_idle:
         run(args.folder, args.mini_power_off or args.attended_idle, bool(args.attended_idle))

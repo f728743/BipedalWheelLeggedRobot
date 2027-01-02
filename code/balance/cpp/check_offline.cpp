@@ -39,6 +39,9 @@ int main() {
     small.v.resize(2*stride);
     assert(!blank(small,p));
     assert(blank(flash,p));
+    assert(!ready(flash,p,n,crc,true));
+    assert(!writable(true,second-1,1) && !writable(false,second-1,2));
+    assert(writable(true,second,2*stride) && !writable(true,second,2*stride+1));
     flash.v.back()=0;
     assert(!blank(flash,p));
     flash.v.back()=0xff;
@@ -61,7 +64,24 @@ int main() {
     assert(load(flash,'I',p,n,crc) && p[0]=='I');
     for (size_t i=0;i<chunk;++i) assert(flash.v[i]==0xff);
     for (size_t i=chunk+2*stride;i<flash.size();++i) assert(flash.v[i]==0xff);
+    assert(ready(flash,p,n,crc,true));
+    assert(!load(flash,'S',p,n,crc,true));
+    auto active=flash;
+    active.v.back()=0;
+    assert(!ready(active,p,n,crc,true));
+    active.v.back()=0xff;
+    for (char mode : {'S','I'}) {
+        std::memset(p,mode+1,n-4);
+        const uint32_t sum=crc(p,n-4);
+        std::memcpy(p+n-4,&sum,4);
+        active.remaining=2;
+        assert(save(active,mode,p,n,crc,true));
+        assert(!ready(active,p,n,crc,true));
+        assert(load(active,mode,p,n,crc,true) && p[0]==mode+1);
+        assert(!std::memcmp(active.v.data(),flash.v.data(),second));
+    }
     flash.v[baseOf('S')+30]^=1;
+    assert(!ready(flash,p,n,crc,true));
     assert(!load(flash,'S',p,n,crc));
     flash.v[baseOf('I')+4]='S';
     assert(!load(flash,'I',p,n,crc));
