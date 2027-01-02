@@ -1,0 +1,23 @@
+{
+  "time": "2027-01-02T20:13:03.482255+03:00",
+  "profile": "TI1A",
+  "port": "/dev/cu.usbmodem101",
+  "serial": "AC:A7:04:F2:72:40",
+  "vid_pid": "303a:1001",
+  "files": {
+    "S": {
+      "reference": "events/ti1a-5v-20270102/logs/S/run.bin",
+      "bytes": 512028,
+      "sha256": "15a1da7dfda0e798498277f799d9a253be1dae5b6115ae5af961fbb6e4d51e96",
+      "equal": true,
+      "retries": []
+    },
+    "I": {
+      "reference": "events/ti1a-5v-20270102/logs/I/run.bin",
+      "bytes": 512028,
+      "sha256": "f5ea8b678da9e9a87cf524ba96e541c67b309f9800aa36269dd9f19042df9ff6",
+      "equal": true,
+      "retries": []
+    }
+  }
+}

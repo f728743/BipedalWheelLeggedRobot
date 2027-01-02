@@ -452,7 +452,8 @@
 <h3>Разъёмы USB-C на ESP32-S3</h3>
 <p>Ориентация как на крупном плане выше. Разъёмы слева, антенна справа.</p>
 <table><thead><tr><th>Разъём</th><th>Ориентир</th><th>Интерфейс</th><th>Назначение в проекте</th><th>VID:PID</th></tr></thead>
-<tbody><tr><td>Верхний</td><td>Возле RGB и 5Vin</td><td>Прямой USB Serial/JTAG</td><td>Загрузчик ESP32-S3, esptool</td><td>303A:1001</td></tr><tr><td>Нижний</td><td>Со стороны BOOT и GPIO19/20</td><td>USB–UART</td><td>Телеметрия UART0, включая TI1</td><td>1A86:55D3</td></tr></tbody></table>
+<tbody><tr><td>Верхний</td><td>Возле RGB и 5Vin</td><td>Прямой USB Serial/JTAG</td><td>Загрузчик ESP32-S3, esptool, чтение TI1F и TI1A</td><td>303A:1001</td></tr><tr><td>Нижний</td><td>Со стороны BOOT и GPIO19/20</td><td>USB–UART</td><td>Телеметрия UART0, включая TI1</td><td>1A86:55D3</td></tr></tbody></table>
+<p>При питании от DC-DC для чтения TI1A через верхний USB возле RGB и 5Vin проверен кабель с разрывом VBUS. Земля остаётся общей. <a href="CAN-IMU.md#проверка-usb-без-vbus">Проверка кабеля</a></p>
 <h3>Распиновка по рабочим скетчам</h3>
 <table>
 <thead>
