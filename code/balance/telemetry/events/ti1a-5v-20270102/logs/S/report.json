@@ -1,0 +1,183 @@
+{
+  "mode": "S",
+  "synthetic": false,
+  "hz": 4000000,
+  "sha256": "15a1da7dfda0e798498277f799d9a253be1dae5b6115ae5af961fbb6e4d51e96",
+  "edges": 442017,
+  "excluded_periods": 0,
+  "missing": 0,
+  "late": 0,
+  "mean_us": 118.158125,
+  "peak_us": 352,
+  "groups": {
+    "all": {
+      "ticks": 6400,
+      "failed": 3,
+      "compared": 6397,
+      "changed": 294,
+      "large": 0,
+      "shifts": 0
+    },
+    "actual_quiet": {
+      "ticks": 5147,
+      "failed": 3,
+      "compared": 5144,
+      "changed": 244,
+      "large": 0,
+      "shifts": 0
+    },
+    "fixed_quiet": {
+      "ticks": 5147,
+      "failed": 3,
+      "compared": 5144,
+      "changed": 244,
+      "large": 0,
+      "shifts": 0
+    },
+    "initial_quiet": {
+      "ticks": 5147,
+      "failed": 3,
+      "compared": 5144,
+      "changed": 244,
+      "large": 0,
+      "shifts": 0
+    },
+    "actual_active": {
+      "ticks": 1253,
+      "failed": 0,
+      "compared": 1253,
+      "changed": 50,
+      "large": 0,
+      "shifts": 0
+    },
+    "fixed_active": {
+      "ticks": 1253,
+      "failed": 0,
+      "compared": 1253,
+      "changed": 50,
+      "large": 0,
+      "shifts": 0
+    },
+    "initial_active": {
+      "ticks": 1253,
+      "failed": 0,
+      "compared": 1253,
+      "changed": 50,
+      "large": 0,
+      "shifts": 0
+    },
+    "dense_actual_active": {
+      "ticks": 1045,
+      "failed": 0,
+      "compared": 1045,
+      "changed": 41,
+      "large": 0,
+      "shifts": 0
+    },
+    "dense_fixed_active": {
+      "ticks": 1045,
+      "failed": 0,
+      "compared": 1045,
+      "changed": 41,
+      "large": 0,
+      "shifts": 0
+    },
+    "dense_initial_active": {
+      "ticks": 1045,
+      "failed": 0,
+      "compared": 1045,
+      "changed": 41,
+      "large": 0,
+      "shifts": 0
+    }
+  },
+  "events": [
+    {
+      "tick": 56,
+      "flags": 260,
+      "reads": 7,
+      "status": 8,
+      "wire": null,
+      "first": [
+        -2086,
+        5933,
+        9462,
+        2810,
+        1396,
+        -171
+      ],
+      "last": [
+        -2086,
+        5933,
+        9462,
+        2810,
+        1396,
+        -171
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 0,
+      "actual": 0,
+      "fixed": 0,
+      "period": 0
+    },
+    {
+      "tick": 57,
+      "flags": 260,
+      "reads": 7,
+      "status": 8,
+      "wire": null,
+      "first": [
+        92,
+        2022,
+        5323,
+        985,
+        -865,
+        28
+      ],
+      "last": [
+        92,
+        2022,
+        5323,
+        985,
+        -865,
+        28
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 0,
+      "actual": 0,
+      "fixed": 0,
+      "period": 0
+    },
+    {
+      "tick": 58,
+      "flags": 260,
+      "reads": 7,
+      "status": 8,
+      "wire": null,
+      "first": [
+        885,
+        4409,
+        3726,
+        -1150,
+        -600,
+        109
+      ],
+      "last": [
+        885,
+        4409,
+        3726,
+        -1150,
+        -600,
+        109
+      ],
+      "shift_indices": [],
+      "large": false,
+      "initial": 0,
+      "actual": 0,
+      "fixed": 0,
+      "period": 0
+    }
+  ]
+}

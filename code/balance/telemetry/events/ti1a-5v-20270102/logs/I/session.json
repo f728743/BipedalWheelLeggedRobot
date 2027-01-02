@@ -1,0 +1,11 @@
+{
+  "utc": "2027-01-02T16:40:10.970149+00:00",
+  "serial": "AC:A7:04:F2:72:40",
+  "mode": "I",
+  "commit": "5d88391",
+  "offline": true,
+  "mini_power": true,
+  "twai": false,
+  "period_us": 5000,
+  "hz": 400000
+}
