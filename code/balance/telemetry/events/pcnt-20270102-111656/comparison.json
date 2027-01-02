@@ -1,0 +1,92 @@
+[
+  {
+    "folder": "1-off",
+    "fixed": {
+      "active": 124,
+      "failed_active": 5,
+      "quiet": 6275,
+      "failed_quiet": 0,
+      "excluded": 1,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 124,
+      "failed_active": 5,
+      "quiet": 6276,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "dense_fixed": {
+      "active": 0,
+      "failed_active": 0,
+      "excluded": 0,
+      "failed_excluded": 0,
+      "quiet": 0,
+      "failed_quiet": 0
+    },
+    "dense_runs": 0,
+    "runs_with_failures": 0,
+    "last_tick_failed": false
+  },
+  {
+    "folder": "2-off",
+    "fixed": {
+      "active": 808,
+      "failed_active": 19,
+      "quiet": 5573,
+      "failed_quiet": 0,
+      "excluded": 19,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 665,
+      "failed_active": 19,
+      "quiet": 5735,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "dense_fixed": {
+      "active": 518,
+      "failed_active": 17,
+      "excluded": 12,
+      "failed_excluded": 0,
+      "quiet": 0,
+      "failed_quiet": 0
+    },
+    "dense_runs": 27,
+    "runs_with_failures": 13,
+    "last_tick_failed": false
+  },
+  {
+    "folder": "3-off",
+    "fixed": {
+      "active": 549,
+      "failed_active": 23,
+      "quiet": 5836,
+      "failed_quiet": 0,
+      "excluded": 15,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 563,
+      "failed_active": 23,
+      "quiet": 5837,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "dense_fixed": {
+      "active": 350,
+      "failed_active": 14,
+      "excluded": 12,
+      "failed_excluded": 0,
+      "quiet": 0,
+      "failed_quiet": 0
+    },
+    "dense_runs": 20,
+    "runs_with_failures": 8,
+    "last_tick_failed": false
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "events": 0,
+  "dropped": 0,
+  "total": 0,
+  "complete_rows": 6400,
+  "ids": {},
+  "hb63": 0,
+  "runs63": {},
+  "long_runs63": [],
+  "invalid_imu_in_complete_rows": 23,
+  "payloads63": {},
+  "per_row63": {},
+  "interval63_us": null,
+  "short_interval63_us": null,
+  "bus_errors": 0,
+  "bus_update_rows": 0,
+  "bus_update_rows_by_hb63": {},
+  "bus_update_gap_ticks": {},
+  "invalid_imu": 23,
+  "invalid_to_hb63_us": null,
+  "invalid_with_hb63_during_read": 0
+}
