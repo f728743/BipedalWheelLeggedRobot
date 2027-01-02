@@ -28,12 +28,23 @@ struct SpiSensor {
 };
 
 bool startSensor(bool spi) {
-    if (!digitalRead(cs) || !digitalRead(ad0)) return false;
+    if (!digitalRead(cs) || !digitalRead(ad0)) {
+        Serial.printf("ERROR pins CS=%d AD0=%d\n",digitalRead(cs),digitalRead(ad0));
+        return false;
+    }
     if (spi) {
         pinMode(cs,OUTPUT);
         digitalWrite(cs,HIGH);
         SPI.begin(scl,ad0,sda,cs);
-        return icm::initSensor();
+        delay(10);
+        uint8_t ids[3];
+        for (auto& id : ids) id=icm::readReg(0x75);
+        Serial.printf("SPI WHO=%02x,%02x,%02x\n",ids[0],ids[1],ids[2]);
+        if (ids[1]!=0x47 || ids[2]!=0x47) return false;
+        if (icm::initSensor()) return true;
+        for (uint8_t reg : {0x75,0x4f,0x50,0x4e})
+            Serial.printf("SPI recheck %02x=%02x\n",reg,icm::readReg(reg));
+        return false;
     }
     address=0x69;
     if (!Wire.begin(sda,scl,400000)) return false;

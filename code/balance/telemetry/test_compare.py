@@ -22,7 +22,7 @@ class Uart:
         if command == b'?':
             self.reply = b'PASSIVE TI1\n'
         elif command in (b'S', b'D'):
-            self.reply = (b'READY TI1 S\n' if command == b'S' else b'') + b'TI1 S BLOCK\n'
+            self.reply = (b'SPI WHO=47,47,47\nREADY TI1 S\n' if command == b'S' else b'') + b'TI1 S BLOCK\n'
         else:
             assert command[:1] == b'G'
             offset = int.from_bytes(command[1:], 'little')*4096

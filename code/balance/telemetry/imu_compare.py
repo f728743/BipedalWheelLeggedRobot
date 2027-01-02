@@ -95,7 +95,7 @@ def inspect(data, mode, synthetic=False):
                 mean_us=duration/SLOTS, peak_us=peak, groups=groups, events=events)
 
 
-def download(uart, mode, repeat=False):
+def download(uart, mode, repeat=False, startup=None):
     op = mode.encode()
     uart.timeout = 3
     if repeat:
@@ -106,6 +106,13 @@ def download(uart, mode, repeat=False):
         require(uart.readline().strip() == b'PASSIVE TI1', 'Нет ответа TI1')
         uart.write(op)
         reply = uart.readline().strip()
+        for _ in range(6):
+            if startup is not None:
+                startup.write(reply+b'\n')
+                startup.flush()
+            if not reply.startswith(b'SPI '):
+                break
+            reply = uart.readline().strip()
         require(reply == b'READY TI1 '+op, f'Запуск TI1 {reply!r}')
         uart.timeout = 40
     reply = uart.readline().strip()
@@ -137,7 +144,8 @@ def record(folder, mode, commit, powered):
     with uart:
         time.sleep(3)
         print(folder, 'старт', flush=True)
-        data, retries = download(uart, mode)
+        with (folder/'startup.txt').open('xb') as startup:
+            data, retries = download(uart, mode, startup=startup)
         (folder/'run.bin').write_bytes(data)
         report = inspect(data, mode)
         save(folder/'report.json', report)
