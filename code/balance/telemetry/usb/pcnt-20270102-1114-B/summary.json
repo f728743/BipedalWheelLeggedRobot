@@ -1,0 +1,54 @@
+{
+  "off": {
+    "excluded_fixed": [
+      {
+        "tick": 0,
+        "before_us": 55,
+        "end_us": 2003
+      }
+    ],
+    "commit": "98b581f",
+    "saved": 6400,
+    "invalid_imu": 0,
+    "raw_pcnt_range": [
+      0,
+      0
+    ],
+    "pcnt_samples": 19200,
+    "dt_us": {
+      "min": 4984,
+      "median": 5000,
+      "p99": 5000,
+      "max": 5000
+    },
+    "read_us": {
+      "min": 1102,
+      "median": 1104,
+      "p99": 1563,
+      "max": 1569
+    },
+    "tl1_peak_us": 1641,
+    "window_end_us": {
+      "min": 2002,
+      "median": 2002,
+      "p99": 2004,
+      "max": 2006
+    },
+    "before_us": {
+      "min": 7,
+      "median": 7,
+      "p99": 8,
+      "max": 55
+    },
+    "mean_y_g": 0.6591302490234375,
+    "bursts": {
+      "2": 3509,
+      "3": 2891
+    },
+    "faults": 786,
+    "first_tick": 0,
+    "zero_faults": [
+      399
+    ]
+  }
+}
