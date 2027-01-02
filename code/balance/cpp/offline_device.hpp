@@ -8,7 +8,7 @@ class Flash {
 public:
     bool begin() {
         part=esp_partition_find_first(ESP_PARTITION_TYPE_DATA,ESP_PARTITION_SUBTYPE_DATA_SPIFFS,"spiffs");
-        return part && !part->encrypted && part->address==0xc90000 && part->size==0x360000;
+        return part && !part->encrypted && part->address==0x410000 && part->size==0xbe0000;
     }
     size_t size() const { return part->size; }
     bool read(size_t offset,void* data,size_t n) {
