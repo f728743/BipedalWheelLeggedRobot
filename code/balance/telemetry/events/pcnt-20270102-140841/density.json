@@ -1,0 +1,633 @@
+[
+  {
+    "mode": "off",
+    "bus_updates": null,
+    "per_count": {
+      "0": {
+        "ticks": 6079,
+        "failed": 0
+      },
+      "89": {
+        "ticks": 320,
+        "failed": 0
+      }
+    },
+    "runs": {
+      "1": 320
+    },
+    "long_start_gap_ticks": {},
+    "by_run": {
+      "quiet": {
+        "ticks": 6079,
+        "edges": 0,
+        "failed": 0,
+        "excluded": 1,
+        "failed_excluded": 0,
+        "quiet": 6078,
+        "failed_quiet": 0
+      },
+      "short": {
+        "ticks": 320,
+        "edges": 28480,
+        "failed": 0,
+        "quiet": 110,
+        "failed_quiet": 0,
+        "active": 209,
+        "failed_active": 0,
+        "excluded": 1,
+        "failed_excluded": 0
+      },
+      "long": {}
+    },
+    "last_tick_failed": false,
+    "wire": [],
+    "failed_read_us": null,
+    "mean_y_g": 0.6870834350585937
+  },
+  {
+    "mode": "off",
+    "bus_updates": null,
+    "per_count": {
+      "0": {
+        "ticks": 5300,
+        "failed": 0
+      },
+      "89": {
+        "ticks": 239,
+        "failed": 0
+      },
+      "138": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "139": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "141": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "143": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "144": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "146": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "147": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "148": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "150": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "152": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "154": {
+        "ticks": 4,
+        "failed": 0
+      },
+      "155": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "157": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "158": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "160": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "161": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "163": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "164": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "166": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "167": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "169": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "170": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "172": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "174": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "175": {
+        "ticks": 4,
+        "failed": 0
+      },
+      "177": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "179": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "180": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "181": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "183": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "185": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "186": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "188": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "195": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "334": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "336": {
+        "ticks": 1,
+        "failed": 1
+      },
+      "337": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "338": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "340": {
+        "ticks": 4,
+        "failed": 0
+      },
+      "341": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "344": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "345": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "347": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "348": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "350": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "351": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "352": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "354": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "356": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "357": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "358": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "360": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "361": {
+        "ticks": 4,
+        "failed": 0
+      },
+      "362": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "364": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "366": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "367": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "368": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "370": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "371": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "373": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "375": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "376": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "377": {
+        "ticks": 233,
+        "failed": 0
+      },
+      "378": {
+        "ticks": 544,
+        "failed": 15
+      },
+      "379": {
+        "ticks": 3,
+        "failed": 2
+      },
+      "380": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "381": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "382": {
+        "ticks": 2,
+        "failed": 0
+      },
+      "387": {
+        "ticks": 1,
+        "failed": 0
+      }
+    },
+    "runs": {
+      "1": 239,
+      "21": 39,
+      "41": 1
+    },
+    "long_start_gap_ticks": {
+      "100": 1,
+      "80": 38
+    },
+    "by_run": {
+      "quiet": {
+        "ticks": 5300,
+        "edges": 0,
+        "failed": 0,
+        "excluded": 1,
+        "failed_excluded": 0,
+        "quiet": 5299,
+        "failed_quiet": 0
+      },
+      "short": {
+        "ticks": 239,
+        "edges": 21271,
+        "failed": 0,
+        "active": 236,
+        "failed_active": 0,
+        "excluded": 3,
+        "failed_excluded": 0
+      },
+      "long": {
+        "ticks": 860,
+        "edges": 315480,
+        "failed": 18,
+        "active": 855,
+        "failed_active": 18,
+        "excluded": 5,
+        "failed_excluded": 0
+      }
+    },
+    "last_tick_failed": false,
+    "wire": [
+      {
+        "reg": "0x1f",
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12,
+        "count": 15
+      },
+      {
+        "reg": "0x2d",
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1,
+        "count": 3
+      }
+    ],
+    "failed_read_us": {
+      "min": 131,
+      "median": 818,
+      "p99": 1531,
+      "max": 1531
+    },
+    "mean_y_g": 0.6882330322265625
+  },
+  {
+    "mode": "off",
+    "bus_updates": null,
+    "per_count": {
+      "0": {
+        "ticks": 5680,
+        "failed": 0
+      },
+      "89": {
+        "ticks": 278,
+        "failed": 0
+      },
+      "207": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "209": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "211": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "212": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "214": {
+        "ticks": 3,
+        "failed": 0
+      },
+      "215": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "217": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "219": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "221": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "223": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "224": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "226": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "228": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "230": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "231": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "233": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "235": {
+        "ticks": 3,
+        "failed": 0
+      },
+      "283": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "285": {
+        "ticks": 1,
+        "failed": 1
+      },
+      "286": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "289": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "290": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "292": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "293": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "295": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "297": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "299": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "301": {
+        "ticks": 3,
+        "failed": 0
+      },
+      "302": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "304": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "306": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "307": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "309": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "311": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "313": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "314": {
+        "ticks": 1,
+        "failed": 0
+      },
+      "377": {
+        "ticks": 116,
+        "failed": 0
+      },
+      "378": {
+        "ticks": 283,
+        "failed": 8
+      }
+    },
+    "runs": {
+      "1": 278,
+      "21": 21
+    },
+    "long_start_gap_ticks": {
+      "80": 20
+    },
+    "by_run": {
+      "quiet": {
+        "ticks": 5680,
+        "edges": 0,
+        "failed": 0,
+        "excluded": 1,
+        "failed_excluded": 0,
+        "quiet": 5679,
+        "failed_quiet": 0
+      },
+      "short": {
+        "ticks": 278,
+        "edges": 24742,
+        "failed": 0,
+        "quiet": 44,
+        "failed_quiet": 0,
+        "active": 231,
+        "failed_active": 0,
+        "excluded": 3,
+        "failed_excluded": 0
+      },
+      "long": {
+        "ticks": 441,
+        "edges": 161637,
+        "failed": 9,
+        "quiet": 21,
+        "failed_quiet": 0,
+        "active": 414,
+        "failed_active": 9,
+        "excluded": 6,
+        "failed_excluded": 0
+      }
+    },
+    "last_tick_failed": false,
+    "wire": [
+      {
+        "reg": "0x1f",
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12,
+        "count": 8
+      },
+      {
+        "reg": "0x2d",
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1,
+        "count": 1
+      }
+    ],
+    "failed_read_us": {
+      "min": 193,
+      "median": 639,
+      "p99": 1537,
+      "max": 1537
+    },
+    "mean_y_g": 0.6853182983398437
+  }
+]

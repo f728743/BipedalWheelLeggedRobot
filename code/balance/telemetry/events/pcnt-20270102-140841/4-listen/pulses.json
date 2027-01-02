@@ -1,0 +1,49 @@
+{
+  "twai": "listen",
+  "fixed": {
+    "active": 91,
+    "failed_active": 0,
+    "quiet": 6308,
+    "failed_quiet": 0,
+    "excluded": 1,
+    "failed_excluded": 0
+  },
+  "actual": {
+    "active": 2,
+    "failed_active": 0,
+    "quiet": 6398,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "period": {
+    "active": 320,
+    "failed_active": 0,
+    "quiet": 6079,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "missing_samples": 0,
+  "wraps": 0,
+  "periods": 6399,
+  "excluded_periods": 0,
+  "edges": 28480,
+  "active_periods": 320,
+  "longest_active_run": 1,
+  "edges_per_period": {
+    "min": 0,
+    "median": 0,
+    "p99": 89,
+    "max": 89
+  },
+  "window_end_us": {
+    "min": 2002,
+    "median": 2003,
+    "p99": 2006,
+    "max": 2037
+  },
+  "wire_stages": {},
+  "invalid_imu": 0,
+  "failures": []
+}

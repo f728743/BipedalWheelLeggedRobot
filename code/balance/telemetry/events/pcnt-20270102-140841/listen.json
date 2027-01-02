@@ -1,0 +1,47 @@
+{
+  "mode": "listen",
+  "saved": 6400,
+  "late": 0,
+  "peak_us": 1938,
+  "heartbeat": {
+    "1": 320,
+    "2": 320,
+    "63": 640
+  },
+  "bus_errors": 0,
+  "edges": 28480,
+  "active_periods": 320,
+  "longest_active_run": 1,
+  "edges_per_period": {
+    "min": 0,
+    "median": 0,
+    "p99": 89,
+    "max": 89
+  },
+  "invalid_imu": 0,
+  "wire_stages": {},
+  "fixed": {
+    "active": 91,
+    "failed_active": 0,
+    "quiet": 6308,
+    "failed_quiet": 0,
+    "excluded": 1,
+    "failed_excluded": 0
+  },
+  "actual": {
+    "active": 2,
+    "failed_active": 0,
+    "quiet": 6398,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "period": {
+    "active": 320,
+    "failed_active": 0,
+    "quiet": 6079,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  }
+}

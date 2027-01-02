@@ -1,0 +1,304 @@
+{
+  "twai": "off",
+  "fixed": {
+    "active": 1091,
+    "failed_active": 18,
+    "quiet": 5300,
+    "failed_quiet": 0,
+    "excluded": 9,
+    "failed_excluded": 0
+  },
+  "actual": {
+    "active": 1056,
+    "failed_active": 18,
+    "quiet": 5344,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "period": {
+    "active": 1099,
+    "failed_active": 18,
+    "quiet": 5300,
+    "failed_quiet": 0,
+    "excluded": 0,
+    "failed_excluded": 0
+  },
+  "missing_samples": 0,
+  "wraps": 11,
+  "periods": 6399,
+  "excluded_periods": 0,
+  "edges": 336751,
+  "active_periods": 1099,
+  "longest_active_run": 41,
+  "edges_per_period": {
+    "min": 0,
+    "median": 0,
+    "p99": 378,
+    "max": 387
+  },
+  "window_end_us": {
+    "min": 2002,
+    "median": 2003,
+    "p99": 2005,
+    "max": 2498
+  },
+  "wire_stages": {
+    "requestFrom": 18
+  },
+  "invalid_imu": 18,
+  "failures": [
+    {
+      "tick": 3227,
+      "flags": 128,
+      "read_us": 851,
+      "fixed_edges": 151,
+      "actual_edges": 64,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 3230,
+      "flags": 144,
+      "read_us": 1531,
+      "fixed_edges": 151,
+      "actual_edges": 117,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 3308,
+      "flags": 144,
+      "read_us": 1221,
+      "fixed_edges": 151,
+      "actual_edges": 90,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 3386,
+      "flags": 144,
+      "read_us": 1270,
+      "fixed_edges": 109,
+      "actual_edges": 51,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 3641,
+      "flags": 144,
+      "read_us": 1221,
+      "fixed_edges": 152,
+      "actual_edges": 89,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 3878,
+      "flags": 64,
+      "read_us": 131,
+      "fixed_edges": 148,
+      "actual_edges": 9,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      }
+    },
+    {
+      "tick": 4442,
+      "flags": 128,
+      "read_us": 769,
+      "fixed_edges": 152,
+      "actual_edges": 57,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 4753,
+      "flags": 128,
+      "read_us": 370,
+      "fixed_edges": 152,
+      "actual_edges": 27,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 5079,
+      "flags": 64,
+      "read_us": 201,
+      "fixed_edges": 149,
+      "actual_edges": 14,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      }
+    },
+    {
+      "tick": 5083,
+      "flags": 128,
+      "read_us": 818,
+      "fixed_edges": 150,
+      "actual_edges": 61,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 5390,
+      "flags": 128,
+      "read_us": 321,
+      "fixed_edges": 152,
+      "actual_edges": 25,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 5470,
+      "flags": 128,
+      "read_us": 1077,
+      "fixed_edges": 151,
+      "actual_edges": 80,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 6026,
+      "flags": 128,
+      "read_us": 818,
+      "fixed_edges": 151,
+      "actual_edges": 60,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 6031,
+      "flags": 128,
+      "read_us": 769,
+      "fixed_edges": 151,
+      "actual_edges": 57,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 2,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 6110,
+      "flags": 144,
+      "read_us": 1271,
+      "fixed_edges": 151,
+      "actual_edges": 94,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 6202,
+      "flags": 144,
+      "read_us": 1531,
+      "fixed_edges": 152,
+      "actual_edges": 113,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 3,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 6204,
+      "flags": 128,
+      "read_us": 322,
+      "fixed_edges": 151,
+      "actual_edges": 24,
+      "wire": {
+        "register": "0x1f",
+        "attempt": 1,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 12
+      }
+    },
+    {
+      "tick": 6271,
+      "flags": 64,
+      "read_us": 205,
+      "fixed_edges": 149,
+      "actual_edges": 15,
+      "wire": {
+        "register": "0x2d",
+        "attempt": 0,
+        "stage": "requestFrom",
+        "result": 0,
+        "expected": 1
+      }
+    }
+  ]
+}

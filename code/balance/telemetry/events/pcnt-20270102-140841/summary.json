@@ -1,0 +1,135 @@
+[
+  {
+    "mode": "off",
+    "saved": 6400,
+    "late": 0,
+    "peak_us": 2491,
+    "heartbeat": null,
+    "bus_errors": null,
+    "edges": 28480,
+    "active_periods": 320,
+    "longest_active_run": 1,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 89,
+      "max": 89
+    },
+    "invalid_imu": 0,
+    "wire_stages": {},
+    "fixed": {
+      "active": 209,
+      "failed_active": 0,
+      "quiet": 6189,
+      "failed_quiet": 0,
+      "excluded": 2,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 47,
+      "failed_active": 0,
+      "quiet": 6353,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 320,
+      "failed_active": 0,
+      "quiet": 6079,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    }
+  },
+  {
+    "mode": "off",
+    "saved": 6400,
+    "late": 0,
+    "peak_us": 2490,
+    "heartbeat": null,
+    "bus_errors": null,
+    "edges": 336751,
+    "active_periods": 1099,
+    "longest_active_run": 41,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 378,
+      "max": 387
+    },
+    "invalid_imu": 18,
+    "wire_stages": {
+      "requestFrom": 18
+    },
+    "fixed": {
+      "active": 1091,
+      "failed_active": 18,
+      "quiet": 5300,
+      "failed_quiet": 0,
+      "excluded": 9,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 1056,
+      "failed_active": 18,
+      "quiet": 5344,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 1099,
+      "failed_active": 18,
+      "quiet": 5300,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    }
+  },
+  {
+    "mode": "off",
+    "saved": 6400,
+    "late": 0,
+    "peak_us": 3379,
+    "heartbeat": null,
+    "bus_errors": null,
+    "edges": 186379,
+    "active_periods": 719,
+    "longest_active_run": 21,
+    "edges_per_period": {
+      "min": 0,
+      "median": 0,
+      "p99": 378,
+      "max": 378
+    },
+    "invalid_imu": 9,
+    "wire_stages": {
+      "requestFrom": 9
+    },
+    "fixed": {
+      "active": 645,
+      "failed_active": 9,
+      "quiet": 5745,
+      "failed_quiet": 0,
+      "excluded": 10,
+      "failed_excluded": 0
+    },
+    "actual": {
+      "active": 510,
+      "failed_active": 9,
+      "quiet": 5890,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    },
+    "period": {
+      "active": 719,
+      "failed_active": 9,
+      "quiet": 5680,
+      "failed_quiet": 0,
+      "excluded": 0,
+      "failed_excluded": 0
+    }
+  }
+]
