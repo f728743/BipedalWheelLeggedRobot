@@ -1,0 +1,47 @@
+{
+  "mode": "I",
+  "synthetic": false,
+  "hz": 400000,
+  "sha256": "7cea8168bebb5fe55d5c25836d171ab4e664900524f0f81e9ad51b8c5c46b968",
+  "edges": 0,
+  "excluded_periods": 0,
+  "missing": 0,
+  "late": 0,
+  "mean_us": 1287.5978125,
+  "peak_us": 1642,
+  "groups": {
+    "all": {
+      "ticks": 6400,
+      "failed": 0,
+      "compared": 6400,
+      "changed": 2857,
+      "large": 0,
+      "shifts": 0
+    },
+    "actual_quiet": {
+      "ticks": 6400,
+      "failed": 0,
+      "compared": 6400,
+      "changed": 2857,
+      "large": 0,
+      "shifts": 0
+    },
+    "fixed_quiet": {
+      "ticks": 6400,
+      "failed": 0,
+      "compared": 6400,
+      "changed": 2857,
+      "large": 0,
+      "shifts": 0
+    },
+    "initial_quiet": {
+      "ticks": 6400,
+      "failed": 0,
+      "compared": 6400,
+      "changed": 2857,
+      "large": 0,
+      "shifts": 0
+    }
+  },
+  "events": []
+}

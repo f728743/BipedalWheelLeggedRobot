@@ -1,0 +1,2 @@
+SPI WHO=ff,ff,ff
+ERROR ICM

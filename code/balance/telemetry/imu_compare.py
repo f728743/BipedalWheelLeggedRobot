@@ -168,7 +168,8 @@ def run(root, commit, powered):
         from odrive.utils import backup_config
         boards = {s: odrive.find_any(serial_number=s, timeout=5) for s in BOARDS}
         original = verify(boards, backup_config, root, 'initial', 100)
-    for mode in HZ:
+    # На стенде SPI после I²C возвращал ff. Начинать с холодного старта IMU.
+    for mode in ('S', 'I'):
         try:
             record(root/mode, mode, commit, powered)
         finally:
