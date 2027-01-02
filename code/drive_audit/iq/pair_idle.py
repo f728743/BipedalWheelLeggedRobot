@@ -34,6 +34,7 @@ def release(boards, read_config, folder):
             out.write('\n')
 
     def check(stage, expected):
+        failed = []
         for serial, (node, _) in BOARDS.items():
             b = boards[serial]
             if b is None or b.serial_number != int(serial, 16):
@@ -48,7 +49,10 @@ def release(boards, read_config, folder):
             print(stage, row, flush=True)
             if (row['node'] != node or row['state'] != expected[node-1] or
                     any(row['errors']) or row['input_vel'] or row['input_torque']):
-                raise ValueError(f'ID {node}: проверить состояние и ошибки')
+                failed.append(str(node))
+        # Сохранить оба последовательных чтения до выхода, не посылая команд.
+        if failed:
+            raise ValueError(f'ID {", ".join(failed)}: проверить состояние и ошибки')
 
     save('session.json', dict(date=datetime.now().astimezone().isoformat()))
     check('initial', (8, 8))

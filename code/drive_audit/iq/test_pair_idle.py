@@ -1,6 +1,7 @@
 """Имитаторы двух осей, без USB."""
 from contextlib import redirect_stdout
 import io
+import json
 from pathlib import Path
 import tempfile
 from types import SimpleNamespace as Record
@@ -73,3 +74,21 @@ class TestPair(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.attempt()
         self.assertEqual(self.writes, [(1, 1)])
+
+    def test_left_fault_before_release(self):
+        def backup(board):
+            if board is self.right:
+                self.left.axis0.current_state = 1
+                self.left.axis0.error = 0x20
+                self.left.axis0.motor.error = 0x10
+            return dict(board.cfg)
+
+        with tempfile.TemporaryDirectory() as d, redirect_stdout(io.StringIO()):
+            folder = Path(d)/'run'
+            with self.assertRaisesRegex(ValueError, 'ID 1:'):
+                release(self.devices, backup, folder)
+            self.assertEqual(self.writes, [])
+            left = json.loads((folder/'ready-1.json').read_text())
+            right = json.loads((folder/'ready-2.json').read_text())
+            self.assertEqual((left['state'], left['errors']), (1, [32, 16, 0, 0]))
+            self.assertEqual((right['state'], right['errors']), (8, [0, 0, 0, 0]))
